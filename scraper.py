@@ -61,25 +61,26 @@ def sanitize_filename(name):
     return name[:100]
 
 def get_recent_exam_posts():
-    print(f"Đang tải RSS từ: {FEED_URL}", flush=True)
-    resp = requests.get(FEED_URL, headers=HEADERS, timeout=30)
-    print(f"Mã phản hồi RSS: {resp.status_code}", flush=True)
+    api_url = "https://toanmath.com/wp-json/wp/v2/posts?per_page=20"
+    print(f"Đang tải danh sách bài từ API: {api_url}", flush=True)
+    resp = requests.get(api_url, headers=HEADERS, timeout=30)
+    print(f"Mã phản hồi API: {resp.status_code}", flush=True)
     resp.raise_for_status()
 
-    root = ET.fromstring(resp.content)
-    items = root.findall(".//item")
-    print(f"Tìm thấy tổng cộng {len(items)} bài trên RSS.", flush=True)
+    items = resp.json()
+    print(f"Tìm thấy tổng cộng {len(items)} bài mới nhất.", flush=True)
 
     posts = []
     for item in items:
-        title = (item.findtext("title") or "").strip()
-        link = (item.findtext("link") or "").strip()
-        pub_date_str = (item.findtext("pubDate") or "").strip()
+        raw_title = item.get("title", {}).get("rendered", "")
+        title = BeautifulSoup(raw_title, "html.parser").get_text().strip()
+        link = item.get("link", "").strip()
+        date_str = item.get("date", "").strip()
 
-        if not title or not link or not pub_date_str:
+        if not title or not link or not date_str:
             continue
 
-        pub_date = parsedate_to_datetime(pub_date_str)
+        pub_date = datetime.fromisoformat(date_str).replace(tzinfo=VN_TZ)
         print(f"  - [{pub_date.strftime('%Y-%m-%d')}] {title}", flush=True)
 
         if KEYWORD not in title.lower():
@@ -87,8 +88,9 @@ def get_recent_exam_posts():
         if pub_date < START_DATE:
             continue
 
-        posts.append({"title": title, "link": link, "date": pub_date_str})
+        posts.append({"title": title, "link": link, "date": date_str})
     return posts
+
 
 def find_pdf_download_url(post_url):
     resp = requests.get(post_url, headers=HEADERS, timeout=30)
