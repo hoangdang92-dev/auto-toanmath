@@ -2,22 +2,28 @@ import os
 import re
 import json
 import base64
+import smtplib
 import requests
+from email.message import EmailMessage
 from datetime import datetime, timezone, timedelta
 from bs4 import BeautifulSoup
 from email.utils import parsedate_to_datetime
 
 # ================= CẤU HÌNH =================
 FEED_URL = "https://toanmath.com/feed"
-START_DATE = datetime(2026, 12, 28, 0, 0, 0, tzinfo=timezone(timedelta(hours=7)))
+VN_TZ = timezone(timedelta(hours=7))
+START_DATE = datetime(2026, 12, 28, 0, 0, 0, tzinfo=VN_TZ)
 KEYWORD = "đề thi"
 MAX_FILES_PER_RUN = 3
 
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "")
 GEMINI_MODEL = "gemini-2.5-flash"
 
-PDF_DIR = "downloads/pdfs"
-TEX_DIR = "downloads/latex"
+EMAIL_SENDER = os.environ.get("EMAIL_SENDER", "")
+EMAIL_PASSWORD = os.environ.get("EMAIL_PASSWORD", "")
+EMAIL_RECEIVER = os.environ.get("EMAIL_RECEIVER", "")
+
+BASE_DIR = "downloads"
 STATE_FILE = "processed.json"
 
 HEADERS = {
@@ -66,11 +72,9 @@ def get_recent_exam_posts():
         if not title or not link or not pub_date_str:
             continue
 
-        # Lọc theo từ khóa "đề thi" (không phân biệt hoa thường)
         if KEYWORD not in title.lower():
             continue
 
-        # Lọc bài đăng từ ngày START_DATE trở đi
         pub_date = parsedate_to_datetime(pub_date_str)
         if pub_date < START_DATE:
             continue
@@ -83,13 +87,11 @@ def find_pdf_download_url(post_url):
     resp.raise_for_status()
     soup = BeautifulSoup(resp.text, "html.parser")
 
-    # 1. Ưu tiên link .pdf trực tiếp
     for a in soup.find_all("a", href=True):
         href = a["href"].strip()
         if ".pdf" in href.lower():
             return href
 
-    # 2. Nếu là link Google Drive thì đổi sang link tải trực tiếp
     for a in soup.find_all("a", href=True):
         href = a["href"].strip()
         match = re.search(r"drive\.google\.com/file/d/([a-zA-Z0-9_-]+)", href)
@@ -130,64 +132,26 @@ def convert_pdf_to_latex(pdf_bytes):
     text = re.sub(r"```\s*$", "", text)
     return text.strip()
 
-# ================= CHẠY CHÍNH =================
-def main():
-    os.makedirs(PDF_DIR, exist_ok=True)
-    os.makedirs(TEX_DIR, exist_ok=True)
-
-    processed = load_processed()
-    posts = get_recent_exam_posts()
-    new_posts = [p for p in posts if p["link"] not in processed]
-
-    if not new_posts:
-        print("Không có đề thi mới nào kể từ ngày 28/12/2026.")
+def send_email_notification(today_str, new_exams):
+    if not (EMAIL_SENDER and EMAIL_PASSWORD and EMAIL_RECEIVER):
+        print("Chưa cấu hình đủ thông tin Email trong Secrets -> Bỏ qua bước gửi mail.")
         return
 
-    print(f"Tìm thấy {len(new_posts)} đề thi mới.")
-    count = 0
+    msg = EmailMessage()
+    msg["Subject"] = f"[ToanMath Auto] Có {len(new_exams)} đề thi LaTeX mới ngày {today_str}"
+    msg["From"] = EMAIL_SENDER
+    msg["To"] = EMAIL_RECEIVER
 
-    for post in new_posts:
-        if count >= MAX_FILES_PER_RUN:
-            break
+    lines = [f"Hệ thống đã tự động tải và chuyển đổi {len(new_exams)} đề thi mới ngày {today_str}:\n"]
+    for idx, exam in enumerate(new_exams, 1):
+        lines.append(f"{idx}. {exam['title']}")
+        lines.append(f"   - Link gốc: {exam['link']}")
+        lines.append(f"   - Thư mục trên GitHub: {exam['folder']}\n")
+    lines.append("Các file .tex đã được đính kèm bên dưới.")
+    msg.set_content("\n".join(lines))
 
-        print(f"Đang kiểm tra: {post['title']}")
-        try:
-            pdf_url = find_pdf_download_url(post["link"])
-            if not pdf_url:
-                print("  -> Không tìm thấy link PDF trong bài này.")
-                processed.append(post["link"])
-                save_processed(processed)
-                continue
-
-            print(f"  -> Đang tải PDF: {pdf_url}")
-            pdf_resp = requests.get(pdf_url, headers=HEADERS, timeout=60)
-            pdf_resp.raise_for_status()
-
-            # Kiểm tra đúng định dạng PDF
-            if not pdf_resp.content.startswith(b"%PDF"):
-                print("  -> File tải về không phải PDF hợp lệ (có thể bị giới hạn tải).")
-                continue
-
-            base_name = sanitize_filename(post["title"])
-            pdf_path = os.path.join(PDF_DIR, f"{base_name}.pdf")
-            tex_path = os.path.join(TEX_DIR, f"{base_name}.tex")
-
-            with open(pdf_path, "wb") as f:
-                f.write(pdf_resp.content)
-            print(f"  -> Đã lưu PDF: {pdf_path}")
-
-            print("  -> Đang gọi Gemini API chuyển sang LaTeX...")
-            latex_code = convert_pdf_to_latex(pdf_resp.content)
-            with open(tex_path, "w", encoding="utf-8") as f:
-                f.write(latex_code)
-            print(f"  -> Đã xuất LaTeX: {tex_path}")
-
-            processed.append(post["link"])
-            save_processed(processed)
-            count += 1
-
-        except Exception as e:
-            print(f"  -> Lỗi khi xử lý bài này: {e}")
-
-if __name__ == "__main__":
-    main()
+    for exam in new_exams:
+        with open(exam["tex_path"], "rb") as f:
+            file_data = f.read()
+            file_name = os.path.basename(exam["tex_path"])
+            
