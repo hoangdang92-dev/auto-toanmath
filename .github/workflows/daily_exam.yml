@@ -36,6 +36,7 @@ jobs:
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add downloads/ processed.json
-          git diff --staged --quiet || git commit -m "Auto: Thêm đề thi PDF và LaTeX mới"
-          git push
+          [ -d downloads ] && git add downloads/
+          [ -f processed.json ] && git add processed.json
+          git diff --staged --quiet || (git commit -m "Auto: Thêm đề thi PDF và LaTeX mới" && git push)
+
