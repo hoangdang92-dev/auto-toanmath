@@ -4,17 +4,19 @@ import json
 import base64
 import smtplib
 import requests
+import xml.etree.ElementTree as ET
 from email.message import EmailMessage
 from datetime import datetime, timezone, timedelta
 from bs4 import BeautifulSoup
 from email.utils import parsedate_to_datetime
 
 # ================= CẤU HÌNH =================
-FEED_URL = "https://toanmath.com/"
+FEED_URL = "https://toanmath.com/feed"
 VN_TZ = timezone(timedelta(hours=7))
-START_DATE = datetime(2026, 12, 25, 0, 0, 0, tzinfo=VN_TZ)
-KEYWORD = "Đề"
-MAX_FILES_PER_RUN = 3
+# Tạm để ngày 20 để test cho hiện thư mục downloads; chạy xong đổi lại thành 28
+START_DATE = datetime(2026, 12, 20, 0, 0, 0, tzinfo=VN_TZ)
+KEYWORD = "đề"
+MAX_FILES_PER_RUN = 2
 
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "")
 GEMINI_MODEL = "gemini-2.5-flash"
@@ -40,7 +42,6 @@ Yêu cầu định dạng nghiêm ngặt:
 - Dùng \mathrm{e} cho số Euler, \mathrm{P} cho xác suất, \mathrm{d} cho khoảng cách.
 - Nếu có hình vẽ hoặc đồ thị, để sẵn khung \begin{tikzpicture} ... \end{tikzpicture} với mô tả ngắn gọn hoặc vẽ lại bằng TikZ nếu đơn giản.
 - Chỉ xuất mã LaTeX thuần túy, không thêm lời giải thích hay dấu ```latex ở đầu/cuối.
-- Làm loiowff giải cho các câu hỏi
 """
 
 # ================= HÀM HỖ TRỢ =================
@@ -60,23 +61,29 @@ def sanitize_filename(name):
     return name[:100]
 
 def get_recent_exam_posts():
+    print(f"Đang tải RSS từ: {FEED_URL}", flush=True)
     resp = requests.get(FEED_URL, headers=HEADERS, timeout=30)
+    print(f"Mã phản hồi RSS: {resp.status_code}", flush=True)
     resp.raise_for_status()
-    soup = BeautifulSoup(resp.content, "xml")
-    posts = []
 
-    for item in soup.find_all("item"):
-        title = item.title.text.strip() if item.title else ""
-        link = item.link.text.strip() if item.link else ""
-        pub_date_str = item.pubDate.text.strip() if item.pubDate else ""
+    root = ET.fromstring(resp.content)
+    items = root.findall(".//item")
+    print(f"Tìm thấy tổng cộng {len(items)} bài trên RSS.", flush=True)
+
+    posts = []
+    for item in items:
+        title = (item.findtext("title") or "").strip()
+        link = (item.findtext("link") or "").strip()
+        pub_date_str = (item.findtext("pubDate") or "").strip()
 
         if not title or not link or not pub_date_str:
             continue
 
+        pub_date = parsedate_to_datetime(pub_date_str)
+        print(f"  - [{pub_date.strftime('%Y-%m-%d')}] {title}", flush=True)
+
         if KEYWORD not in title.lower():
             continue
-
-        pub_date = parsedate_to_datetime(pub_date_str)
         if pub_date < START_DATE:
             continue
 
@@ -135,7 +142,7 @@ def convert_pdf_to_latex(pdf_bytes):
 
 def send_email_notification(today_str, new_exams):
     if not (EMAIL_SENDER and EMAIL_PASSWORD and EMAIL_RECEIVER):
-        print("Chưa cấu hình đủ thông tin Email trong Secrets -> Bỏ qua bước gửi mail.")
+        print("Chưa cấu hình đủ Secrets Email -> Bỏ qua bước gửi mail.", flush=True)
         return
 
     msg = EmailMessage()
@@ -153,6 +160,78 @@ def send_email_notification(today_str, new_exams):
 
     for exam in new_exams:
         with open(exam["tex_path"], "rb") as f:
-            file_data = f.read()
-            file_name = os.path.basename(exam["tex_path"])
-            
+            msg.add_attachment(f.read(), maintype="text", subtype="plain", filename=os.path.basename(exam["tex_path"]))
+
+    with smtplib.SMTP_SSL("smtp.gmail.com", 465) as smtp:
+        smtp.login(EMAIL_SENDER, EMAIL_PASSWORD)
+        smtp.send_message(msg)
+    print(f"Đã gửi email tới {EMAIL_RECEIVER}.", flush=True)
+
+# ================= CHẠY CHÍNH =================
+def main():
+    today_str = datetime.now(VN_TZ).strftime("%Y-%m-%d")
+    day_dir = os.path.join(BASE_DIR, today_str)
+
+    processed = load_processed()
+    posts = get_recent_exam_posts()
+    new_posts = [p for p in posts if p["link"] not in processed]
+
+    print(f"Số bài khớp điều kiện và chưa tải: {len(new_posts)}", flush=True)
+    if not new_posts:
+        return
+
+    completed_exams = []
+
+    for post in new_posts:
+        if len(completed_exams) >= MAX_FILES_PER_RUN:
+            break
+
+        print(f"\nĐang xử lý: {post['title']}", flush=True)
+        try:
+            pdf_url = find_pdf_download_url(post["link"])
+            if not pdf_url:
+                print("  -> Không tìm thấy link PDF trong bài này.", flush=True)
+                continue
+
+            print(f"  -> Đang tải PDF: {pdf_url}", flush=True)
+            pdf_resp = requests.get(pdf_url, headers=HEADERS, timeout=60)
+            pdf_resp.raise_for_status()
+
+            if not pdf_resp.content.startswith(b"%PDF"):
+                print("  -> File tải về không phải PDF hợp lệ.", flush=True)
+                continue
+
+            base_name = sanitize_filename(post["title"])
+            exam_dir = os.path.join(day_dir, base_name)
+            os.makedirs(exam_dir, exist_ok=True)
+
+            pdf_path = os.path.join(exam_dir, f"{base_name}.pdf")
+            tex_path = os.path.join(exam_dir, f"{base_name}.tex")
+
+            with open(pdf_path, "wb") as f:
+                f.write(pdf_resp.content)
+            print(f"  -> Đã lưu PDF: {pdf_path}", flush=True)
+
+            print("  -> Đang gọi Gemini API chuyển sang LaTeX...", flush=True)
+            latex_code = convert_pdf_to_latex(pdf_resp.content)
+            with open(tex_path, "w", encoding="utf-8") as f:
+                f.write(latex_code)
+            print(f"  -> Đã xuất LaTeX: {tex_path}", flush=True)
+
+            processed.append(post["link"])
+            save_processed(processed)
+            completed_exams.append({
+                "title": post["title"],
+                "link": post["link"],
+                "folder": exam_dir,
+                "tex_path": tex_path
+            })
+
+        except Exception as e:
+            print(f"  -> Lỗi: {e}", flush=True)
+
+    if completed_exams:
+        send_email_notification(today_str, completed_exams)
+
+if __name__ == "__main__":
+    main()
