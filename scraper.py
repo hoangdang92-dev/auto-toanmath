@@ -61,34 +61,42 @@ def sanitize_filename(name):
     return name[:100]
 
 def get_recent_exam_posts():
-    api_url = "https://toanmath.com/wp-json/wp/v2/posts?per_page=20"
-    print(f"Đang tải danh sách bài từ API: {api_url}", flush=True)
-    resp = requests.get(api_url, headers=HEADERS, timeout=30)
-    print(f"Mã phản hồi API: {resp.status_code}", flush=True)
+    home_url = "https://toanmath.com/"
+    print(f"Đang quét trực tiếp trang chủ: {home_url}", flush=True)
+    resp = requests.get(home_url, headers=HEADERS, timeout=30)
+    print(f"Mã phản hồi trang chủ: {resp.status_code}", flush=True)
     resp.raise_for_status()
 
-    items = resp.json()
-    print(f"Tìm thấy tổng cộng {len(items)} bài mới nhất.", flush=True)
-
+    soup = BeautifulSoup(resp.text, "html.parser")
     posts = []
-    for item in items:
-        raw_title = item.get("title", {}).get("rendered", "")
-        title = BeautifulSoup(raw_title, "html.parser").get_text().strip()
-        link = item.get("link", "").strip()
-        date_str = item.get("date", "").strip()
+    seen_links = set()
 
-        if not title or not link or not date_str:
+    # Quét các tiêu đề bài viết (thường nằm trong thẻ h2, h3)
+    for tag in soup.find_all(["h2", "h3"]):
+        a = tag.find("a", href=True)
+        if not a:
             continue
 
-        pub_date = datetime.fromisoformat(date_str).replace(tzinfo=VN_TZ)
-        print(f"  - [{pub_date.strftime('%Y-%m-%d')}] {title}", flush=True)
+        title = a.get_text(strip=True)
+        link = a["href"].strip()
+
+        if not title or not link.startswith("https://toanmath.com/"):
+            continue
+        if link in seen_links:
+            continue
+        seen_links.add(link)
+
+        print(f"  - Thấy bài: {title}", flush=True)
 
         if KEYWORD not in title.lower():
             continue
-        if pub_date < START_DATE:
-            continue
 
-        posts.append({"title": title, "link": link, "date": date_str})
+        posts.append({"title": title, "link": link, "date": ""})
+
+    if not posts:
+        print("Không đọc được bài nào. Nội dung đầu trang trả về:", flush=True)
+        print(resp.text[:400], flush=True)
+
     return posts
 
 
