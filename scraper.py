@@ -10,7 +10,7 @@ from bs4 import BeautifulSoup
 from email.utils import parsedate_to_datetime
 
 # ================= CẤU HÌNH =================
-FEED_URL = "https://toanmath.com/feed"
+FEED_URL = "https://toanmath.com/"
 VN_TZ = timezone(timedelta(hours=7))
 START_DATE = datetime(2026, 12, 25, 0, 0, 0, tzinfo=VN_TZ)
 KEYWORD = "Đề"
@@ -40,6 +40,7 @@ Yêu cầu định dạng nghiêm ngặt:
 - Dùng \mathrm{e} cho số Euler, \mathrm{P} cho xác suất, \mathrm{d} cho khoảng cách.
 - Nếu có hình vẽ hoặc đồ thị, để sẵn khung \begin{tikzpicture} ... \end{tikzpicture} với mô tả ngắn gọn hoặc vẽ lại bằng TikZ nếu đơn giản.
 - Chỉ xuất mã LaTeX thuần túy, không thêm lời giải thích hay dấu ```latex ở đầu/cuối.
+- Làm loiowff giải cho các câu hỏi
 """
 
 # ================= HÀM HỖ TRỢ =================
