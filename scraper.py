@@ -13,7 +13,7 @@ from email.utils import parsedate_to_datetime
 FEED_URL = "https://toanmath.com/feed"
 VN_TZ = timezone(timedelta(hours=7))
 START_DATE = datetime(2026, 12, 25, 0, 0, 0, tzinfo=VN_TZ)
-KEYWORD = "đề thi"
+KEYWORD = "Đề"
 MAX_FILES_PER_RUN = 3
 
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "")
