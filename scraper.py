@@ -71,31 +71,31 @@ def get_recent_exam_posts():
     posts = []
     seen_links = set()
 
-    # Quét các tiêu đề bài viết (thường nằm trong thẻ h2, h3)
-    for tag in soup.find_all(["h2", "h3"]):
-        a = tag.find("a", href=True)
-        if not a:
+    for a in soup.find_all("a", href=True):
+        href = a["href"].strip()
+        if href.startswith("/"):
+            href = "https://toanmath.com" + href
+
+        if not href.startswith("https://toanmath.com/"):
             continue
 
-        title = a.get_text(strip=True)
-        link = a["href"].strip()
-
-        if not title or not link.startswith("https://toanmath.com/"):
+        # Bỏ qua link danh mục, thẻ, phân trang, bình luận
+        if any(x in href for x in ["/category/", "/tag/", "/page/", "#", "/author/", "/wp-"]):
             continue
-        if link in seen_links:
-            continue
-        seen_links.add(link)
-
-        print(f"  - Thấy bài: {title}", flush=True)
-
-        if KEYWORD not in title.lower():
+        if href.rstrip("/") == "https://toanmath.com":
             continue
 
-        posts.append({"title": title, "link": link, "date": ""})
+        title = a.get_text(" ", strip=True) or (a.get("title") or "").strip()
+        if len(title) < 15:
+            continue
 
-    if not posts:
-        print("Không đọc được bài nào. Nội dung đầu trang trả về:", flush=True)
-        print(resp.text[:400], flush=True)
+        if href in seen_links:
+            continue
+        seen_links.add(href)
+
+        if KEYWORD in title.lower():
+            print(f"  - Khớp từ khóa: {title} | {href}", flush=True)
+            posts.append({"title": title, "link": href, "date": ""})
 
     return posts
 
