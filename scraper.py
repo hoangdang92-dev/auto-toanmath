@@ -119,14 +119,35 @@ def find_pdf_download_url(post_url):
 
     return None
 
+def get_available_models(api_key):
+    url = f"https://generativelanguage.googleapis.com/v1beta/models?key={api_key}"
+    resp = requests.get(url, timeout=30)
+    if resp.status_code != 200:
+        raise RuntimeError(f"Lỗi lấy danh sách model (HTTP {resp.status_code}): {resp.text[:300]}")
+
+    models = []
+    for m in resp.json().get("models", []):
+        methods = m.get("supportedGenerationMethods", [])
+        name = m.get("name", "").replace("models/", "")
+        if "generateContent" in methods and "gemini" in name:
+            models.append(name)
+
+    print(f"  -> Các model khả dụng với Key của bạn: {models}", flush=True)
+    # Ưu tiên chọn các bản flash mới nhất trước
+    flash_models = sorted([m for m in models if "flash" in m], reverse=True)
+    other_models = sorted([m for m in models if "flash" not in m], reverse=True)
+    return flash_models + other_models
+
 def convert_pdf_to_latex(pdf_bytes):
-    if not GEMINI_API_KEY:
+    api_key = GEMINI_API_KEY.strip()
+    if not api_key:
         raise ValueError("Chưa cấu hình GEMINI_API_KEY trong GitHub Secrets!")
 
-    endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent?key={GEMINI_API_KEY}"
+    models_to_try = get_available_models(api_key)
+    if not models_to_try:
+        raise RuntimeError("Không tìm thấy model Gemini nào khả dụng cho API Key này.")
+
     b64_pdf = base64.b64encode(pdf_bytes).decode("utf-8")
-
-
     payload = {
         "contents": [{
             "parts": [
@@ -142,14 +163,23 @@ def convert_pdf_to_latex(pdf_bytes):
         "generationConfig": {"temperature": 0.1}
     }
 
-    resp = requests.post(endpoint, json=payload, timeout=180)
-    resp.raise_for_status()
-    data = resp.json()
+    last_error = ""
+    for model in models_to_try[:5]:
+        endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+        resp = requests.post(endpoint, json=payload, timeout=180)
+        if resp.status_code == 200:
+            print(f"  -> Chuyển đổi thành công bằng model: {model}", flush=True)
+            data = resp.json()
+            text = data["candidates"][0]["content"]["parts"][0]["text"]
+            text = re.sub(r"^```latex\s*", "", text, flags=re.IGNORECASE)
+            text = re.sub(r"```\s*$", "", text)
+            return text.strip()
+        else:
+            last_error = f"[{model}] HTTP {resp.status_code}: {resp.text[:300]}"
+            print(f"  -> Thử {model} thất bại ({resp.status_code}), chuyển model khác...", flush=True)
 
-    text = data["candidates"][0]["content"]["parts"][0]["text"]
-    text = re.sub(r"^```latex\s*", "", text, flags=re.IGNORECASE)
-    text = re.sub(r"```\s*$", "", text)
-    return text.strip()
+    raise RuntimeError(last_error)
+
 
 def send_email_notification(today_str, new_exams):
     if not (EMAIL_SENDER and EMAIL_PASSWORD and EMAIL_RECEIVER):
