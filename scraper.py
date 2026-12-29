@@ -168,4 +168,5 @@ def get_available_models(api_key):
     others = [m for m in models if m not in ordered]
     final_list = ordered + others
 
-    print(f"  -> Danh sách model ưu tiên (đã lọc): {final_list[:8]}
+    print(f"  -> Danh sách model ưu tiên (đã lọc): {final_list[:8]}", flush=True)
+
