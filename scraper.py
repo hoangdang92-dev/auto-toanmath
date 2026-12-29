@@ -15,7 +15,7 @@ VN_TZ = timezone(timedelta(hours=7))
 
 INCLUDE_KEYWORDS = ["đề kiểm tra", "đề thi", "đề khảo sát"]
 EXCLUDE_KEYWORDS = ["bộ đề", "đề cương", "chuyên đề", "tuyển tập", "tổng hợp"]
-MAX_FILES_PER_RUN = 3
+MAX_FILES_PER_RUN = 10
 
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "")
 EMAIL_SENDER = os.environ.get("EMAIL_SENDER", "")
