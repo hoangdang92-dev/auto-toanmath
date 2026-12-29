@@ -1,0 +1,343 @@
+\begin{center}
+\textbf{SỞ GIÁO DỤC VÀ ĐÀO TẠO TỈNH CÀ MAU}
+\vspace{0.2cm}
+
+\textbf{KIỂM TRA CUỐI HỌC KỲ I NĂM HỌC 2026 - 2027}
+\vspace{0.1cm}
+
+\textbf{Môn: TOÁN 12}
+\end{center}
+
+\section*{PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn}
+
+\begin{ex}%[1H0Y1-1]
+Cho hình hộp $ABCD.A'B'C'D'$ (tham khảo hình vẽ). Khi đó, tổng $\overrightarrow{BA} + \overrightarrow{BC} + \overrightarrow{BB'}$ bằng vectơ nào sau đây?
+\begin{center}
+\begin{tikzpicture}[scale=0.8]
+	\coordinate (A) at (0,0);
+	\coordinate (B) at (2,-2);
+	\coordinate (C) at (6,-2);
+	\coordinate (D) at (4,0);
+	\coordinate (A') at (1.5,2.5);
+	\coordinate (B') at (3.5,0.5);
+	\coordinate (C') at (7.5,0.5);
+	\coordinate (D') at (5.5,2.5);
+	
+	\draw[dashed] (A) -- (B) (A) -- (D) (A) -- (A');
+	\draw (B) -- (C) -- (D) -- (D') -- (C') -- (B') -- (A') -- (D');
+	\draw (C) -- (C');
+	\draw[dashed] (B) -- (B');
+	
+	\node[left] at (A) {$A$};
+	\node[below] at (B) {$B$};
+	\node[below] at (C) {$C$};
+	\node[right] at (D) {$D$};
+	\node[left] at (A') {$A'$};
+	\node[left] at (B') {$B'$};
+	\node[right] at (C') {$C'$};
+	\node[right] at (D') {$D'$};
+\end{tikzpicture}
+\end{center}
+\choice
+{\ $\overrightarrow{BC'}$}
+{\True $\overrightarrow{BD'}$}
+{\ $\overrightarrow{DB'}$}
+{\ $\overrightarrow{AC'}$}
+\end{ex}
+
+\begin{ex}%[1H1Y2-1]
+Trong không gian với hệ tọa độ $Oxyz$, hình chiếu vuông góc của điểm $M(29;12;2026)$ trên trục $Oy$ có tọa độ là
+\choice
+{\ $(29;0;0)$}
+{\ $(0;0;2026)$}
+{\ $(29;0;2026)$}
+{\True $(0;12;0)$}
+\end{ex}
+
+\begin{ex}%[2H1Y1-3]
+Cho hàm số $y = f(x)$ liên tục trên đoạn $[-1;3]$ và có đồ thị như hình vẽ bên. Gọi $M, m$ lần lượt là giá trị lớn nhất và giá trị nhỏ nhất của hàm số trên đoạn $[-1;3]$. Khi đó $M + m$ bằng
+\begin{center}
+\begin{tikzpicture}[scale=0.8,>=stealth]
+	\draw[->] (-1.5,0) -- (3.5,0) node[below] {$x$};
+	\draw[->] (0,-1.5) -- (5,0) node[left] {$y$};
+	\draw[->] (0,-1.5) -- (0,5) node[left] {$y$};
+	\node at (0,0) [below left] {$0$};
+	\draw[dashed] (1,0) node[below] {$1$} -- (1,1);
+	\draw[dashed] (3,0) node[below] {$3$} -- (3,4);
+	\draw[dashed] (-1,0) node[above left] {$-1$} -- (-1,-1);
+	\draw[dashed] (0,1) node[left] {$1$} -- (1,1);
+	\draw[dashed] (0,4) node[left] {$4$} -- (3,4);
+	\draw[dashed] (0,-1) node[left] {$-1$} -- (-1,-1);
+	\draw[domain=-0.7:2.1,smooth,variable=\x,samples=100] plot ({\x},{(\x)^3 - 3*(\x) + 1});
+	\draw[domain=2.1:2.4,smooth,variable=\x,samples=100] plot ({\x},{(\x)^3 - 3*(\x) + 1});
+	% Thay thế bằng phác họa đồ thị đơn giản hoặc dùng mô tả
+	\draw[thick,domain=-0.75:3,smooth] plot(\x,{0.5*(\x)^3 - 0.75*\x + 1});
+	\node at (2,3.5) {$y=f(x)$};
+\end{tikzpicture}
+\end{center}
+\choice
+{\ $6$}
+{\True $3$}
+{\ $4$}
+{\ $5$}
+\end{ex}
+
+\begin{ex}%[2H1Y3-1]
+Đường tiệm cận xiên của đồ thị hàm số $y = 2x - \frac{1}{x-2}$ có phương trình là
+\choice
+{\ $y = x - 2$}
+{\ $y = 2$}
+{\ $y = 2x - 1$}
+{\True $y = 2x$}
+\end{ex}
+
+\begin{ex}%[1H1Y2-2]
+Trong không gian với hệ tọa độ $Oxyz$, cho hai điểm $A(2;-1;3)$ và $B(5;1;-1)$. Tìm tọa độ của vectơ $\overrightarrow{AB}$.
+\choice
+{\ $(-3;-2;4)$}
+{\True $(3;2;-4)$}
+{\ $(10;-1;-3)$}
+{\ $(7;0;2)$}
+\end{ex}
+
+\begin{ex}%[1H1Y1-1]
+Trong không gian với hệ tọa độ $Oxyz$ với các vectơ đơn vị $\vec{i}, \vec{j}, \vec{k}$. Nếu $\overrightarrow{OM} = 2\vec{i} - \vec{k}$ thì điểm $M$ có tọa độ là
+\choice
+{\True $(2;0;-1)$}
+{\ $(0;-2;1)$}
+{\ $(2;-1;0)$}
+{\ $(0;2;-1)$}
+\end{ex}
+
+\begin{ex}%[2H1Y2-1]
+Đường cong trong hình vẽ là đồ thị của hàm số nào dưới đây?
+\begin{center}
+\begin{tikzpicture}[scale=0.7]
+	\draw[->] (-3,0) -- (3,0) node[below] {$x$};
+	\draw[->] (0,-3) -- (0,3) node[left] {$y$};
+	\node at (0,0) [below left] {$O$};
+	\draw[domain=-1.8:1.8,smooth,variable=\x] plot (\x,{-\x^3 + 2*\x});
+\end{tikzpicture}
+\end{center}
+\choice
+{\ $y = -x^3 + x^2 + 2x + 1$}
+{\True $y = x^3 - x^2 - 2x + 1$}
+{\ $y = \frac{3x^2 + x + 1}{x + 1}$}
+{\ $y = \frac{3x + 1}{x + 1}$}
+\end{ex}
+
+\begin{ex}%[2H1Y3-1]
+Cho hàm số $y = \frac{ax + b}{cx + d}$ ($c \neq 0, ad - bc \neq 0$) có đồ thị như hình dưới đây.
+\begin{center}
+\begin{tikzpicture}[scale=0.6]
+	\draw[->] (-4,0) -- (4,0) node[below] {$x$};
+	\draw[->] (0,-3) -- (0,4) node[left] {$y$};
+	\node at (0,0) [below left] {$O$};
+	\draw[dashed] (2,-3) -- (2,3);
+	\draw[dashed] (-4,-1) -- (4,-1);
+	\node at (1,0) [above] {$1$};
+	\node at (2,0) [above] {$2$};
+	\node at (0,-1) [left] {$-1$};
+\end{tikzpicture}
+\end{center}
+Đường tiệm cận ngang của đồ thị hàm số trên là
+\choice
+{\ $x = 2$}
+{\True $y = -1$}
+{\ $x = -1$}
+{\ $y = 2$}
+\end{ex}
+
+\begin{ex}%[2H1Y3-2]
+Tâm đối xứng của đồ thị hàm số $y = \frac{2x + 1}{x - 1}$ là điểm nào dưới đây?
+\choice
+{\ $N(2;1)$}
+{\True $M(1;2)$}
+{\ $Q(2;-1)$}
+{\ $P(-1;2)$}
+\end{ex}
+
+\begin{ex}%[2D1Y1-1]
+Bảng sau thống kê cân nặng (đơn vị: $\mathrm{kg}$) của một nhóm học sinh lớp 12:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+Cân nặng ($\mathrm{kg}$) & $[45;50)$ & $[50;55)$ & $[55;60)$ & $[60;65)$ & $[65;70)$ \\ \hline
+Số học sinh & $2$ & $0$ & $14$ & $11$ & $12$ \\ \hline
+\end{tabular}
+\end{center}
+Khoảng biến thiên của mẫu số liệu ghép nhóm trên là
+\choice
+{\True $25\,\mathrm{kg}$}
+{\ $10\,\mathrm{kg}$}
+{\ $5\,\mathrm{kg}$}
+{\ $20\,\mathrm{kg}$}
+\end{ex}
+
+\begin{ex}%[2H1Y2-2]
+Cho hàm số $y = ax^3 + bx^2 + cx + d$ có đồ thị là đường cong như hình dưới đây:
+\begin{center}
+\begin{tikzpicture}[scale=0.6]
+	\draw[->] (-2,0) -- (4,0) node[below] {$x$};
+	\draw[->] (0,-5) -- (0,2) node[left] {$y$};
+	\node at (0,0) [above left] {$O$};
+	\node at (2,0) [above] {$2$};
+	\node at (0,-4) [left] {$-4$};
+\end{tikzpicture}
+\end{center}
+Hàm số đã cho đồng biến trên khoảng nào dưới đây?
+\choice
+{\ $(-4;2)$}
+{\ $(-\infty;0)$}
+{\True $(0;2)$}
+{\ $(2;+\infty)$}
+\end{ex}
+
+\begin{ex}%[2H1Y2-2]
+Cho hàm số $y = f(x)$ có bảng biến thiên như sau:
+\begin{center}
+\begin{tabular}{|c|ccccc|}
+\hline
+$x$ & $-\infty$ & & $0$ & & $2$ & & $+\infty$ \\ \hline
+$y'$ & & $+$ & $0$ & $-$ & $0$ & $+$ & \\ \hline
+$y$ & & & $4$ & & & & $+\infty$ \\
+ & $-\infty$ & & & & $0$ & & \\ \hline
+\end{tabular}
+\end{center}
+Khẳng định nào sau đây là đúng?
+\choice
+{\ Hàm số đồng biến trên khoảng $(0;2)$}
+{\True Hàm số đồng biến trên khoảng $(2;+\infty)$}
+{\ Hàm số nghịch biến trên khoảng $(-\infty;0)$}
+{\ Hàm số nghịch biến trên khoảng $(0;4)$}
+\end{ex}
+
+\section*{PHẦN II. Câu trắc nghiệm đúng sai}
+
+\begin{ex}%[2D1Y1-2]
+Thầy giáo thống kê lại điểm trung bình cuối năm học của các em học sinh lớp $12\mathrm{A}6$ và $12\mathrm{A}7$ ở bảng sau:
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|}
+\hline
+Điểm trung bình & $[5;6)$ & $[6;7)$ & $[7;8)$ & $[8;9)$ & $[9;10)$ \\ \hline
+$12\mathrm{A}6$ & $2$ & $2$ & $25$ & $10$ & $5$ \\ \hline
+$12\mathrm{A}7$ & $1$ & $4$ & $20$ & $10$ & $9$ \\ \hline
+\end{tabular}
+\end{center}
+\choiceTF
+{Khoảng tứ phân vị của điểm trung bình cuối năm học của lớp $12\mathrm{A}6$ bằng $1,12$.}
+{Phương sai của điểm trung bình cuối năm của lớp $12\mathrm{A}6$ nhỏ hơn $0,8$.}
+{So sánh theo độ lệch chuẩn thì điểm trung bình cuối năm của các học sinh lớp $12\mathrm{A}6$ đồng đều hơn lớp $12\mathrm{A}7$.}
+{Độ lệch chuẩn của điểm trung bình cuối năm của lớp $12\mathrm{A}7$ là $0,99$ (làm tròn đến hàng phần trăm).}
+\end{ex}
+
+\begin{ex}%[2H1Y3-3]
+Cho hàm số $y = f(x) = \frac{x^2 + x + 4}{x + 1}$ có đồ thị như hình bên. Khi đó:
+\begin{center}
+\begin{tikzpicture}[scale=0.6]
+	\draw[->] (-5,0) -- (3,0) node[below] {$x$};
+	\draw[->] (0,-6) -- (0,5) node[left] {$y$};
+	\node at (0,0) [above left] {$O$};
+	\draw[dashed] (-1,-6) -- (-1,5);
+	\node at (-1,0) [above left] {$-1$};
+	\node at (1,0) [above right] {$1$};
+	\node at (0,3) [left] {$3$};
+	\node at (0,-5) [left] {$-5$};
+\end{tikzpicture}
+\end{center}
+\choiceTF
+{Hàm số đã cho đồng biến trên khoảng $(1;+\infty)$.}
+{Tiệm cận đứng của đồ thị hàm số $y = f(x)$ có phương trình $y = -1$.}
+{Giá trị nhỏ nhất của hàm số $y = f(x)$ trên khoảng $(-1;+\infty)$ bằng $3$.}
+{Giá trị cực tiểu của hàm số bằng $-3$.}
+\end{ex}
+
+\begin{ex}%[1H1Y3-1]
+Trong một bài tập diễn tập cứu hộ tại vùng núi cao, người ta chọn hệ trục tọa độ $Oxyz$ sao cho mặt phẳng $(Oxy)$ trùng với mặt nước biển (đơn vị trên mỗi trục là kilômét). Ba trạm phát tín hiệu đặt tại các vị trí $A(1;2;1)$, $B(3;0;3)$ và $C(5;4;2)$. Trạm chỉ huy dã chiến đặt tại trung điểm $I$ của đoạn thẳng $AB$ và một thiết bị bay không người lái (drone) xuất phát từ điểm $I$ bay thẳng đến vùng tìm kiếm trung tâm đặt tại trọng tâm $G$ của tam giác $ABC$.
+\choiceTF
+{$\overrightarrow{IG} = (5;3;4)$.}
+{Điểm $I$ có tọa độ là $(2;1;2)$.}
+{Khi drone đang ở vị trí $G$, radar ở trung tâm tìm kiếm đã phát hiện một vật thể bay lạ $K(a;b;4)$ với $a, b \in \mathbb{R}$. Biết rằng tia quan sát $GK$ vuông góc với đường thẳng nối hai trạm $A, B$ và góc giữa hai vectơ $\overrightarrow{GK}, \overrightarrow{IG}$ bằng $60^\circ$. Khi đó tổng $a + b = 7$.}
+{Vùng tìm kiếm trung tâm $G$ có tọa độ là $(3;2;2)$.}
+\end{ex}
+
+\begin{ex}%[2H1Y2-3]
+Cho hàm số $f(x) = x^3 - 6x^2 + 9x - 1$ có đồ thị $(C)$.
+\choiceTF
+{Hàm số đã cho đồng biến trên khoảng $(1;3)$.}
+{Hàm số đã cho có đồ thị là đường cong như hình dưới đây:
+\begin{center}
+\begin{tikzpicture}[scale=0.6]
+	\draw[->] (-1,0) -- (5,0) node[below] {$x$};
+	\draw[->] (0,-2) -- (0,4) node[left] {$y$};
+	\node at (0,0) [below left] {$O$};
+	\node at (1,0) [below] {$1$};
+	\node at (3,0) [below] {$3$};
+	\node at (0,3) [left] {$3$};
+	\node at (0,-1) [left] {$-1$};
+\end{tikzpicture}
+\end{center}}
+{Tập xác định của hàm số đã cho là $\mathbb{R}$.}
+{Hàm số đã cho có đạo hàm là $f'(x) = 3x^2 - 8x + 9$.}
+\end{ex}
+
+\section*{PHẦN III. Câu trắc nghiệm trả lời ngắn}
+
+\begin{ex}%[2H1V2-4]
+Một bể lắng chứa nước thải có hình dạng khối chóp cụt đều $ABCD.A'B'C'D'$ (tham khảo hình vẽ). Biết cạnh đáy nhỏ $A'B' = 4$ (mét) và cạnh bên bằng $AA' = 3,5$ (mét). Biết rằng kích thước của bể được thiết kế sao cho thể tích chứa nước của bể là lớn nhất, bề dày thành bể không đáng kể. Khi trong bể không có nước, người ta tiến hành bơm nước vào bể với vận tốc không đổi là $0,5\,\mathrm{m}^3/\mathrm{phút}$. Tại thời điểm mực nước trong bể đúng $1,5$ mét (tính từ đáy nhỏ) thì tốc độ dâng lên của mực nước trong bể là bao nhiêu mét/phút? (kết quả làm tròn đến hàng phần trăm).
+\begin{center}
+\begin{tikzpicture}[scale=0.8]
+	\coordinate (A) at (0,0);
+	\coordinate (B) at (1.5,-2);
+	\coordinate (C) at (4.5,-2);
+	\coordinate (D) at (6,0);
+	\coordinate (A') at (2,-1);
+	\coordinate (B') at (2.5,-3);
+	\coordinate (C') at (3.5,-3);
+	\coordinate (D') at (4,-1);
+	
+	\draw (A) -- (B) -- (C) -- (D) -- cycle;
+	\draw[dashed] (A') -- (B') -- (C') -- (D') -- cycle;
+	\draw (A) -- (A');
+	\draw (B) -- (B');
+	\draw (C) -- (C');
+	\draw (D) -- (D');
+\end{tikzpicture}
+\end{center}
+\shortans{$0,02$}
+\end{ex}
+
+\begin{ex}%[2D1V3-5]
+Một xưởng may gia công có thể sản xuất tối đa $150$ nghìn chiếc áo mỗi năm. Nếu xưởng sản xuất $x$ nghìn chiếc áo trong một năm ($1 \le x \le 150$) thì chi phí vận hành và doanh thu lần lượt là $C(x) = 0,004x^3 + 50x + 60$ (triệu đồng) và $R(x) = 170x$ (triệu đồng). Lợi nhuận lớn nhất mà xưởng may đạt được trong một năm là bao nhiêu triệu đồng?
+\shortans{$7940$}
+\end{ex}
+
+\begin{ex}%[1H1V2-3]
+Trong không gian với hệ tọa độ $Oxyz$ (đơn vị trên mỗi trục là $\mathrm{km}$), một radar phát hiện một chiếc máy bay di chuyển trên một đường thẳng với tốc độ và hướng bay không đổi. Máy bay bay từ điểm $A(712;200;6)$ đến điểm $B(847;230;9)$ trong $12$ phút và trong $4$ phút tiếp theo máy bay có vị trí là điểm $C(x;y;z)$. Giá trị $x + y + z$ bằng bao nhiêu $\mathrm{km}$?
+\shortans{$1142$}
+\end{ex>
+
+\begin{ex}%[2D1Y2-1]
+Gọi $y_1, y_2$ lần lượt là giá trị cực đại và giá trị cực tiểu của hàm số $y = -2x^3 + 3x^2 + 4$. Tính $403y_1 + 3y_2$.
+\shortans{$2027$}
+\end{ex>
+
+\begin{ex}%[1H1Y3-2]
+Cho hình lăng trụ tam giác $ABC.A'B'C'$. Gọi $M$ là trung điểm của cạnh $BC'$. Biết rằng vectơ $\overrightarrow{AM}$ được biểu diễn dưới dạng $\overrightarrow{AM} = x\overrightarrow{AB} + y\overrightarrow{AC} + z\overrightarrow{AA'}$. Tính giá trị biểu thức $T = 0,5x + y + z$.
+\shortans{$1,75$}
+\end{ex>
+
+\begin{ex}%[1H1V2-4]
+Trong không gian với hệ tọa độ $Oxyz$ (đơn vị trên mỗi trục là mét), mặt đất là mặt phẳng $(Oxy)$, đỉnh cột $A(1;2;3)$ và đỉnh cột $B(7;2;11)$. Một drone $P$ cách $A$ một khoảng $6\,\mathrm{m}$ và cách $B$ một khoảng $8\,\mathrm{m}$. Độ cao lớn nhất của drone $P$ so với mặt đất là bao nhiêu mét?
+\begin{center}
+\begin{tikzpicture}[scale=0.7]
+	% Mô phỏng hình vẽ cột và drone
+	\draw[->] (0,0) -- (5,0);
+	\draw[->] (0,0) -- (0,4);
+	\draw (1,0.5) -- (1,2);
+	\draw (4,0.5) -- (4,4);
+	\draw (1,2) -- (2,1.5) -- (4,4);
+\end{tikzpicture}
+\end{center}
+\shortans{$8,76$}
+\end{ex>
