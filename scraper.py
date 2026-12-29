@@ -15,7 +15,9 @@ FEED_URL = "https://toanmath.com/feed"
 VN_TZ = timezone(timedelta(hours=7))
 # Tạm để ngày 20 để test cho hiện thư mục downloads; chạy xong đổi lại thành 28
 START_DATE = datetime(2026, 12, 20, 0, 0, 0, tzinfo=VN_TZ)
-KEYWORD = "đề"
+INCLUDE_KEYWORDS = ["đề kiểm tra", "đề thi", "đề khảo sát", "đề cuối kỳ", "đề học kỳ"]
+EXCLUDE_KEYWORDS = ["bộ đề", "đề cương", "chuyên đề", "tuyển tập", "tổng hợp"]
+
 MAX_FILES_PER_RUN = 2
 
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "")
@@ -33,16 +35,38 @@ HEADERS = {
 }
 
 LATEX_PROMPT = r"""
-Hãy chuyển toàn bộ đề thi trong file PDF này sang mã LaTeX sử dụng gói lệnh ex_test.
-Yêu cầu định dạng nghiêm ngặt:
-- Dùng môi trường \begin{ex} ... \end{ex} cho mỗi câu hỏi, tự động gắn mã ID6 (chương trình GDPT 2018) ở đầu mỗi câu dạng %[Mã ID6].
-- Trắc nghiệm 4 phương án dùng \choice; Đúng/Sai dùng \choiceTF; Trả lời ngắn dùng \shortans{}.
-- Hệ phương trình/bất phương trình dùng \heva{...}.
-- Dùng \, làm dấu phân cách hàng nghìn, hàng triệu (ví dụ: 10\,000).
-- Dùng \mathrm{e} cho số Euler, \mathrm{P} cho xác suất, \mathrm{d} cho khoảng cách.
-- Nếu có hình vẽ hoặc đồ thị, để sẵn khung \begin{tikzpicture} ... \end{tikzpicture} với mô tả ngắn gọn hoặc vẽ lại bằng TikZ nếu đơn giản.
-- Chỉ xuất mã LaTeX thuần túy, không thêm lời giải thích hay dấu ```latex ở đầu/cuối.
+Bạn là một chuyên gia soạn thảo tài liệu Toán học bằng LaTeX tại Việt Nam (chuẩn cộng đồng Toán và LaTeX, gói lệnh ex_test).
+Hãy chuyển toàn bộ đề thi trong file PDF này sang mã LaTeX hoàn chỉnh kèm LỜI GIẢI CHI TIẾT cho từng câu.
+
+YÊU CẦU NGHIÊM NGẶT VỀ CẤU TRÚC & ĐỊNH DẠNG:
+1. Cấu trúc gói ex_test thuần:
+   - Giữ nguyên phân chia các phần của đề (PHẦN I. Trắc nghiệm nhiều phương án lựa chọn, PHẦN II. Trắc nghiệm đúng sai, PHẦN III. Trả lời ngắn) bằng lệnh \textbf{...}.
+   - Mỗi câu hỏi đặt trong môi trường \begin{ex}%[Mã ID6] ... \loigiai{...} \end{ex}.
+   - Tuyệt đối KHÔNG dùng các lệnh tùy biến ngoài chuẩn như \nhancau.
+   - Tự động gán mã ID6 chuẩn chương trình GDPT 2018 (ví dụ: %[2D1H2-2]) ở ngay sau \begin{ex}.
+
+2. Ba dạng câu hỏi và cách đánh dấu đáp án:
+   - Trắc nghiệm 4 phương án: dùng \choice, bắt buộc đặt \True ngay trước phương án đúng.
+   - Trắc nghiệm Đúng/Sai: dùng \choiceTF, đặt \True ngay trước các mệnh đề đúng. Trong phần \loigiai{...}, bắt buộc dùng môi trường \begin{itemchoice} \itemch ... \end{itemchoice} để giải thích rõ từng ý a), b), c), d) là Đúng hay Sai.
+   - Trả lời ngắn: dùng \shortans{kết quả} (chỉ ghi số gọn gàng theo chuẩn phiếu tô).
+
+3. Lời giải chi tiết (\loigiai{...}):
+   - Nếu PDF đã có sẵn lời giải: trích xuất và chuẩn hóa lại cho mạch lạc, đúng cú pháp LaTeX.
+   - Nếu PDF chỉ có đề (chưa có lời giải): tự giải chi tiết, chính xác từng bước và kiểm tra kỹ phép tính để kết quả khớp tuyệt đối với đáp án \True hoặc \shortans{}.
+
+4. Quy chuẩn trình bày Toán học:
+   - Hệ phương trình, hệ bất phương trình: dùng \heva{...}.
+   - Dấu phân cách hàng nghìn, hàng triệu: dùng \, (ví dụ: 10\,000; 2\,500\,000).
+   - Số thập phân theo chuẩn Việt Nam dùng dấu phẩy đặt trong ngoặc nhọn: 0{,}5; 1{,}25.
+   - Ký hiệu chuẩn: \mathrm{e} cho số Euler, \mathrm{P} cho xác suất, \mathrm{d} cho khoảng cách và vi phân (ví dụ: \mathrm{d}x).
+   - Bảng biến thiên / bảng xét dấu: vẽ bằng gói tkz-tab đặt trong môi trường \begin{tikzpicture} ... \end{tikzpicture}.
+   - Hình vẽ hình học, đồ thị hàm số: cố gắng vẽ lại bằng TikZ (\begin{tikzpicture}...\end{tikzpicture}) gọn gàng, rõ nhãn điểm; nếu hình thực tế quá phức tạp thì để khung chú thích ngắn gọn.
+
+5. Quy tắc xuất kết quả:
+   - Chỉ xuất mã LaTeX thuần túy, đầy đủ từ câu đầu đến câu cuối, không bỏ sót câu nào.
+   - KHÔNG thêm lời chào, lời giải thích hay cặp dấu ```latex ở đầu và cuối.
 """
+
 
 # ================= HÀM HỖ TRỢ =================
 def load_processed():
@@ -93,8 +117,12 @@ def get_recent_exam_posts():
             continue
         seen_links.add(href)
 
-        if KEYWORD in title.lower():
-            print(f"  - Khớp từ khóa: {title} | {href}", flush=True)
+        title_lower = title.lower()
+        is_included = any(kw in title_lower for kw in INCLUDE_KEYWORDS)
+        is_excluded = any(kw in title_lower for kw in EXCLUDE_KEYWORDS)
+
+        if is_included and not is_excluded:
+            print(f"  - Khớp bộ lọc: {title} | {href}", flush=True)
             posts.append({"title": title, "link": href, "date": ""})
 
     return posts
@@ -160,13 +188,16 @@ def convert_pdf_to_latex(pdf_bytes):
                 }
             ]
         }],
-        "generationConfig": {"temperature": 0.1}
+        "generationConfig": {"temperature": 0.1,
+                             "maxOutputTokens": 65536
+}
+
     }
 
     last_error = ""
     for model in models_to_try[:5]:
         endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
-        resp = requests.post(endpoint, json=payload, timeout=180)
+        resp = requests.post(endpoint, json=payload, timeout=300)
         if resp.status_code == 200:
             print(f"  -> Chuyển đổi thành công bằng model: {model}", flush=True)
             data = resp.json()
