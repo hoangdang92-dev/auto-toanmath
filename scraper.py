@@ -123,7 +123,8 @@ def convert_pdf_to_latex(pdf_bytes):
     if not GEMINI_API_KEY:
         raise ValueError("Chưa cấu hình GEMINI_API_KEY trong GitHub Secrets!")
 
-        endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent?key={GEMINI_API_KEY}"
+    endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent?key={GEMINI_API_KEY}"
+    b64_pdf = base64.b64encode(pdf_bytes).decode("utf-8")
 
 
     payload = {
