@@ -175,9 +175,17 @@ def convert_pdf_to_latex(pdf_bytes):
     if not models_to_try:
         raise RuntimeError("Không tìm thấy model Gemini nào khả dụng cho API Key này.")
 
+    # Ưu tiên gemini-2.5-flash vì hỗ trợ xuất tới 65.536 token (ít bị cắt ngang hơn 2.0)
+    models_to_try.sort(key=lambda m: (0 if "2.5-flash" in m else 1, m))
+
     b64_pdf = base64.b64encode(pdf_bytes).decode("utf-8")
-    payload = {
-        "contents": [{
+    last_error = ""
+
+    for model in models_to_try[:5]:
+        endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+        
+        contents = [{
+            "role": "user",
             "parts": [
                 {"text": LATEX_PROMPT},
                 {
@@ -187,12 +195,59 @@ def convert_pdf_to_latex(pdf_bytes):
                     }
                 }
             ]
-        }],
-        "generationConfig": {"temperature": 0.1,
-                             "maxOutputTokens": 65536
-}
+        }]
 
-    }
+        full_text = ""
+        model_ok = True
+
+        # Tự động nối tiếp tối đa 5 lần nếu bị cắt ngang (MAX_TOKENS)
+        for part_idx in range(1, 6):
+            payload = {
+                "contents": contents,
+                "generationConfig": {
+                    "temperature": 0.1,
+                    "maxOutputTokens": 65536
+                }
+            }
+
+            resp = requests.post(endpoint, json=payload, timeout=300)
+            if resp.status_code != 200:
+                last_error = f"[{model}] HTTP {resp.status_code}: {resp.text[:300]}"
+                print(f"  -> Thử {model} thất bại ({resp.status_code}), chuyển model khác...", flush=True)
+                model_ok = False
+                break
+
+            data = resp.json()
+            candidate = data["candidates"][0]
+            finish_reason = candidate.get("finishReason", "STOP")
+            chunk = candidate.get("content", {}).get("parts", [{}])[0].get("text", "")
+
+            # Dọn sạch markdown nếu model lỡ chèn vào
+            chunk = re.sub(r"^```latex\s*", "", chunk, flags=re.IGNORECASE)
+            chunk = re.sub(r"```\s*$", "", chunk)
+            full_text += chunk
+
+            print(f"  -> [{model}] Phần {part_idx} xong (trạng thái: {finish_reason}, độ dài: {len(chunk)} ký tự)", flush=True)
+
+            if finish_reason != "MAX_TOKENS":
+                break
+
+            # Nếu bị cắt ngang, lưu lại phần vừa viết và yêu cầu viết tiếp
+            print("  -> Đề dài bị ngắt giữa chừng, đang tự động yêu cầu viết tiếp...", flush=True)
+            contents.append({"role": "model", "parts": [{"text": chunk}]})
+            contents.append({
+                "role": "user",
+                "parts": [{
+                    "text": "Bạn vừa bị ngắt giữa chừng do giới hạn độ dài. Hãy viết tiếp chính xác từ ký tự cuối cùng vừa dừng cho đến hết đề thi, KHÔNG lặp lại phần đã viết và KHÔNG thêm lời giải thích."
+                }]
+            })
+
+        if model_ok and full_text.strip():
+            print(f"  -> Hoàn tất chuyển đổi bằng model: {model} (tổng {len(full_text)} ký tự)", flush=True)
+            return full_text.strip()
+
+    raise RuntimeError(last_error)
+
 
     last_error = ""
     for model in models_to_try[:5]:
