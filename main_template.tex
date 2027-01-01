@@ -1,0 +1,30 @@
+% Template biên dịch 2 phiên bản: Đề học sinh (DE) và Lời giải giáo viên (LG)
+% Yêu cầu đặt file ex_test.sty ở thư mục gốc repo (hoặc styles/ex_test.sty)
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[vietnamese]{babel}
+\usepackage[T5]{fontenc}
+\usepackage[top=1.8cm,bottom=1.8cm,left=1.8cm,right=1.8cm]{geometry}
+\usepackage{amsmath,amssymb,mathrsfs}
+\usepackage{tikz,tkz-tab}
+\usetikzlibrary{arrows,calc,intersections,patterns,shapes}
+
+% Truyền chế độ từ dòng lệnh:
+%   pdflatex "\def\EXAMFILE{...}\def\MODE{DE}\input{main_template.tex}"
+%   pdflatex "\def\EXAMFILE{...}\def\MODE{LG}\input{main_template.tex}"
+\providecommand{\EXAMFILE}{sample.tex}
+\providecommand{\MODE}{LG}
+
+\usepackage{ifthen}
+\ifthenelse{\equal{\MODE}{DE}}{
+  \usepackage[dethi]{ex_test}
+}{
+  \usepackage[loigiai]{ex_test}
+}
+
+\providecommand{\heva}[1]{\left\{\begin{aligned}#1\end{aligned}\right.}
+\providecommand{\hoac}[1]{\left[\begin{aligned}#1\end{aligned}\right.}
+
+\begin{document}
+\input{\EXAMFILE}
+\end{document}
