@@ -1,0 +1,515 @@
+% ====================================================================
+% Tiêu đề    : Đề thi chọn học sinh giỏi Quốc gia môn Toán THPT năm học 2026 – 2027
+% Nguồn      : toanmath
+% Link gốc   : https://toanmath.com/2027/01/de-thi-chon-hoc-sinh-gioi-quoc-gia-mon-toan-thpt-nam-hoc-2026-2027.html
+% PDF nguồn  : https://toanmath.com/toanmath-pdf/de-thi-chon-hoc-sinh-gioi-quoc-gia-mon-toan-thpt-nam-hoc-2026-2027.pdf
+% Khối/Loại  : Toán 11 / HSG
+% Thẻ        : #co-hinh #toan-thuc-te
+% Ngày tạo   : 2027-01-02 (Asia/Ho_Chi_Minh)
+% Model AI   : gemini-flash-latest
+% Số câu     : 7 | Hình TODO còn lại: 0 | TikZ lượt 2: 0
+% Auto-fix   : 19 chỗ (0 tốn token) | Cảnh báo: 7
+% Ma trận    : N:0 H:0 V:1 C:6 | Chương: 0C2:1, 0D8:1, 1C1:1, 1C2:1, 1D2:1, 2D1:1, 2H2:1
+% [CANH BAO] Câu 1: thiếu \choice / \choiceTF / \shortans.
+% [CANH BAO] Câu 2: thiếu \choice / \choiceTF / \shortans.
+% [CANH BAO] Câu 3: thiếu \choice / \choiceTF / \shortans.
+% [CANH BAO] Câu 4: thiếu \choice / \choiceTF / \shortans.
+% [CANH BAO] Câu 5: thiếu \choice / \choiceTF / \shortans.
+% [CANH BAO] Câu 6: thiếu \choice / \choiceTF / \shortans.
+% [CANH BAO] Câu 7: thiếu \choice / \choiceTF / \shortans.
+% ====================================================================
+
+\textbf{BỘ GIÁO DỤC VÀ ĐÀO TẠO} \\
+\textbf{KỲ THI CHỌN HỌC SINH GIỎI QUỐC GIA THPT NĂM HỌC 2026 -- 2027} \\
+\textbf{Môn: TOÁN HỌC}
+
+\vspace{0.5cm}
+\begin{center}
+	\textbf{NGÀY THI THỨ NHẤT: 30/12/2026}
+\end{center}
+
+\begin{ex}%[0D8C2-1]
+Cho $k$ là số nguyên dương, $k \ge 2$. Gọi $S_k$ là tập hợp tất cả các hoán vị của $k$ số nguyên dương đầu tiên. Giả sử $\sigma = (x_1; x_2; \ldots; x_k)$ là một phần tử tùy ý của $S_k$. Đặt
+\[
+T(\sigma) = \sqrt[3]{|x_1 - 1|} + \sqrt[3]{|x_2 - 2|} + \dots + \sqrt[3]{|x_k - k|}.
+\]
+\begin{enumerate}[a)]
+    \item Khi $k = 3$, tìm giá trị lớn nhất của $T(\sigma)$.
+    \item Khi $k = 54$, tìm giá trị lớn nhất của $T(\sigma)$.
+\end{enumerate}
+\loigiai{
+\begin{enumerate}[a)]
+    \item Xét $k = 3$. Ta có:
+    \begin{itemize}
+        \item Nếu $\sigma = (1; 2; 3)$ thì $T(\sigma) = 0$.
+        \item Nếu $\sigma = (1; 3; 2)$ thì $T(\sigma) = 2$.
+        \item Nếu $\sigma = (2; 1; 3)$ thì $T(\sigma) = 2$.
+        \item Nếu $\sigma = (2; 3; 1)$ thì $T(\sigma) = 2 + \sqrt[3]{2}$.
+        \item Nếu $\sigma = (3; 1; 2)$ thì $T(\sigma) = 2 + \sqrt[3]{2}$.
+        \item Nếu $\sigma = (3; 2; 1)$ thì $T(\sigma) = 2\sqrt[3]{2}$.
+    \end{itemize}
+    Vì $2\sqrt[3]{2} < 2 + \sqrt[3]{2}$ nên giá trị lớn nhất của $T(\sigma)$ là $2 + \sqrt[3]{2}$, đạt được khi $\sigma = (2; 3; 1)$ hoặc $\sigma = (3; 1; 2)$.
+
+    \item Xét $k = 54$. Áp dụng bất đẳng thức AM--GM, ta có
+    \begin{align*}
+    T(\sigma) &= \sum_{i=1}^{54} \sqrt[3]{|x_i - i|} = \frac{1}{27} \sum_{i=1}^{54} \sqrt[3]{|x_i - i| \cdot 27 \cdot 27} \\
+    &\le \frac{1}{27} \sum_{i=1}^{54} \frac{|x_i - i| + 27 + 27}{3} = \sum_{i=1}^{54} \frac{|x_i - i| + 54}{27} \\
+    &\le \frac{1}{27} \sum_{i=1}^{54} |x_i - i| + 108 = \frac{1}{27} \sum_{i=1}^{54} \big|(x_i - 27) - (i - 27)\big| + 108 \\
+    &\le \frac{1}{27} \sum_{i=1}^{54} \big(|x_i - 27| + |i - 27|\big) + 108.
+    \end{align*}
+    Vì $\sigma = (x_1; x_2; \dots; x_{54})$ là một hoán vị của $(1; 2; \dots; 54)$ nên $\sum\limits_{i=1}^{54} |x_i - 27| = \sum\limits_{i=1}^{54} |i - 27|$. Do đó
+    \[
+    T(\sigma) \le \frac{2}{27} \sum_{i=1}^{54} |i - 27| + 108 \le \frac{2}{27} \big[(1 + 2 + \dots + 27) + (1 + 2 + \dots + 26)\big] + 108 = 162.
+    \]
+    Với $\sigma = (28; 29; \dots; 54; 1; 2; \dots; 27)$, ta có $|x_i - i| = 27$ với mọi $i = 1, 2, \dots, 54$ nên $T(\sigma) = 54 \times \sqrt[3]{27} = 54 \times 3 = 162$.
+
+    Vậy giá trị lớn nhất của $T(\sigma)$ là $162$.
+\end{enumerate}
+}
+\end{ex}
+
+\begin{ex}%[2H2V2-6]
+Trong không gian với hệ trục tọa độ $Oxyz$, có ba điểm thu sóng được đặt lần lượt tại các điểm $A(4; 6; 0)$, $B(-3; 5; 0)$, $C(1; -3; 0)$. Mặt đất được coi là một phần mặt phẳng $(Oxy)$, $1$ đơn vị đo độ dài trên các trục tọa độ $Ox, Oy, Oz$ ứng với $10\text{ m}$ trên thực tế. Người ta cần đặt tại điểm $I$ ($I$ cách mặt đất $40\text{ m}$) một trạm phát sóng với bán kính phủ sóng $R$ mét sao cho cả ba điểm thu sóng đặt tại $A, B, C$ đều nằm trong vùng phủ sóng. Ở đây vùng phủ sóng được quy ước là tập hợp những điểm $M$ trong không gian sao cho $IM \le R$. Hãy xác định tọa độ điểm $I$ sao cho bán kính vùng phủ sóng $R$ là nhỏ nhất.
+\loigiai{
+Bán kính phủ sóng $R$ tính theo đơn vị tọa độ là $r = \frac{R}{10}$. Để ba điểm thu sóng $A, B, C$ đều nằm trong vùng phủ sóng thì $IA \le r$, $IB \le r$, $IC \le r$.
+
+Ba điểm $A, B, C$ cùng thuộc mặt phẳng $(Oxy)$. Gọi $K(a; b; 0)$ là tâm đường tròn ngoại tiếp tam giác $ABC$. Ta có hệ phương trình:
+\[
+\heva{
+& KA^2 = KB^2 \\
+& KA^2 = KC^2
+}
+\Leftrightarrow
+\heva{
+& (a - 4)^2 + (b - 6)^2 = (a + 3)^2 + (b - 5)^2 \\
+& (a - 4)^2 + (b - 6)^2 = (a - 1)^2 + (b + 3)^2
+}
+\Leftrightarrow
+\heva{
+& 7a + b = 9 \\
+& a + 3b = 7
+}
+\Leftrightarrow
+\heva{
+& a = 1 \\
+& b = 2.
+}
+\]
+Suy ra $K(1; 2; 0)$, $\vec{KA} = (3; 4; 0)$, $\vec{KB} = (-4; 3; 0)$, $\vec{KC} = (0; -5; 0)$, $KA = KB = KC = 5$ và
+\[
+4\vec{KA} + 3\vec{KB} + 5\vec{KC} = (12 - 12 + 0; 16 + 9 - 25; 0) = \vec{0}.
+\]
+Xét biểu thức:
+\begin{align*}
+P &= 4IA^2 + 3IB^2 + 5IC^2 \\
+&= 4(\vec{IK} + \vec{KA})^2 + 3(\vec{IK} + \vec{KB})^2 + 5(\vec{IK} + \vec{KC})^2 \\
+&= (4 + 3 + 5)IK^2 + 2\vec{IK} \cdot (4\vec{KA} + 3\vec{KB} + 5\vec{KC}) + 4KA^2 + 3KB^2 + 5KC^2 \\
+&= 12IK^2 + 2\vec{IK} \cdot \vec{0} + 12 \cdot 5^2 = 12(IK^2 + 25).
+\end{align*}
+Vì $K \in (Oxy)$ nên $IK \ge \mathrm{d}(I, (Oxy)) = |z_I| = \frac{40}{10} = 4 \Rightarrow IK^2 \ge 16$. Do đó
+\[
+P = 12(IK^2 + 25) \ge 12 \cdot (16 + 25) = 12 \cdot 41.
+\]
+Mặt khác, do $IA \le r$, $IB \le r$, $IC \le r$, ta có:
+\[
+P = 4IA^2 + 3IB^2 + 5IC^2 \le 4r^2 + 3r^2 + 5r^2 = 12r^2.
+\]
+Từ đó suy ra $12r^2 \ge 12 \cdot 41 \Leftrightarrow r \ge \sqrt{41} \Leftrightarrow R = 10r \ge 10\sqrt{41}\text{ (m)}$.
+
+Dấu bằng xảy ra khi và chỉ khi:
+\[
+\heva{
+& IK = \mathrm{d}(I, (Oxy)) = 4 \\
+& IA = IB = IC = \sqrt{41}.
+}
+\]
+Điều này tương đương với $K(1; 2; 0)$ là hình chiếu vuông góc của $I$ lên mặt phẳng $(Oxy)$ và $|z_I| = 4$. Với trạm phát sóng đặt phía trên mặt đất, ta có $z_I = 4$.
+
+Vậy tọa độ điểm cần đặt trạm phát sóng là $I(1; 2; 4)$.
+}
+\end{ex}
+
+\begin{ex}%[2D1C3-4]
+\begin{enumerate}[a)]
+    \item Cho hai đa thức $f(x) = 2x^2 + x + 5$, $g(x) = x^2 + 6x + 1$. Chứng minh
+    \[
+    \max_{[0; 1]} f(x) = \max_{[0; 1]} g(x) \quad \text{và} \quad \max_{[2; 4]} f(x) = \max_{[2; 4]} g(x).
+    \]
+    \item Cho $n$ là số nguyên dương lớn hơn hoặc bằng $2026$. Trên trục số $Ox$, cho $n$ đoạn $[a_1; b_1], [a_2; b_2], \dots, [a_n; b_n]$ đôi một không có điểm chung và $n$ số thực tùy ý $M_1, M_2, \dots, M_n$. Có hay không hai đa thức phân biệt $\mathrm{P}(x), Q(x)$ với hệ số thực có cùng bậc $n$ sao cho
+    \[
+    \max_{[a_i; b_i]} P(x) = \max_{[a_i; b_i]} Q(x) = M_i, \quad \forall i = \overline{1, n}?
+    \]
+\end{enumerate}
+\loigiai{
+\begin{enumerate}[a)]
+    \item Với mọi $x \ge 0$, ta có $f'(x) = 4x + 1 > 0$ và $g'(x) = 2x + 6 > 0$ nên cả hai hàm số đều đồng biến trên $[0; +\infty)$. Do đó:
+    \begin{align*}
+    \max_{[0; 1]} f(x) &= f(1) = 8 = g(1) = \max_{[0; 1]} g(x), \\
+    \max_{[2; 4]} f(x) &= f(4) = 41 = g(4) = \max_{[2; 4]} g(x).
+    \end{align*}
+
+    \item Câu trả lời là \textbf{tồn tại}!
+
+    Không mất tính tổng quát, giả sử $a_1 \le b_1 < a_2 \le b_2 < \dots < a_n \le b_n$.
+
+    \textbf{Bổ đề:} Nếu hai đa thức $\mathrm{P}(x), Q(x)$ thỏa mãn $\max\limits_{[a; b]} \mathrm{P}(x) = \max\limits_{[a; b]} Q(x)$ thì tồn tại $c \in [a; b]$ sao cho $\mathrm{P}(c) = Q(c)$.
+
+    \textit{Chứng minh bổ đề:} Do $\mathrm{P}(x), Q(x)$ liên tục trên $[a; b]$ nên tồn tại $u, v \in [a; b]$ sao cho
+    \[
+    P(u) = \max_{[a; b]} P(x) = \max_{[a; b]} Q(x) = Q(v).
+    \]
+    Suy ra $\mathrm{P}(u) - Q(u) \ge 0$ và $\mathrm{P}(v) - Q(v) \le 0$. Theo định lý giá trị trung gian, tồn tại $c \in [a; b]$ nằm giữa $u$ và $v$ sao cho $\mathrm{P}(c) = Q(c)$. Bổ đề được chứng minh.
+
+    Ta chứng minh bằng quy nạp theo $n$ rằng: với mọi đa thức $F(x)$, luôn tồn tại duy nhất đa thức $\mathrm{P}(x)$ có bậc không quá $n - 1$ sao cho
+    \begin{equation}
+    \max_{[a_i; b_i]} \big(F(x) + P(x)\big) = M_i, \quad \forall i = \overline{1, n}. \tag{1}
+    \end{equation}
+    Thật vậy, nếu có hai đa thức $\mathrm{P}(x), Q(x)$ cùng thỏa mãn (1) thì theo bổ đề, đa thức $\mathrm{P}(x) - Q(x)$ có ít nhất $n$ nghiệm phân biệt (mỗi đoạn $[a_i; b_i]$ chứa ít nhất một nghiệm). Mà $\mathrm{P}(x), Q(x)$ đều có bậc không quá $n - 1$ nên $\mathrm{P}(x) \equiv Q(x)$.
+
+    Do đó ta chỉ cần chứng minh sự tồn tại của đa thức $\mathrm{P}(x)$.
+    \begin{itemize}
+        \item Với $n = 1$, chọn $\mathrm{P}(x) = M_1 - \max\limits_{[a_1; b_1]} F(x)$ là hằng số (bậc $0$), khẳng định đúng.
+        \item Giả sử khẳng định đúng với $n - 1$ ($n \ge 2$). Ta chứng minh khẳng định đúng với $n$.
+    \end{itemize}
+    Với mỗi $t \in \mathbb{R}$, áp dụng giả thiết quy nạp cho đa thức $F(x) + tx^{n-1}$, tồn tại duy nhất đa thức $P_t(x)$ có bậc không quá $n - 2$ sao cho
+    \[
+    \max_{[a_i; b_i]} \big(F(x) + tx^{n-1} + P_t(x)\big) = M_i, \quad \forall i = \overline{1, n - 1}.
+    \]
+    Đặt $f(t) = \max\limits_{[a_n; b_n]} \big(F(x) + tx^{n-1} + P_t(x)\big)$.
+
+    Xét hai số thực $t > s$. Theo bổ đề, trên mỗi đoạn $[a_i; b_i]$ với $i = \overline{1, n - 1}$ tồn tại $c_i$ sao cho
+    \[
+    F(c_i) + tc_i^{n-1} + P_t(c_i) = F(c_i) + sc_i^{n-1} + P_s(c_i).
+    \]
+    Suy ra đa thức $(t - s)x^{n-1} + P_t(x) - P_s(x)$ có $n - 1$ nghiệm phân biệt $c_1, c_2, \dots, c_{n-1}$. Mặt khác, đa thức này có bậc $n - 1$ và hệ số cao nhất là $t - s$, do đó:
+    \[
+    (t - s)x^{n-1} + P_t(x) - P_s(x) = (t - s)(x - c_1)(x - c_2)\dots(x - c_{n-1}).
+    \]
+    Với mọi $x \in [a_n; b_n]$, ta có $0 < a_n - b_{n-1} \le x - c_i \le b_n - a_1$ với mọi $i = \overline{1, n - 1}$. Do đó:
+    \[
+    (t - s)(a_n - b_{n-1})^{n-1} \le (t - s)x^{n-1} + P_t(x) - P_s(x) \le (t - s)(b_n - a_1)^{n-1}.
+    \]
+    Cộng $F(x) + sx^{n-1} + P_s(x)$ vào cả ba vế rồi lấy giá trị lớn nhất trên đoạn $[a_n; b_n]$, ta được:
+    \begin{equation}
+    (t - s)(a_n - b_{n-1})^{n-1} \le f(t) - f(s) \le (t - s)(b_n - a_1)^{n-1}. \tag{2}
+    \end{equation}
+    Từ (2) suy ra $|f(t) - f(s)| \le (b_n - a_1)^{n-1} |t - s|$ với mọi $t, s \in \mathbb{R}$, nên hàm số $f$ liên tục trên $\mathbb{R}$.
+
+    Đồng thời, khi cho $t \to +\infty$ thì $f(t) \to +\infty$, và khi $t \to -\infty$ thì $f(t) \to -\infty$.
+
+    Theo định lý giá trị trung gian, tồn tại $t_0 \in \mathbb{R}$ sao cho $f(t_0) = M_n$.
+
+    Khi đó chọn $\mathrm{P}(x) = t_0 x^{n-1} + P_{t_0}(x)$ thì $\mathrm{P}(x)$ có bậc không quá $n - 1$ và thỏa mãn (1).
+
+    Theo nguyên lý quy nạp, khẳng định được chứng minh.
+
+    \textbf{Trở lại bài toán:}
+    Áp dụng khẳng định trên lần lượt với $F(x) = x^n$ và $F(x) = 2x^n$, tồn tại hai đa thức $A(x), B(x)$ có bậc không quá $n - 1$ sao cho
+    \[
+    \max_{[a_i; b_i]} \big(x^n + A(x)\big) = \max_{[a_i; b_i]} \big(2x^n + B(x)\big) = M_i, \quad \forall i = \overline{1, n}.
+    \]
+    Chọn $\mathrm{P}(x) = x^n + A(x)$ và $Q(x) = 2x^n + B(x)$. Khi đó $\mathrm{P}(x), Q(x)$ là hai đa thức phân biệt có cùng bậc $n$ thỏa mãn yêu cầu bài toán.
+\end{enumerate}
+}
+\end{ex}
+
+\begin{ex}%[0C2C1-1]
+Bạn An chơi trò chơi ghi lên bảng các cặp số. Ban đầu trên bảng chỉ ghi sẵn cặp số $(1; 15)$. Ở mỗi lượt chơi, bạn An thực hiện một trong các thuật toán sau:
+\begin{itemize}
+    \item[*] \textbf{Thuật toán $T_1$:} Bạn An chọn ra một cặp số $(x; y)$ đã xuất hiện trên bảng và viết thêm lên bảng cặp số $(x + 2y; 7x + 8y)$ hoặc cặp số $(-y; x + 4y)$.
+    \item[*] \textbf{Thuật toán $T_2$:} Bạn An chọn ra hai cặp số $(x; y), (z; t)$ đã xuất hiện trên bảng và viết thêm lên bảng cặp số $(x - z; y - t)$.
+\end{itemize}
+\begin{enumerate}[a)]
+    \item Chỉ ra cách thực hiện các thuật toán trên sao cho cặp số $(128; -524)$ xuất hiện trên bảng.
+    \item Sau hữu hạn lần bạn An thực hiện các thuật toán trên, cặp số $(2026; 2030)$ có xuất hiện trên bảng hay không?
+\end{enumerate}
+\loigiai{
+\begin{enumerate}[a)]
+    \item Ta có thể thực hiện theo các bước sau:
+    \begin{itemize}
+        \item \textbf{Bước 1:} Áp dụng thuật toán $T_1$ dạng $(x + 2y; 7x + 8y)$ cho cặp số ban đầu $(1; 15)$, ta viết thêm cặp số:
+        \[
+        (1 + 2 \cdot 15; 7 \cdot 1 + 8 \cdot 15) = (31; 127).
+        \]
+        \item \textbf{Bước 2:} Áp dụng thuật toán $T_1$ dạng $(-y; x + 4y)$ cho cặp số $(31; 127)$, ta viết thêm cặp số:
+        \[
+        (-127; 31 + 4 \cdot 127) = (-127; 539).
+        \]
+        \item \textbf{Bước 3:} Áp dụng thuật toán $T_2$ cho hai cặp số $(1; 15)$ và $(-127; 539)$ theo thứ tự đó, ta viết thêm cặp số:
+        \[
+        \big(1 - (-127); 15 - 539\big) = (128; -524).
+        \]
+    \end{itemize}
+    Vậy sau ba lượt chơi, cặp số $(128; -524)$ xuất hiện trên bảng.
+
+    \item Ta chứng minh bằng quy nạp theo số lượt chơi rằng: mọi cặp số $(x; y)$ xuất hiện trên bảng đều thỏa mãn
+    \begin{equation}
+    y - 2x \ \vdots \ 13. \tag{*}
+    \end{equation}
+    \begin{itemize}
+        \item Ban đầu, trên bảng có cặp số $(1; 15)$. Ta có $15 - 2 \cdot 1 = 13 \ \vdots \ 13$, mệnh đề đúng.
+        \item Giả sử sau $k$ lượt chơi, mọi cặp số trên bảng đều thỏa mãn (*). Xét lượt chơi thứ $k + 1$:
+        \begin{itemize}
+            \item Nếu An áp dụng thuật toán $T_1$ đối với cặp số $(x; y)$, theo giả thiết quy nạp ta có $y - 2x \ \vdots \ 13$.
+
+            Nếu viết thêm $(x + 2y; 7x + 8y)$:
+            \[
+            (7x + 8y) - 2(x + 2y) = 5x + 4y = 13x + 4(y - 2x) \ \vdots \ 13.
+            \]
+            Nếu viết thêm $(-y; x + 4y)$:
+            \[
+            (x + 4y) - 2(-y) = x + 6y = 13x + 6(y - 2x) \ \vdots \ 13.
+            \]
+            \item Nếu An áp dụng thuật toán $T_2$ đối với hai cặp số $(x; y)$ và $(z; t)$, theo giả thiết quy nạp ta có $(y - 2x) \ \vdots \ 13$ và $(t - 2z) \ \vdots \ 13$. Khi đó đối với cặp số $(x - z; y - t)$:
+            \[
+            (y - t) - 2(x - z) = (y - 2x) - (t - 2z) \ \vdots \ 13.
+            \]
+        \end{itemize}
+    \end{itemize}
+    Như vậy, mọi cặp số mới được sinh ra đều thỏa mãn điều kiện (*).
+
+    Theo nguyên lý quy nạp toán học, sau hữu hạn bước thì mọi cặp số $(x; y)$ trên bảng đều thỏa mãn $y - 2x \ \vdots \ 13$.
+
+    Đối với cặp số $(2026; 2030)$, ta có:
+    \[
+    2030 - 2 \cdot 2026 = 2030 - 4052 = -2022 = -156 \cdot 13 + 6 \not\vdots \ 13.
+    \]
+    Vậy cặp số $(2026; 2030)$ không thể xuất hiện trên bảng.
+\end{enumerate}
+}
+\end{ex}
+
+\vspace{0.5cm}
+\begin{center}
+	\textbf{NGÀY THI THỨ HAI: 31/12/2026}
+\end{center}
+
+\begin{ex}%[1D2C2-5]
+Xét hai đa thức khác hằng $f(x), g(x)$ với hệ số nguyên thỏa mãn điều kiện sau: Có vô số số nguyên dương $n$ sao cho $f(n) \ \vdots \ g(n)$ $(*)$.
+\begin{enumerate}[a)]
+    \item Chỉ ra hai đa thức khác hằng $f(x), g(x)$ với hệ số nguyên thỏa mãn điều kiện $(*)$ sao cho tồn tại số nguyên dương $m$ mà $f(m) \ \not\vdots \ g(m)$.
+    \item Chứng minh tồn tại một cấp số cộng $(a_k)_{k=1}^{+\infty}$ với công sai $d > 0$ sao cho $f(a_k) \ \vdots \ g(a_k)$ với mọi $k \in \mathbb{N}^*$.
+\end{enumerate}
+\loigiai{
+\begin{enumerate}[a)]
+    \item Chọn $f(x) = x^2$ và $g(x) = 2x$. Khi đó:
+    \[
+    \frac{f(n)}{g(n)} = \frac{n^2}{2n} = \frac{n}{2}.
+    \]
+    Với mọi số nguyên dương chẵn $n$, ta có $\frac{n}{2} \in \mathbb{Z}$, tức là $f(n) \ \vdots \ g(n)$ với vô số số nguyên dương $n$.
+
+    Tuy nhiên, với $m = 1$, ta có $f(1) = 1$ không chia hết cho $g(1) = 2$.
+
+    Vậy hai đa thức $f(x) = x^2$ và $g(x) = 2x$ thỏa mãn yêu cầu.
+
+    \item Chia $f(x)$ cho $g(x)$ trong trường số hữu tỉ $\mathbb{Q}[x]$, ta có:
+    \[
+    d_0 \cdot f(x) = g(x)Q_0(x) + R_0(x),
+    \]
+    với $d_0 \in \mathbb{N}^*$, $Q_0, R_0 \in \mathbb{Z}[x]$ và $\deg R_0 < \deg g$ hoặc $R_0(x) \equiv 0$.
+
+    Giả sử $R_0(x) \not\equiv 0$. Vì $\deg R_0 < \deg g$ nên khi $n \to +\infty$, ta có $\lim\limits_{n \to +\infty} \frac{R_0(n)}{g(n)} = 0$.
+
+    Do đó, với mọi số nguyên dương $n$ đủ lớn, ta có $0 < |R_0(n)| < |g(n)|$.
+
+    Theo giả thiết $(*)$, tồn tại vô số số nguyên dương $n$ sao cho $f(n) \ \vdots \ g(n)$. Chọn một số $n$ như vậy thỏa mãn $n$ đủ lớn, khi đó $g(n) \mid d_0 \cdot f(n)$, suy ra $g(n) \mid R_0(n)$. Điều này mâu thuẫn với $0 < |R_0(n)| < |g(n)|$.
+
+    Do đó, bắt buộc $R_0(x) \equiv 0$. Khi đó tồn tại số nguyên dương $d$ và đa thức $Q(x) \in \mathbb{Z}[x]$ sao cho:
+    \[
+    d \cdot f(x) = g(x)Q(x).
+    \]
+    Theo giả thiết $(*)$, do $g(x)$ chỉ có hữu hạn nghiệm nên tồn tại số nguyên dương $a$ sao cho $g(a) \mid f(a)$ và $g(n) \ne 0$ với mọi $n \ge a$.
+
+    Khi đó:
+    \[
+    Q(a) = d \cdot \frac{f(a)}{g(a)} \ \vdots \ d.
+    \]
+    Xét cấp số cộng $(a_k)_{k=1}^{+\infty}$ xác định bởi $a_k = a + (k - 1)d$ với công sai $d > 0$.
+
+    Vì $Q(x) \in \mathbb{Z}[x]$ nên với mọi $k \in \mathbb{N}^*$, ta có:
+    \[
+    Q(a_k) \equiv Q(a) \pmod{a_k - a}.
+    \]
+    Mà $a_k - a = (k - 1)d \ \vdots \ d$, do đó:
+    \[
+    Q(a_k) \equiv Q(a) \equiv 0 \pmod{d} \implies Q(a_k) \ \vdots \ d.
+    \]
+    Từ đó suy ra:
+    \[
+    \frac{f(a_k)}{g(a_k)} = \frac{Q(a_k)}{d} \in \mathbb{Z}, \quad \forall k \in \mathbb{N}^*,
+    \]
+    tức là $f(a_k) \ \vdots \ g(a_k)$ với mọi $k \in \mathbb{N}^*$.
+
+    Vậy tồn tại cấp số cộng $(a_k)_{k=1}^{+\infty}$ thỏa mãn yêu cầu bài toán.
+\end{enumerate}
+}
+\end{ex}
+
+\begin{ex}%[1C1C6-4]
+Cho tam giác $ABC$ cố định có $\widehat{BAC} < 90^\circ$. Hai đường thẳng thay đổi $d_1, d_2$ đi qua $A$ và luôn vuông góc với nhau. Gọi $X$ và $Y$ lần lượt là giao điểm thứ hai của $d_1$ và $d_2$ với đường tròn tâm $B$ bán kính $BA$ và đường tròn tâm $C$ bán kính $CA$ tương ứng (trong trường hợp đường thẳng tiếp xúc với đường tròn tại $A$, ta quy ước giao điểm là $A$).
+\begin{enumerate}[a)]
+    \item Khi đường thẳng $BC$ cắt đường thẳng $XY$ tại điểm $D$ khác $B, C, X, Y$, ta gọi $S$ là giao điểm khác $D$ của hai đường tròn ngoại tiếp các tam giác $BXD$ và $CYD$. Chứng minh
+    \[
+    \frac{SB}{SC} = \frac{AB}{AC} \quad \text{và} \quad \widehat{BSC} = 180^\circ - \widehat{BAC}.
+    \]
+    \item Tìm tất cả các điểm cố định $P$ trên mặt phẳng sao cho hình chiếu vuông góc của $P$ lên đường thẳng $XY$ luôn thuộc một đường tròn cố định khi $d_1, d_2$ thay đổi.
+\end{enumerate}
+\loigiai{
+\begin{center}
+\begin{tikzpicture}[scale=0.85, font=\footnotesize]
+    \coordinate (A) at (2, 3.5);
+    \coordinate (B) at (0, 0);
+    \coordinate (C) at (7, 0);
+    % d1 và d2 vuông góc tại A
+    \coordinate (X) at (-1.5, -1.5);
+    \coordinate (Y) at (9.5, -0.8);
+    \coordinate (D) at (6, 0);
+    \coordinate (S) at (2.4, 1.8);
+
+    \draw (A) -- (B) -- (C) -- cycle;
+    \draw (A) -- (X);
+    \draw (A) -- (Y);
+    \draw (X) -- (Y);
+    \draw (B) -- (D);
+    \draw (S) -- (B);
+    \draw (S) -- (C);
+    \draw (S) -- (X);
+    \draw (S) -- (Y);
+    \draw (S) -- (D);
+
+    \fill (A) circle (1.5pt) node[above] {$A$};
+    \fill (B) circle (1.5pt) node[below left] {$B$};
+    \fill (C) circle (1.5pt) node[below right] {$C$};
+    \fill (X) circle (1.5pt) node[below left] {$X$};
+    \fill (Y) circle (1.5pt) node[right] {$Y$};
+    \fill (D) circle (1.5pt) node[below] {$D$};
+    \fill (S) circle (1.5pt) node[above right] {$S$};
+\end{tikzpicture}
+\end{center}
+\begin{enumerate}[a)]
+    \item Tứ giác $BXDS$ và $CYDS$ nội tiếp nên:
+    \[
+    \widehat{SXB} = \widehat{SDB} = \widehat{SDC} = \widehat{SYC} \quad \text{và} \quad \widehat{SBX} = \widehat{SDY} = \widehat{SCY}.
+    \]
+    Do đó $\triangle SBX \backsim \triangle SCY$ (g.g), suy ra
+    \[
+    \frac{SB}{SC} = \frac{BX}{CY}.
+    \]
+    Do $X \in (B; BA)$ và $Y \in (C; CA)$ nên $BX = BA$ và $CY = CA$. Do đó:
+    \[
+    \frac{SB}{SC} = \frac{AB}{AC}.
+    \]
+    Mặt khác, từ sự đồng dạng của hai tam giác trên ta có $\widehat{BSC} = \widehat{XSY}$. Lại có:
+    \begin{align*}
+    \widehat{BSC} &= \widehat{XSY} = \widehat{XSD} + \widehat{DSY} = \widehat{XBD} + \widehat{YCD} \\
+    &= (360^\circ - \widehat{B} - \widehat{ABX}) + (180^\circ - \widehat{C} - \widehat{ACY}) \\
+    &= 540^\circ - \widehat{B} - \widehat{C} - (180^\circ - 2\widehat{BAX}) - (180^\circ - 2\widehat{CAY}) \\
+    &= 180^\circ - \widehat{B} - \widehat{C} + 2(\widehat{BAX} + \widehat{CAY}) \\
+    &= \widehat{A} + 2(90^\circ - \widehat{A}) = 180^\circ - \widehat{A} = 180^\circ - \widehat{BAC}.
+    \end{align*}
+
+    \item Lấy $C'$ đối xứng với $C$ qua $A$. Vì $\frac{SB}{SC} = \frac{AB}{AC'}$ và $\widehat{BSC} = \widehat{BAC'}$ nên $\triangle SBC \backsim \triangle ABC'$ (c.g.c). Vì $S$ và $A$ cùng phía đối với $BC$ nên điểm $S$ là cố định.
+
+    Gọi $O$ là hình chiếu vuông góc của $S$ lên $BC$ và $T$ là điểm đối xứng của $S$ qua $BC$. Ta chứng minh hai điểm $S$ và $T$ là tất cả các điểm cần tìm.
+
+    \textbf{Bước 1: Chứng minh $S$ và $T$ thỏa mãn.}
+
+    Gọi $H, K, M$ lần lượt là hình chiếu vuông góc của $S, T, O$ lên $XY$.
+
+    Vì $\triangle SBX \backsim \triangle SCY$ cùng hướng nên phép vị tự quay tâm $S$ biến $B \to C$ đồng thời biến $X \to Y$. Điều này đúng với mọi vị trí của $d_1, d_2$.
+
+    Suy ra $\triangle SBC \backsim \triangle SXY$ cùng hướng. Do đó phép vị tự quay tâm $S$ biến $B$ thành $X$ cũng biến $C$ thành $Y$, biến đường thẳng $BC$ thành đường thẳng $XY$ và biến hình chiếu $O$ thành hình chiếu $H$.
+
+    Suy ra:
+    \[
+    \frac{SH}{SX} = \frac{SO}{SB} \quad \text{và} \quad (\vec{SX}, \vec{SH}) \equiv (\vec{SB}, \vec{SO}) \pmod{360^\circ}.
+    \]
+    Do đó phép vị tự quay cố định tâm $S$ biến $B$ thành $O$ cũng biến $X$ thành $H$.
+
+    Khi $d_1$ thay đổi, $X$ chạy trên đường tròn $(B; BA)$ nên $H$ chạy trên toàn bộ đường tròn $(O)$ có bán kính:
+    \[
+    R = \frac{SO}{SB} \cdot BA.
+    \]
+    Do $O$ là trung điểm của $ST$ nên $M$ là trung điểm của $HK$. Từ đó suy ra $OK = OH = R$.
+
+    Vậy hình chiếu vuông góc của cả $S$ và $T$ lên $XY$ luôn thuộc đường tròn cố định $(O; R)$.
+
+    \textbf{Bước 2: Chứng minh không còn điểm nào khác thỏa mãn.}
+
+    Giả sử hình chiếu vuông góc của điểm cố định $P$ lên $XY$ luôn thuộc đường tròn cố định $(\mathcal{I}; r)$. Xét $P \ne S$. Do $\widehat{BAC} < 90^\circ$ nên $BC < BC'$. Từ $\triangle SBC \backsim \triangle ABC'$ suy ra $\frac{SO}{R} = \frac{SB}{AB} = \frac{BC}{BC'} < 1$, do đó $S$ nằm trong đường tròn $(O)$.
+
+    Qua $S$ kẻ một dây $H_1H_2$ bất kì của $(O)$. Vì $H$ chạy trên toàn bộ $(O)$ nên hai đường thẳng $\ell_1, \ell_2$ vuông góc với $H_1H_2$ tại $H_1, H_2$ là hai vị trí của $XY$.
+
+    Gọi $P_1, P_2$ lần lượt là hình chiếu của $P$ lên $\ell_1, \ell_2$. Đoạn $H_1H_2$ và $P_1P_2$ là các đoạn vuông góc chung của $\ell_1, \ell_2$ nên có cùng đường trung trực. Do $OH_1 = OH_2$ và $\mathcal{I}P_1 = \mathcal{I}P_2$ nên đường trung trực này đi qua cả $O$ và $\mathcal{I}$. Chọn hai dây qua $S$ có phương khác nhau, ta suy ra $\mathcal{I} \equiv O$.
+
+    Chọn dây $H_1H_2$ đi qua $P$, ta có $P_1 \equiv H_1$, do đó $r = OH_1 = R$. Do đó hình chiếu của $P, S, T$ lên $XY$ luôn cùng thuộc $(O; R)$.
+
+    Nếu $P \ne T$, chọn một vị trí của $XY$ không vuông góc với bất kỳ đường thẳng nào trong các đường thẳng $PS, PT, ST$, khi đó hình chiếu của ba điểm $P, S, T$ là ba điểm phân biệt thẳng hàng cùng thuộc $(O; R)$, điều này vô lý.
+
+    \textbf{Kết luận:} Tất cả các điểm cần tìm là điểm $S$ và điểm $T$ đối xứng với $S$ qua $BC$.
+\end{enumerate}
+}
+\end{ex}
+
+\begin{ex}%[1C2C1-3]
+Trên mặt phẳng, người ta đánh dấu $N$ điểm phân biệt ($N \ge 10^7$). Một số cặp điểm đánh dấu được nối với nhau bằng các cạnh kết nối một chiều. Biết rằng hai điều kiện sau được thỏa mãn:
+\begin{enumerate}[i)]
+    \item Mỗi cặp điểm đánh dấu được nối với nhau bởi không quá 1 cạnh kết nối một chiều;
+    \item Chỉ có đúng 3 cạnh kết nối một chiều đi ra khỏi từ mỗi điểm đánh dấu.
+\end{enumerate}
+Chứng minh ta có thể chia tập hợp $N$ điểm đánh dấu đó thành không quá $58\,100$ nhóm sao cho mỗi cạnh kết nối một chiều chỉ nối hai điểm đánh dấu thuộc hai nhóm khác nhau và đối với hai nhóm bất kì, tất cả các cạnh kết nối một chiều có các đầu mút thuộc hai nhóm đó đều có cùng hướng (hoặc tất cả đều từ nhóm thứ nhất đi đến nhóm thứ hai hoặc ngược lại).
+\loigiai{
+Quy ước ký hiệu $A \to B$ nếu có một cạnh kết nối một chiều đi từ $A$ đến $B$.
+
+\textbf{Bổ đề:} Cho $n$ điểm phân biệt. Một số cặp điểm được nối với nhau bởi các mũi tên sao cho từ mỗi điểm có không quá $k$ mũi tên đi ra. Khi đó, ta có thể tô màu $n$ điểm đã cho bằng $2k + 1$ màu sao cho hai đầu mút của mỗi mũi tên có màu khác nhau.
+\begin{itemize}
+    \item \textit{Chứng minh bổ đề:} Ta quy nạp theo $n$. Với $n = 1$, bổ đề hiển nhiên đúng. Giả sử đúng đến $n - 1$ điểm.
+    \item Với đồ thị có $n$ điểm, tổng số mũi tên không vượt quá $kn$. Theo nguyên lý Dirichlet, tồn tại ít nhất một điểm $A$ có không quá $k$ mũi tên đi vào.
+    \item Do điểm $A$ có không quá $k$ mũi tên đi ra và không quá $k$ mũi tên đi vào nên có không quá $2k$ điểm nối với $A$.
+    \item Bỏ điểm $A$ cùng các cạnh liên thuộc, tô màu $n - 1$ điểm còn lại bằng $2k + 1$ màu (theo giả thiết quy nạp). Vì $A$ kề với không quá $2k$ điểm nên trong $2k + 1$ màu luôn còn ít nhất 1 màu chưa dùng cho các điểm kề $A$, ta dùng màu đó tô cho $A$. Bổ đề được chứng minh.
+\end{itemize}
+
+\textbf{Bước 1: Xây dựng cách tô màu cho $N$ điểm.}
+\begin{itemize}
+    \item Trên tập hợp $N$ điểm, ta vẽ một mũi tên đỏ từ $A$ đến $B$ nếu $A \to B$ hoặc tồn tại điểm $C$ sao cho $A \to C \to B$.
+    \item Do từ mỗi điểm có đúng $3$ cạnh đi ra nên số mũi tên đỏ đi ra từ một điểm không vượt quá $3 + 3^2 = 12$.
+    \item Áp dụng Bổ đề với $k = 12$, ta có thể tô màu $N$ điểm đã cho bằng $2 \cdot 12 + 1 = 25$ màu sao cho hai đầu mút của mỗi mũi tên đỏ được tô bởi hai màu khác nhau.
+    \item Như vậy, nếu hai điểm cùng màu thì không thể đi từ điểm này đến điểm kia theo chiều mũi tên qua không quá $2$ cạnh.
+\end{itemize}
+
+\textbf{Bước 2: Xây dựng cách phân chia nhóm.}
+\begin{itemize}
+    \item Với mỗi điểm $A$, gọi $m(A)$ là màu của $A$ và $T(A)$ là tập hợp các màu của ba điểm mà từ $A$ có cạnh đi tới.
+    \item Hai điểm $A, B$ được xếp vào cùng một nhóm khi và chỉ khi:
+    \[
+    m(A) = m(B) \quad \text{và} \quad T(A) = T(B).
+    \]
+    \item Với mỗi màu cố định của điểm $A$ (có 25 màu), do không có mũi tên đỏ nối hai điểm cùng màu nên $m(A) \notin T(A)$. Do đó $T(A)$ là tập con gồm từ $1$ đến $3$ màu lấy từ $24$ màu còn lại:
+    \begin{itemize}
+        \item Nếu ba điểm đến cùng màu: có $24$ cách.
+        \item Nếu ba điểm đến có đúng hai màu: có $\mathrm{C}_{24}^2 = 276$ cách.
+        \item Nếu ba điểm đến có ba màu đôi một khác nhau: có $\mathrm{C}_{24}^3 = 2024$ cách.
+    \end{itemize}
+    Do đó, ứng với mỗi màu của $A$, số nhóm tạo thành không vượt quá:
+    \[
+    24 + 276 + 2024 = 2324 \text{ nhóm}.
+    \]
+    Tổng số nhóm trên toàn bộ $25$ màu không vượt quá:
+    \[
+    25 \times 2324 = 58\,100 \text{ nhóm}.
+    \]
+\end{itemize}
+
+\textbf{Bước 3: Chứng minh cách phân chia nhóm thỏa mãn yêu cầu.}
+\begin{itemize}
+    \item Hai đầu mút của mỗi cạnh luôn có màu khác nhau (theo Bước 1), do đó chúng thuộc hai nhóm khác nhau.
+    \item Giả sử phản chứng tồn tại hai nhóm $X, Y$ và các điểm $A_1, A_2 \in X$, $B_1, B_2 \in Y$ sao cho $A_1 \to B_1$ và $B_2 \to A_2$.
+    \item Vì $A_1, A_2 \in X$ nên $m(A_1) = m(A_2)$. Vì $B_1, B_2 \in Y$ nên $T(B_1) = T(B_2)$.
+    \item Do $B_2 \to A_2$ nên $m(A_2) \in T(B_2) \implies m(A_1) \in T(B_1)$.
+    \item Điều này nghĩa là từ $B_1$ có một cạnh nối tới một điểm $C$ có màu $m(C) = m(A_1)$.
+    \item Vì mỗi cặp điểm có không quá $1$ cạnh nối nên $C \ne A_1$.
+    \item Khi đó ta có đường đi $A_1 \to B_1 \to C$, tức là có một mũi tên đỏ nối từ $A_1$ đến $C$. Theo cách tô màu ở Bước 1, hai điểm $A_1$ và $C$ phải có màu khác nhau, mâu thuẫn với $m(C) = m(A_1)$.
+\end{itemize}
+Vậy đối với hai nhóm bất kỳ, tất cả các cạnh kết nối giữa chúng đều có cùng hướng. Ta có điều phải chứng minh.
+}
+\end{ex}

@@ -1,0 +1,809 @@
+% ====================================================================
+% Tiêu đề    : Đề thi thử TN THPT 2027 lần 1 môn Toán trường THPT Bãi Cháy – Quảng Ninh
+% Nguồn      : toanmath
+% Link gốc   : https://toanmath.com/2026/12/de-thi-thu-tn-thpt-2027-lan-1-mon-toan-truong-thpt-bai-chay-quang-ninh.html
+% PDF nguồn  : https://toanmath.com/toanmath-pdf/de-thi-thu-tn-thpt-2027-lan-1-mon-toan-truong-thpt-bai-chay-quang-ninh.pdf
+% Khối/Loại  : Toán 12 / THPT / Thi thử TN THPT
+% Thẻ        : #co-bbt #co-hinh #toan-thuc-te
+% Ngày tạo   : 2027-01-02 (Asia/Ho_Chi_Minh)
+% Model AI   : gemini-flash-latest
+% Số câu     : 22 | Hình TODO còn lại: 0 | TikZ lượt 2: 0
+% Auto-fix   : 0 chỗ (0 tốn token) | Cảnh báo: 0
+% Ma trận    : N:11 H:4 V:6 C:1 | Chương: 0D0:1, 1D1:1, 1D2:1, 1D6:1, 1H8:4, 2D1:7, 2D3:2, 2H2:5
+% ====================================================================
+
+\textbf{PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. Thí sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi thí sinh chỉ chọn một phương án.}
+
+\begin{ex}%[1D1N5-3]
+Tập nghiệm của phương trình $\sin x = 0$ là:
+\choice
+{$S = \left\{\dfrac{\pi}{2} + k\pi \;\middle|\; k \in \mathbb{Z}\right\}$}
+{\True $S = \{k\pi \mid k \in \mathbb{Z}\}$}
+{$S = \left\{\dfrac{\pi}{2} + k2\pi \;\middle|\; k \in \mathbb{Z}\right\}$}
+{$S = \{k2\pi \mid k \in \mathbb{Z}\}$}
+\loigiai{
+Ta có $\sin x = 0 \Leftrightarrow x = k\pi$ ($k \in \mathbb{Z}$).
+
+Vậy tập nghiệm của phương trình là $S = \{k\pi \mid k \in \mathbb{Z}\}$.
+}
+\end{ex}
+
+\begin{ex}%[2D3H1-3]
+Mẫu số liệu ghép nhóm thống kê mức lương của một công ty (đơn vị: triệu đồng) được cho trong bảng dưới đây:
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|}
+\hline
+\makecell{Nhóm\\(đơn vị: triệu đồng)} & $[6; 8)$ & $[8; 10)$ & $[10; 12)$ & $[12; 14)$ & $[14; 16)$ \\
+\hline
+Tần số & $6$ & $14$ & $18$ & $10$ & $2$ \\
+\hline
+\end{tabular}
+\end{center}
+Tìm khoảng tứ phân vị $\Delta_Q$ của mẫu số liệu ghép nhóm (làm tròn đến hàng phần trăm).
+\choice
+{$3{,}15$}
+{\True $3{,}02$}
+{$3{,}34$}
+{$2{,}96$}
+\loigiai{
+Cỡ mẫu $n = 6 + 14 + 18 + 10 + 2 = 50$.
+
+Ta có $\dfrac{n}{4} = 12{,}5$ mà $6 < 12{,}5 < 6 + 14 = 20$ nên nhóm chứa tứ phân vị thứ nhất $Q_1$ là $[8; 10)$.
+Do đó:
+\[
+Q_1 = 8 + \dfrac{12{,}5 - 6}{14} \cdot (10 - 8) = \dfrac{125}{14}.
+\]
+Ta có $\dfrac{3n}{4} = 37{,}5$ mà $20 < 37{,}5 < 20 + 18 = 38$ nên nhóm chứa tứ phân vị thứ ba $Q_3$ là $[10; 12)$.
+Do đó:
+\[
+Q_3 = 10 + \dfrac{37{,}5 - 20}{18} \cdot (12 - 10) = \dfrac{215}{18}.
+\]
+Khoảng tứ phân vị của mẫu số liệu ghép nhóm là:
+\[
+\Delta_Q = Q_3 - Q_1 = \dfrac{215}{18} - \dfrac{125}{14} = \dfrac{190}{63} \approx 3{,}02.
+\]
+}
+\end{ex}
+
+\begin{ex}%[2H2N2-3]
+Trong không gian $Oxyz$, vectơ $\vec{a} = 7\vec{i} + 4\vec{j} + 2\vec{k}$ có tọa độ là:
+\choice
+{$(-7; -4; -2)$}
+{$(7; -4; -2)$}
+{\True $(7; 4; 2)$}
+{$(-7; 4; 2)$}
+\loigiai{
+Vì $\vec{a} = 7\vec{i} + 4\vec{j} + 2\vec{k}$ nên tọa độ của vectơ $\vec{a}$ là $(7; 4; 2)$.
+}
+\end{ex}
+
+\begin{ex}%[1H8N6-1]
+Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình vuông và cạnh bên $SA$ vuông góc với mặt phẳng đáy $(ABCD)$. Góc tạo bởi đường thẳng $SC$ và mặt phẳng $(ABCD)$ là góc:
+\choice
+{\True $\widehat{SCA}$}
+{$\widehat{SDA}$}
+{$\widehat{ASC}$}
+{$\widehat{SBA}$}
+\loigiai{
+\begin{center}
+\begin{tikzpicture}[scale=0.8, font=\footnotesize, line join=round, line cap=round]
+\coordinate (A) at (0,0);
+\coordinate (B) at (-1.5,-1.2);
+\coordinate (D) at (3.5,0);
+\coordinate (C) at ($(B)+(D)-(A)$);
+\coordinate (S) at (0,3.2);
+
+\draw[dashed] (S)--(A)--(B) (A)--(D) (A)--(C);
+\draw (S)--(B)--(C)--(D)--(S)--(C);
+\draw (0,0.25) -- ++(0.25,0) -- ++(0,-0.25);
+
+\foreach \p/\pos in {A/left, B/left, C/below right, D/right, S/above}
+  \fill (\p) circle (1.2pt) node[\pos] {$\p$};
+\end{tikzpicture}
+\end{center}
+Vì $SA \perp (ABCD)$ nên $AC$ là hình chiếu vuông góc của $SC$ trên mặt phẳng $(ABCD)$.
+
+Do đó góc giữa đường thẳng $SC$ và mặt phẳng $(ABCD)$ là góc giữa $SC$ và $AC$, tức là góc $\widehat{SCA}$.
+}
+\end{ex}
+
+\begin{ex}%[2D3N1-2]
+Khi đo mắt cho học sinh khối 12 bị cận thị ở một trường THPT, nhân viên y tế ghi nhận lại độ cận của các em trong bảng sau:
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|}
+\hline
+Độ cận (diopter) & $[0{,}25; 0{,}75)$ & $[0{,}75; 1{,}25)$ & $[1{,}25; 1{,}75)$ & $[1{,}75; 2{,}25)$ & $[2{,}25; 2{,}75)$ \\
+\hline
+Số học sinh & $25$ & $32$ & $14$ & $12$ & $4$ \\
+\hline
+\end{tabular}
+\end{center}
+Khoảng biến thiên $R$ của mẫu số liệu ghép nhóm trên là:
+\choice
+{\True $2{,}5$}
+{$2{,}75$}
+{$32$}
+{$0{,}5$}
+\loigiai{
+Khoảng biến thiên của mẫu số liệu ghép nhóm là $R = 2{,}75 - 0{,}25 = 2{,}5$.
+}
+\end{ex}
+
+\begin{ex}%[2D1N5-3]
+Cho hàm số bậc ba $y = f(x)$ có đồ thị $(C)$ như hình vẽ dưới đây.
+\begin{center}
+\begin{tikzpicture}[scale=0.7, font=\footnotesize, line join=round, line cap=round, >=stealth]
+\draw[->] (-2.5,0) -- (3,0) node[below] {$x$};
+\draw[->] (0,-2) -- (0,4) node[left] {$y$};
+\fill (0,0) circle (1pt) node[below left] {$O$};
+\draw[dashed] (-1,0) node[above] {$-1$} -- (-1,-1) -- (0,-1) node[right] {$-1$};
+\draw[dashed] (1,0) node[below] {$1$} -- (1,3) -- (0,3) node[left] {$3$};
+\draw[thick, red, smooth, domain=-1.8:2.2] plot (\x, {-(\x)^3 + 3*(\x) + 1});
+\fill (-1,-1) circle (1.5pt);
+\fill (1,3) circle (1.5pt);
+\end{tikzpicture}
+\end{center}
+Số nghiệm của phương trình $-2f(x) + 2 = 0$ là:
+\choice
+{$4$}
+{$0$}
+{$2$}
+{\True $3$}
+\loigiai{
+Ta có $-2f(x) + 2 = 0 \Leftrightarrow f(x) = 1$.
+
+Số nghiệm của phương trình bằng số giao điểm của đồ thị $(C)$ và đường thẳng $y = 1$.
+
+Hàm số có giá trị cực tiểu bằng $-1$, giá trị cực đại bằng $3$. Vì $-1 < 1 < 3$ nên đường thẳng $y = 1$ cắt đồ thị $(C)$ tại $3$ điểm phân biệt.
+
+Vậy phương trình đã cho có $3$ nghiệm.
+}
+\end{ex}
+
+\begin{ex}%[2H2N2-3]
+Trong không gian $Oxyz$, cho hai vectơ $\vec{u} = (1; -4; 0)$ và $\vec{v} = (-1; -2; 1)$. Vectơ $\vec{u} + 3\vec{v}$ có tọa độ là:
+\choice
+{$(-2; -6; 3)$}
+{$(-2; -10; -3)$}
+{$(-4; -8; 4)$}
+{\True $(-2; -10; 3)$}
+\loigiai{
+Ta có $3\vec{v} = (-3; -6; 3)$.
+
+Suy ra $\vec{u} + 3\vec{v} = (1 - 3; -4 - 6; 0 + 3) = (-2; -10; 3)$.
+}
+\end{ex}
+
+\begin{ex}%[2D1N3-1]
+Tổng của giá trị nhỏ nhất và giá trị lớn nhất của hàm số $y = x + \dfrac{9}{x}$ trên đoạn $[2; 4]$ bằng:
+\choice
+{$\dfrac{29}{4}$}
+{$\dfrac{49}{4}$}
+{$12$}
+{\True $\dfrac{25}{2}$}
+\loigiai{
+Hàm số $y = x + \dfrac{9}{x}$ liên tục trên đoạn $[2; 4]$.
+
+Ta có $y' = 1 - \dfrac{9}{x^2} = \dfrac{x^2 - 9}{x^2}$.
+
+Trên khoảng $(2; 4)$, $y' = 0 \Leftrightarrow x = 3$.
+
+Tính các giá trị:
+\[
+y(2) = 2 + \dfrac{9}{2} = \dfrac{13}{2};\quad y(3) = 3 + \dfrac{9}{3} = 6;\quad y(4) = 4 + \dfrac{9}{4} = \dfrac{25}{4}.
+\]
+Suy ra $\max\limits_{[2; 4]} y = \dfrac{13}{2}$ và $\min\limits_{[2; 4]} y = 6$.
+
+Tổng của giá trị nhỏ nhất và giá trị lớn nhất bằng $\dfrac{13}{2} + 6 = \dfrac{25}{2}$.
+}
+\end{ex}
+
+\begin{ex}%[2D1N4-1]
+Cho hàm số $y = \dfrac{ax^2+bx+c}{mx+n}$ (với $a \neq 0; m \neq 0$) có đồ thị như hình vẽ dưới đây.
+\begin{center}
+\begin{tikzpicture}[scale=0.7, font=\footnotesize, line join=round, line cap=round, >=stealth]
+\draw[->] (-2,0) -- (4,0) node[below] {$x$};
+\draw[->] (0,-4) -- (0,3) node[right] {$y$};
+\fill (0,0) circle (1pt) node[below left] {$O$};
+\draw[dashed, blue, thick] (1,-4) -- (1,3);
+\draw[dashed, blue, thick] (-1.5,-3.5) -- (3.5,1.5);
+\fill (1,0) circle (1.2pt) node[below left] {$1$};
+\fill (2,0) circle (1.2pt) node[below] {$2$};
+\fill (0,-2) circle (1.2pt) node[left] {$-2$};
+\draw[thick, red, smooth, domain=-1.5:0.7] plot (\x, {(\x - 2) + 0.5/(\x - 1)});
+\draw[thick, red, smooth, domain=1.3:3.5] plot (\x, {(\x - 2) + 0.5/(\x - 1)});
+\end{tikzpicture}
+\end{center}
+Phương trình đường tiệm cận xiên của đồ thị hàm số đã cho là:
+\choice
+{\True $y = x - 2$}
+{$y = 2x - 2$}
+{$y = x + 2$}
+{$y = 2x + 2$}
+\loigiai{
+Gọi phương trình đường tiệm cận xiên là $y = px + q$.
+
+Từ hình vẽ, đường tiệm cận xiên đi qua hai điểm $(0; -2)$ và $(2; 0)$ nên:
+\[
+\heva{q = -2 \\ 2p + q = 0} \Leftrightarrow \heva{p = 1 \\ q = -2.}
+\]
+Vậy phương trình đường tiệm cận xiên là $y = x - 2$.
+}
+\end{ex}
+
+\begin{ex}%[1D2N2-4]
+Cho cấp số cộng $(u_n)$ có $u_1 = 3$ và công sai $d = -4$. Giá trị của $u_7$ bằng:
+\choice
+{$21$}
+{$-25$}
+{$27$}
+{\True $-21$}
+\loigiai{
+Ta có $u_7 = u_1 + 6d = 3 + 6 \cdot (-4) = -21$.
+}
+\end{ex}
+
+\begin{ex}%[1H8N7-1]
+Một khối lăng trụ có chiều cao $h = 4a$ và diện tích đáy $B = 3a^2$. Thể tích của khối lăng trụ đó bằng:
+\choice
+{\True $12a^3$}
+{$4a^3$}
+{$7a^3$}
+{$6a^3$}
+\loigiai{
+Thể tích của khối lăng trụ là $V = B \cdot h = 3a^2 \cdot 4a = 12a^3$.
+}
+\end{ex}
+
+\begin{ex}%[2H2N1-2]
+Cho hình hộp $ABCD.A'B'C'D'$. Vectơ $\vec{v} = \vec{B'A'} + \vec{B'C'} + \vec{B'B}$ bằng vectơ nào dưới đây?
+\begin{center}
+\begin{tikzpicture}[scale=0.7, font=\footnotesize, line join=round, line cap=round]
+\coordinate (A') at (1.5,1);
+\coordinate (B') at (0,0);
+\coordinate (C') at (3,0);
+\coordinate (D') at ($(A')+(C')-(B')$);
+\coordinate (B) at (-1,1.5);
+\coordinate (A) at ($(A')+(B)-(B')$);
+\coordinate (C) at ($(C')+(B)-(B')$);
+\coordinate (D) at ($(D')+(B)-(B')$);
+
+\draw[dashed] (B')--(A')--(D') (A')--(A);
+\draw (B')--(C')--(D') (B)--(C)--(D)--(A)--(B) (B')--(B) (C')--(C) (D')--(D);
+
+\foreach \p/\pos in {A/above, B/left, C/below right, D/above right, A'/above left, B'/below left, C'/below, D'/right}
+  \fill (\p) circle (1.2pt) node[\pos] {$\p$};
+\end{tikzpicture}
+\end{center}
+\choice
+{$\vec{B'D'}$}
+{$\vec{DB'}$}
+{$\vec{BD'}$}
+{\True $\vec{B'D}$}
+\loigiai{
+Áp dụng quy tắc hình hộp cho hình hộp $ABCD.A'B'C'D'$ với ba cạnh xuất phát từ đỉnh $B'$ là $B'A'$, $B'C'$, $B'B$, ta có:
+\[
+\vec{v} = \vec{B'A'} + \vec{B'C'} + \vec{B'B} = \vec{B'D}.
+\]
+}
+\end{ex}
+
+\textbf{PHẦN II. Câu trắc nghiệm đúng sai. Thí sinh trả lời từ câu 1 đến câu 4. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai.}
+
+\begin{ex}%[1D6H3-3]
+Cho hàm số $y = \log_3(x^2 - 6x + 12)$ có đồ thị $(C)$. Xét tính đúng sai của các mệnh đề sau:
+\choiceTF
+{\True Hàm số có tập xác định là $D = \mathbb{R}$.}
+{Có $18$ điểm thuộc $(C)$ nằm dưới đường thẳng $d\colon y = 4$ và có hoành độ là số nguyên.}
+{\True Đồ thị $(C)$ cắt đường thẳng $\Delta\colon y = 2$ tại hai điểm $A$ và $B$, gọi $M$ là điểm cực trị của $(C)$. Diện tích tam giác $MAB$ bằng $\sqrt{6}$.}
+{\True Hàm số đạt cực tiểu tại $x = 3$.}
+\loigiai{
+\begin{itemchoice}
+\itemch Đúng. Ta có $x^2 - 6x + 12 = (x - 3)^2 + 3 > 0$ với mọi $x \in \mathbb{R}$ nên hàm số có tập xác định là $D = \mathbb{R}$.
+\itemch Sai. Điểm thuộc $(C)$ nằm dưới đường thẳng $d\colon y = 4$ khi và chỉ khi:
+\[
+\log_3(x^2 - 6x + 12) < 4 \Leftrightarrow x^2 - 6x + 12 < 81 \Leftrightarrow (x - 3)^2 < 78 \Leftrightarrow 3 - \sqrt{78} < x < 3 + \sqrt{78}.
+\]
+Vì $8 < \sqrt{78} < 9$ nên $-5{,}83 < x < 11{,}83$. Do $x \in \mathbb{Z}$ nên $x \in \{-5; -4; \dots; 11\}$.
+
+Số giá trị nguyên của $x$ là $11 - (-5) + 1 = 17$. Vậy chỉ có $17$ điểm thỏa mãn.
+\itemch Đúng. Phương trình hoành độ giao điểm của $(C)$ và $\Delta$ là:
+\[
+\log_3(x^2 - 6x + 12) = 2 \Leftrightarrow x^2 - 6x + 12 = 9 \Leftrightarrow (x - 3)^2 = 6 \Leftrightarrow x = 3 \pm \sqrt{6}.
+\]
+Suy ra độ dài $AB = |(3 + \sqrt{6}) - (3 - \sqrt{6})| = 2\sqrt{6}$.
+
+Mặt khác, $y' = \dfrac{2x - 6}{(x^2 - 6x + 12)\ln 3}$; $y' = 0 \Leftrightarrow x = 3 \Rightarrow y(3) = \log_3 3 = 1$.
+
+Điểm cực trị của $(C)$ là $M(3; 1)$. Khoảng cách từ $M$ đến đường thẳng $\Delta\colon y = 2$ là $d(M, \Delta) = |2 - 1| = 1$.
+
+Diện tích tam giác $MAB$ là $S_{MAB} = \dfrac{1}{2} \cdot AB \cdot d(M, \Delta) = \dfrac{1}{2} \cdot 2\sqrt{6} \cdot 1 = \sqrt{6}$.
+\itemch Đúng. Bảng xét dấu của $y'$ cho thấy $y'$ đổi dấu từ âm sang dương khi qua $x = 3$, do đó hàm số đạt cực tiểu tại $x = 3$.
+\end{itemchoice}
+}
+\end{ex}
+
+\begin{ex}%[2D1H3-6]
+Một xưởng sản xuất linh kiện điện tử công nghệ cao sản xuất $x$ (nghìn sản phẩm) mỗi tuần. Tổng chi phí vận hành trong một tuần bao gồm các khoản sau: $18$ triệu đồng tiền thuê mặt bằng và quản lý cố định; $0{,}45$ triệu đồng chi phí nguyên vật liệu và nhân công trực tiếp cho mỗi nghìn sản phẩm; $0{,}002x^2$ triệu đồng chi phí khấu hao và bảo trì hệ thống robot tự động. Biết năng lực sản xuất tối đa mỗi tuần của xưởng là $150$ nghìn sản phẩm. Gọi $C(x)$ (triệu đồng) là tổng chi phí sản xuất $x$ nghìn sản phẩm mỗi tuần và $\bar{c}(x)$ (triệu đồng/nghìn sản phẩm) là chi phí trung bình trên mỗi nghìn sản phẩm. Xét tính đúng sai của các mệnh đề sau:
+\choiceTF
+{\True Khi xưởng hoạt động hết công suất tối đa trong một tuần, tổng chi phí sản xuất phải trả là $130{,}5$ triệu đồng.}
+{\True Chi phí trung bình cho mỗi nghìn sản phẩm được xác định bởi công thức $\bar{c}(x) = 0{,}002x + 0{,}45 + \dfrac{18}{x}$ với $x \in (0; 150]$.}
+{Chi phí biên tại mức sản lượng $x$ nghìn sản phẩm là $C'(x) = 0{,}04x + 0{,}45$.}
+{Để chi phí trung bình trên mỗi nghìn sản phẩm đạt mức thấp nhất, xưởng cần sản xuất $95\,000$ sản phẩm mỗi tuần.}
+\loigiai{
+Tổng chi phí sản xuất $x$ nghìn sản phẩm mỗi tuần là:
+\[
+C(x) = 0{,}002x^2 + 0{,}45x + 18\quad (\text{triệu đồng}),\quad \text{với } x \in (0; 150].
+\]
+\begin{itemchoice}
+\itemch Đúng. Khi xưởng hoạt động hết công suất tối đa thì $x = 150$.
+\[
+C(150) = 0{,}002 \cdot 150^2 + 0{,}45 \cdot 150 + 18 = 45 + 67{,}5 + 18 = 130{,}5\quad (\text{triệu đồng}).
+\]
+\itemch Đúng. Chi phí trung bình cho mỗi nghìn sản phẩm là:
+\[
+\bar{c}(x) = \dfrac{C(x)}{x} = 0{,}002x + 0{,}45 + \dfrac{18}{x}\quad \text{với } x \in (0; 150].
+\]
+\itemch Sai. Chi phí biên tại mức sản lượng $x$ là $C'(x) = (0{,}002x^2 + 0{,}45x + 18)' = 0{,}004x + 0{,}45 \neq 0{,}04x + 0{,}45$.
+\itemch Sai. Ta có $\bar{c}'(x) = 0{,}002 - \dfrac{18}{x^2}$.
+
+Cho $\bar{c}'(x) = 0 \Leftrightarrow x^2 = \dfrac{18}{0{,}002} = 9000 \Leftrightarrow x = 30\sqrt{10} \approx 94{,}868$ (nghìn sản phẩm), tức là xưởng cần sản xuất khoảng $94\,868$ sản phẩm mỗi tuần, không phải $95\,000$ sản phẩm.
+\end{itemchoice}
+}
+\end{ex}
+
+\begin{ex}%[2D1V5-4]
+Cho hàm số $y = f(x) = \dfrac{x^2+3x+6}{x+1}$ có đồ thị $(H)$ và đường tròn $(C)\colon (x - 1)^2 + (y - 3)^2 = 5$ có tâm $I$. Gọi $\Delta$ là đường thẳng đi qua hai điểm cực trị của $(H)$. Các mệnh đề sau đúng hay sai?
+\choiceTF
+{\True Hàm số $f(x)$ đồng biến trên các khoảng $(-\infty; -3)$ và $(1; +\infty)$.}
+{\True Đường thẳng $\Delta$ cắt $(C)$ tại hai điểm phân biệt $M, N$. Khi điểm $P$ di động trên $(C)$ và khác $M, N$, diện tích tam giác $PMN$ có giá trị lớn nhất bằng $\dfrac{7\sqrt{21}}{5}$.}
+{\True Giá trị nhỏ nhất của hàm số $f(x)$ trên đoạn $[0; 3]$ bằng $5$.}
+{Khoảng cách từ $I$ đến đường tiệm cận đứng của $(H)$ bằng $1$.}
+\loigiai{
+Tập xác định: $D = \mathbb{R} \setminus \{-1\}$.
+
+Ta có $f(x) = x + 2 + \dfrac{4}{x+1} \Rightarrow f'(x) = 1 - \dfrac{4}{(x+1)^2} = \dfrac{x^2+2x-3}{(x+1)^2}$.
+
+$f'(x) = 0 \Leftrightarrow \hoac{x = 1 \\ x = -3.}$
+\begin{center}
+\begin{tikzpicture}[scale=0.8, font=\footnotesize]
+\tkzTabInit[lgt=1.2, espcl=2.2]{$x$/0.7, $f'(x)$/0.7, $f(x)$/1.8}{$-\infty$, $-3$, $-1$, $1$, $+\infty$}
+\tkzTabLine{,+,0,-,d,-,0,+,}
+\tkzTabVar{-/ $-\infty$, +/ $-3$, -D+/ $-\infty$ / $+\infty$, -/ $5$, +/ $+\infty$}
+\end{tikzpicture}
+\end{center}
+\begin{itemchoice}
+\itemch Đúng. Từ bảng biến thiên, hàm số $f(x)$ đồng biến trên các khoảng $(-\infty; -3)$ và $(1; +\infty)$.
+\itemch Đúng. Hai điểm cực trị của $(H)$ là $(-3; -3)$ và $(1; 5)$.
+
+Phương trình đường thẳng $\Delta$ đi qua hai điểm cực trị là:
+\[
+\dfrac{y - 5}{-3 - 5} = \dfrac{x - 1}{-3 - 1} \Leftrightarrow y - 5 = 2(x - 1) \Leftrightarrow 2x - y + 3 = 0.
+\]
+Đường tròn $(C)$ có tâm $I(1; 3)$ và bán kính $R = \sqrt{5}$.
+
+Khoảng cách từ $I$ đến $\Delta$:
+\[
+d(I, \Delta) = \dfrac{|2 \cdot 1 - 3 + 3|}{\sqrt{2^2 + (-1)^2}} = \dfrac{2}{\sqrt{5}} < \sqrt{5} = R.
+\]
+Do đó $\Delta$ cắt $(C)$ tại hai điểm phân biệt $M, N$.
+
+Độ dài dây cung $MN = 2\sqrt{R^2 - d^2(I, \Delta)} = 2\sqrt{5 - \dfrac{4}{5}} = \dfrac{2\sqrt{21}}{\sqrt{5}}$.
+
+Với $P \in (C)$, khoảng cách lớn nhất từ $P$ đến $\Delta$ là:
+\[
+d_{\max}(P, \Delta) = R + d(I, \Delta) = \sqrt{5} + \dfrac{2}{\sqrt{5}} = \dfrac{7}{\sqrt{5}}.
+\]
+Diện tích tam giác $PMN$ lớn nhất bằng:
+\[
+S_{\max} = \dfrac{1}{2} \cdot MN \cdot d_{\max}(P, \Delta) = \dfrac{1}{2} \cdot \dfrac{2\sqrt{21}}{\sqrt{5}} \cdot \dfrac{7}{\sqrt{5}} = \dfrac{7\sqrt{21}}{5}.
+\]
+\itemch Đúng. Trên đoạn $[0; 3]$, hàm số nghịch biến trên $[0; 1)$ và đồng biến trên $(1; 3]$ nên:
+\[
+\min\limits_{[0; 3]} f(x) = f(1) = 5.
+\]
+\itemch Sai. Đường tiệm cận đứng của $(H)$ là $x = -1$.
+
+Khoảng cách từ $I(1; 3)$ đến đường tiệm cận đứng là $|1 - (-1)| = 2 \neq 1$.
+\end{itemchoice}
+}
+\end{ex}
+
+\begin{ex}%[2H2H2-4]
+Trong không gian $Oxyz$, cho ba điểm $A(1; -2; 3)$, $B(-2; 0; 1)$, $C(4; 1; 2)$. Các mệnh đề sau đúng hay sai?
+\choiceTF
+{\True Lấy điểm $M$ thuộc trục $Ox$ sao cho biểu thức $T = 2MA^2 - MB^2 + MC^2$ đạt giá trị nhỏ nhất. Khi đó, hoành độ của $M$ bằng $4$.}
+{\True Tích vô hướng của hai vectơ $\vec{AB}$ và $\vec{AC}$ bằng $-1$.}
+{\True Côsin của góc giữa hai vectơ $\vec{AB}$, $\vec{AC}$ bằng $-\dfrac{1}{\sqrt{323}}$.}
+{Góc $\widehat{BAC}$ là góc nhọn.}
+\loigiai{
+\begin{itemchoice}
+\itemch Đúng. Vì $M \in Ox$ nên $M(m; 0; 0)$. Ta có:
+\begin{align*}
+MA^2 &= (m - 1)^2 + 2^2 + 3^2 = m^2 - 2m + 14, \\
+MB^2 &= (m + 2)^2 + 0^2 + 1^2 = m^2 + 4m + 5, \\
+MC^2 &= (m - 4)^2 + 1^2 + 2^2 = m^2 - 8m + 21.
+\end{align*}
+Suy ra:
+\[
+T = 2MA^2 - MB^2 + MC^2 = 2m^2 - 16m + 44 = 2(m - 4)^2 + 12 \ge 12.
+\]
+Dấu đẳng thức xảy ra khi $m = 4$. Vậy $T$ đạt giá trị nhỏ nhất khi hoành độ của $M$ bằng $4$.
+\itemch Đúng. Ta có $\vec{AB} = (-3; 2; -2)$ và $\vec{AC} = (3; 3; -1)$.
+\[
+\vec{AB} \cdot \vec{AC} = (-3) \cdot 3 + 2 \cdot 3 + (-2) \cdot (-1) = -9 + 6 + 2 = -1.
+\]
+\itemch Đúng. Ta có $|\vec{AB}| = \sqrt{(-3)^2 + 2^2 + (-2)^2} = \sqrt{17}$, $|\vec{AC}| = \sqrt{3^2 + 3^2 + (-1)^2} = \sqrt{19}$.
+\[
+\cos(\vec{AB}, \vec{AC}) = \dfrac{\vec{AB} \cdot \vec{AC}}{|\vec{AB}| \cdot |\vec{AC}|} = \dfrac{-1}{\sqrt{17} \cdot \sqrt{19}} = -\dfrac{1}{\sqrt{323}}.
+\]
+\itemch Sai. Vì $\cos \widehat{BAC} = \cos(\vec{AB}, \vec{AC}) = -\dfrac{1}{\sqrt{323}} < 0$ nên góc $\widehat{BAC}$ là góc tù.
+\end{itemchoice}
+}
+\end{ex}
+
+\textbf{PHẦN III. Câu trắc nghiệm trả lời ngắn. Thí sinh trả lời từ câu 1 đến câu 6.}
+
+\begin{ex}%[1H8V5-3]
+Cho hình lăng trụ đứng $ABCD.A'B'C'D'$ có đáy $ABCD$ là hình thang cân, $AD$ song song $BC$, $AB = BC = CD = 7\sqrt{6}$, $AD = 14\sqrt{6}$. Góc giữa mặt phẳng $(A'CD)$ và $(ABCD)$ bằng $45^\circ$. Tính khoảng cách từ $B$ đến mặt phẳng $(A'CD)$.
+\shortans{10,5}
+\loigiai{
+\begin{center}
+\begin{tikzpicture}[scale=0.8, font=\footnotesize, line join=round, line cap=round]
+\coordinate (A) at (0,0);
+\coordinate (D) at (5,0);
+\coordinate (I) at (2.5,-1.6);
+\coordinate (B) at ($(A)!0.5!(I)$);
+\coordinate (C) at ($(D)!0.5!(I)$);
+\coordinate (A') at (0,3.5);
+\coordinate (D') at (5,3.5);
+\coordinate (B') at ($(B)+(0,3.5)$);
+\coordinate (C') at ($(C)+(0,3.5)$);
+
+\draw[dashed] (A)--(D) (A)--(C) (A)--(B) (A')--(A) (B)--(I)--(C);
+\draw (A')--(D')--(C')--(B')--cycle;
+\draw (B')--(B)--(C)--(C');
+\draw (D')--(D)--(C);
+\draw (A')--(C)--(D);
+\draw (A')--(D);
+
+\coordinate (H) at ($(A')!0.5!(C)$);
+\draw[dashed] (A)--(H);
+\draw (H) rectangle ++(0.15,0.15);
+
+\foreach \p/\pos in {A/left, D/right, B/below left, C/below, I/below, A'/above left, B'/left, C'/above, D'/above right, H/above right}
+  \fill (\p) circle (1.2pt) node[\pos] {$\p$};
+\end{tikzpicture}
+\end{center}
+Gọi $I$ là giao điểm của $AB$ và $CD$.
+
+Vì $BC \parallel AD$ và $BC = \dfrac{1}{2}AD$ nên $BC$ là đường trung bình của tam giác $IAD$.
+
+Suy ra $B$ là trung điểm của $IA$, $C$ là trung điểm của $ID$.
+
+Ta có $IA = 2AB = 14\sqrt{6}$, $ID = 2CD = 14\sqrt{6}$, $AD = 14\sqrt{6}$ nên tam giác $IAD$ đều.
+
+Do đó trung tuyến $AC \perp ID$, tức là $AC \perp CD$, và:
+\[
+AC = \sqrt{AD^2 - CD^2} = \sqrt{(14\sqrt{6})^2 - (7\sqrt{6})^2} = 21\sqrt{2}.
+\]
+Vì $CD \perp AC$ và $CD \perp AA'$ nên $CD \perp (A'AC) \Rightarrow CD \perp A'C$.
+
+Hai mặt phẳng $(A'CD)$ và $(ABCD)$ cắt nhau theo giao tuyến $CD$, có $A'C \perp CD$ và $AC \perp CD$ nên góc giữa hai mặt phẳng là $\widehat{A'CA} = 45^\circ$.
+
+Kẻ $AH \perp A'C$ tại $H$. Vì $CD \perp (A'AC)$ nên $CD \perp AH \Rightarrow AH \perp (A'CD)$.
+\[
+d(A, (A'CD)) = AH = AC \cdot \sin 45^\circ = 21\sqrt{2} \cdot \dfrac{\sqrt{2}}{2} = 21.
+\]
+Đường thẳng $AB$ cắt mặt phẳng $(A'CD)$ tại $I$, mà $B$ là trung điểm của $IA$ nên:
+\[
+d(B, (A'CD)) = \dfrac{1}{2} d(A, (A'CD)) = \dfrac{21}{2} = 10{,}5.
+\]
+}
+\end{ex}
+
+\begin{ex}%[0D0V2-5]
+Có $9$ viên bi được đánh số từ $1$ đến $9$ và $5$ ô tròn $A, B, C, D, E$ được bố trí như hình vẽ.
+\begin{center}
+\begin{tikzpicture}[scale=0.7, font=\footnotesize, line join=round, line cap=round]
+\foreach \i in {1,...,9} {
+  \shade[ball color=blue!70!cyan] (\i*1.1 - 5.5, 2.5) circle (0.35);
+  \node[white, font=\bfseries] at (\i*1.1 - 5.5, 2.5) {\i};
+}
+
+\coordinate (D) at (-2.5, 0.8);
+\coordinate (B) at (0, 0.8);
+\coordinate (A) at (2.5, 0.8);
+\coordinate (C) at (2.5, -0.6);
+\coordinate (E) at (2.5, -2);
+
+\draw[thick] (D)--(B)--(A)--(C)--(E);
+\draw[thick] (D)--(C) (B)--(C) (D)--(E);
+
+\foreach \p/\name in {D/D, B/B, A/A, C/C, E/E} {
+  \draw[fill=white, thick] (\p) circle (0.35);
+  \node[font=\bfseries, red!80!black] at (\p) {$\name$};
+}
+\end{tikzpicture}
+\end{center}
+Chọn ngẫu nhiên $5$ viên bi từ $9$ viên bi đã cho để xếp vào $5$ ô tròn đó sao cho mỗi ô tròn có đúng một viên bi. Biết xác suất để các số ghi trên ba viên bi ở các ô $D, B, A$ và các số ghi trên ba viên bi ở các ô $A, C, E$ đều lập thành một cấp số cộng bằng $\dfrac{x}{y}$, với $\dfrac{x}{y}$ là phân số tối giản và $x, y \in \mathbb{N}^*$. Tính $x + y$.
+\shortans{253}
+\loigiai{
+Số cách chọn $5$ viên bi từ $9$ viên bi và xếp vào $5$ ô phân biệt là:
+\[
+n(\Omega) = \mathrm{A}_9^5 = 15\,120.
+\]
+Gọi $a, b, c, d, e$ lần lượt là số ghi trên viên bi ở các ô $A, B, C, D, E$.
+
+Các số trên các ô $D, B, A$ và $A, C, E$ lập thành cấp số cộng nên:
+\[
+d + a = 2b \quad \text{và} \quad a + e = 2c.
+\]
+Do đó $d$ và $e$ cùng tính chẵn lẻ với $a$, nghĩa là ba số $a, d, e$ cùng lẻ hoặc cùng chẵn.
+
+Mỗi cách chọn ba số phân biệt $a, d, e$ cùng tính chẵn lẻ xác định duy nhất $b = \dfrac{a+d}{2}$ và $c = \dfrac{a+e}{2}$.
+
+Khi đó $b \neq a$, $b \neq d$, $c \neq a$, $c \neq e$ và $b \neq c$ (do $d \neq e$).
+
+Do đó ta chỉ cần loại các trường hợp $b = e$ hoặc $c = d$. Hai trường hợp này không đồng thời xảy ra.
+
+\textbf{Trường hợp 1:} $a, d, e$ cùng lẻ, thuộc tập $\{1; 3; 5; 7; 9\}$.
+\begin{itemize}
+\item Số cách chọn bộ $(a; d; e)$ là $\mathrm{A}_5^3 = 60$.
+\item Nếu $b = e \Leftrightarrow \dfrac{a+d}{2} = e$ thì ba số $a, e, d$ lập thành cấp số cộng gồm các số lẻ phân biệt. Ta có các bộ $\{1; 3; 5\}$, $\{3; 5; 7\}$, $\{5; 7; 9\}$, $\{1; 5; 9\}$ với $e$ là số ở giữa, $a$ và $d$ có thể đổi chỗ cho nhau, nên có $4 \times 2 = 8$ bộ (tương ứng $a, d$ cùng thuộc $\{1; 5; 9\}$ hoặc cùng thuộc $\{3; 7\}$).
+\item Tương tự, nếu $c = d$ thì cũng có $8$ bộ.
+\item Số bộ thỏa mãn là $60 - 8 - 8 = 44$.
+\end{itemize}
+
+\textbf{Trường hợp 2:} $a, d, e$ cùng chẵn, thuộc tập $\{2; 4; 6; 8\}$.
+\begin{itemize}
+\item Số cách chọn bộ $(a; d; e)$ là $\mathrm{A}_4^3 = 24$.
+\item Nếu $b = e \Leftrightarrow \dfrac{a+d}{2} = e$ thì $a, e, d$ là cấp số cộng chẵn: $\{2; 4; 6\}$ hoặc $\{4; 6; 8\}$, có $2 \times 2 = 4$ bộ.
+\item Tương tự, nếu $c = d$ thì cũng có $4$ bộ.
+\item Số bộ thỏa mãn là $24 - 4 - 4 = 16$.
+\end{itemize}
+
+Số kết quả thuận lợi là $n(A) = 44 + 16 = 60$.
+
+Xác suất cần tìm là:
+\[
+P = \dfrac{60}{15\,120} = \dfrac{1}{252}.
+\]
+Suy ra $x = 1$, $y = 252$, do đó $x + y = 1 + 252 = 253$.
+}
+\end{ex}
+
+\begin{ex}%[2D1V3-6]
+Trong một bài thực hành huấn luyện quân sự có một tình huống chiến sĩ (ở vị trí $B$) phải bơi qua sông đến vị trí $D$, rồi tiếp tục chạy bộ đến mục tiêu $A$ ở ngay phía bờ bên kia sông. Biết rằng lòng sông $BC$ rộng $100\text{ m}$, bờ sông $CA$ coi là một đường thẳng, vận tốc bơi của chiến sĩ bằng một phần ba vận tốc chạy trên bộ và mục tiêu cách chiến sĩ $1\text{ km}$ theo đường thẳng. Hãy cho biết chiến sĩ phải bơi bao nhiêu mét để đến được mục tiêu nhanh nhất (làm tròn kết quả đến hàng đơn vị)?
+\begin{center}
+\begin{tikzpicture}[scale=0.9, font=\footnotesize, line join=round, line cap=round]
+\draw[thick, red] (-4,1) -- (2.5,1);
+\draw[thick, red] (-4,-0.5) -- (2.5,-0.5);
+\coordinate (C) at (2,1);
+\coordinate (B) at (2,-0.5);
+\coordinate (A) at (-3,1);
+\coordinate (D) at (1,1);
+
+\draw[thick] (B)--(C);
+\draw[thick, ->] (B)--(D);
+\draw[thick, ->] (D)--(A);
+\draw (2,0.8) -- (1.8,0.8) -- (1.8,1);
+
+\foreach \p/\pos in {A/above, C/above, D/above, B/below}
+  \fill (\p) circle (1.2pt) node[\pos] {$\p$};
+\end{tikzpicture}
+\end{center}
+\shortans{106}
+\loigiai{
+Đổi $1\text{ km} = 1000\text{ m}$.
+
+Tam giác $ABC$ vuông tại $C$ với $BC = 100\text{ m}$, $AB = 1000\text{ m}$ nên:
+\[
+AC = \sqrt{AB^2 - BC^2} = \sqrt{1000^2 - 100^2} = 300\sqrt{11}\text{ (m)}.
+\]
+Đặt $CD = x\text{ (m)}$ với $0 \le x \le 300\sqrt{11}$.
+
+Khi đó $BD = \sqrt{x^2 + 100^2} = \sqrt{x^2 + 10\,000}\text{ (m)}$, $AD = 300\sqrt{11} - x\text{ (m)}$.
+
+Gọi $v\text{ (m/s)}$ là vận tốc bơi của chiến sĩ ($v > 0$) thì vận tốc chạy bộ là $3v\text{ (m/s)}$.
+
+Thời gian để chiến sĩ đến mục tiêu là:
+\[
+T(x) = \dfrac{\sqrt{x^2 + 10\,000}}{v} + \dfrac{300\sqrt{11} - x}{3v}\quad (\text{giây}).
+\]
+Đạo hàm:
+\[
+T'(x) = \dfrac{1}{v} \left( \dfrac{x}{\sqrt{x^2 + 10\,000}} - \dfrac{1}{3} \right).
+\]
+Cho $T'(x) = 0 \Leftrightarrow 3x = \sqrt{x^2 + 10\,000} \Leftrightarrow 9x^2 = x^2 + 10\,000 \Leftrightarrow 8x^2 = 10\,000 \Leftrightarrow x = 25\sqrt{2}\text{ (m)}$.
+
+Bảng biến thiên:
+\begin{center}
+\begin{tikzpicture}[scale=0.8, font=\footnotesize]
+\tkzTabInit[lgt=1.2, espcl=2.5]{$x$/0.7, $T'(x)$/0.7, $T(x)$/1.5}{$0$, $25\sqrt{2}$, $300\sqrt{11}$}
+\tkzTabLine{,-,0,+,}
+\tkzTabVar{+/ $T(0)$, -/ $T(25\sqrt{2})$, +/ $T(300\sqrt{11})$}
+\end{tikzpicture}
+\end{center}
+Thời gian đến mục tiêu ngắn nhất khi $x = 25\sqrt{2}\text{ m}$.
+
+Khi đó quãng đường bơi của chiến sĩ là:
+\[
+BD = \sqrt{(25\sqrt{2})^2 + 10\,000} = \sqrt{1250 + 10\,000} = 75\sqrt{2} \approx 106{,}07\text{ (m)}.
+\]
+Làm tròn đến hàng đơn vị, chiến sĩ phải bơi $106\text{ m}$.
+}
+\end{ex}
+
+\begin{ex}%[2D1V3-6]
+Một công ty sản xuất ghế gỗ để xuất khẩu. Qua phân tích hoạt động sản xuất, công ty xác định rằng nếu chi phí sản xuất mỗi chiếc ghế là $x$ USD thì số lượng ghế xuất khẩu là $Q(x) = -x^2 + 100x - 1600$ (trăm chiếc), với $20 < x < 80$. Toàn bộ số ghế này được đối tác mua với giá cố định $120$ USD/chiếc. Ngoài chi phí sản xuất, công ty phải nộp thuế xuất khẩu $a$ USD/chiếc và không phát sinh chi phí nào khác. Theo chính sách hỗ trợ doanh nghiệp, mức thuế xuất khẩu được lựa chọn sao cho lợi nhuận của công ty bằng hai lần tổng tiền thuế phải nộp. Hỏi mức thuế $a$ bằng bao nhiêu USD/chiếc để lợi nhuận của công ty lớn nhất? (Làm tròn kết quả đến hàng phần chục).
+\shortans{25,2}
+\loigiai{
+Số lượng ghế xuất khẩu là $100Q(x)$ (chiếc), với $Q(x) > 0$ khi $20 < x < 80$.
+
+Lợi nhuận của công ty:
+\[
+L = 100Q(x) \cdot (120 - x - a)\quad (\text{USD}).
+\]
+Tổng tiền thuế phải nộp:
+\[
+T = 100Q(x) \cdot a\quad (\text{USD}).
+\]
+Vì lợi nhuận bằng hai lần tổng tiền thuế nên:
+\[
+120 - x - a = 2a \Leftrightarrow x = 120 - 3a.
+\]
+Do $20 < x < 80$ nên $20 < 120 - 3a < 80 \Leftrightarrow \dfrac{40}{3} < a < \dfrac{100}{3}$.
+
+Biểu diễn $Q$ theo $a$:
+\[
+Q = -(120 - 3a)^2 + 100(120 - 3a) - 1600 = -9a^2 + 420a - 4000.
+\]
+Lợi nhuận của công ty tính theo $a$ là:
+\[
+P(a) = 2 \cdot 100Q \cdot a = 200(-9a^3 + 420a^2 - 4000a).
+\]
+Đạo hàm:
+\[
+P'(a) = 200(-27a^2 + 840a - 4000).
+\]
+Cho $P'(a) = 0 \Leftrightarrow \hoac{a = \dfrac{140 + 20\sqrt{19}}{9} \\ a = \dfrac{140 - 20\sqrt{19}}{9}.}$
+
+Vì $\dfrac{40}{3} < a < \dfrac{100}{3}$ nên ta chọn $a = \dfrac{140 + 20\sqrt{19}}{9}$.
+
+Bảng biến thiên:
+\begin{center}
+\begin{tikzpicture}[scale=0.8, font=\footnotesize]
+\tkzTabInit[lgt=1.2, espcl=3]{$a$/0.7, $P'(a)$/0.7, $P(a)$/1.5}{$\dfrac{40}{3}$, $\dfrac{140+20\sqrt{19}}{9}$, $\dfrac{100}{3}$}
+\tkzTabLine{,+,0,-,}
+\tkzTabVar{-/ $0$, +/ $P\left(\dfrac{140+20\sqrt{19}}{9}\right)$, -/ $0$}
+\end{tikzpicture}
+\end{center}
+Lợi nhuận của công ty lớn nhất khi:
+\[
+a = \dfrac{140 + 20\sqrt{19}}{9} \approx 25{,}24 \approx 25{,}2\quad (\text{USD/chiếc}).
+\]
+}
+\end{ex}
+
+\begin{ex}%[2H2V2-4]
+Trong không gian $Oxyz$, cho hai điểm $A(2; 0; 3)$, $B(2; 3; 0)$. Gọi $M$ là điểm di động trong không gian $Oxyz$. Hãy xác định giá trị nhỏ nhất của biểu thức $T = MA^2 + 2MB^2 + 6MO$.
+\shortans{27}
+\loigiai{
+Gọi $G$ là điểm thỏa mãn $\vec{GA} + 2\vec{GB} = \vec{0} \Rightarrow \vec{OG} = \dfrac{1}{3}(\vec{OA} + 2\vec{OB})$.
+
+Tọa độ của $G$ là:
+\[
+x_G = \dfrac{2 + 2 \cdot 2}{3} = 2,\quad y_G = \dfrac{0 + 2 \cdot 3}{3} = 2,\quad z_G = \dfrac{3 + 2 \cdot 0}{3} = 1 \Rightarrow G(2; 2; 1).
+\]
+Ta có $OG = \sqrt{2^2 + 2^2 + 1^2} = 3$.
+
+Tính độ dài các đoạn thẳng:
+\[
+GA^2 = (2 - 2)^2 + (0 - 2)^2 + (3 - 1)^2 = 8,
+\]
+\[
+GB^2 = (2 - 2)^2 + (3 - 2)^2 + (0 - 1)^2 = 2.
+\]
+Biến đổi biểu thức:
+\begin{align*}
+MA^2 + 2MB^2 &= (\vec{MG} + \vec{GA})^2 + 2(\vec{MG} + \vec{GB})^2 \\
+&= 3MG^2 + 2\vec{MG} \cdot (\vec{GA} + 2\vec{GB}) + GA^2 + 2GB^2 \\
+&= 3MG^2 + 8 + 2 \cdot 2 = 3MG^2 + 12.
+\end{align*}
+Do đó:
+\[
+T = 3MG^2 + 12 + 6MO.
+\]
+Áp dụng bất đẳng thức tam giác cho ba điểm $M, O, G$, ta có $MO + MG \ge OG = 3 \Rightarrow MO \ge 3 - MG$.
+
+Suy ra:
+\[
+T \ge 3MG^2 + 12 + 6(3 - MG) = 3MG^2 - 6MG + 30 = 3(MG - 1)^2 + 27 \ge 27.
+\]
+Dấu đẳng thức xảy ra khi $M$ thuộc đoạn $OG$ và $MG = 1$, tức là $\vec{OM} = \dfrac{2}{3}\vec{OG}$, suy ra $M\left(\dfrac{4}{3}; \dfrac{4}{3}; \dfrac{2}{3}\right)$.
+
+Vậy giá trị nhỏ nhất của $T$ bằng $27$.
+}
+\end{ex}
+
+\begin{ex}%[1H8C4-3]
+Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình chữ nhật, $AB = 2$, $AD = 5$, $SA = SB$, $SC = SD$. Hai mặt phẳng $(SAB)$ và $(SCD)$ vuông góc với nhau. Biết tổng diện tích hai tam giác $SAB$ và $SCD$ bằng $7$. Gọi $N, M$ lần lượt là trung điểm của $AB, CD$ và $H$ là hình chiếu vuông góc của $S$ trên mặt phẳng $(ABCD)$. Gọi $\varphi$ là góc giữa hai mặt phẳng $(SAD)$ và $(SBC)$. Biết rằng $\cos \varphi = \dfrac{a}{b}$, với $\dfrac{a}{b}$ là phân số tối giản, $a, b \in \mathbb{N}^*$. Tính $a + b$.
+\shortans{288}
+\loigiai{
+\begin{center}
+\begin{tikzpicture}[scale=0.85, font=\footnotesize, line join=round, line cap=round]
+\coordinate (A) at (1.5,1.2);
+\coordinate (B) at (-0.5,-0.5);
+\coordinate (C) at (4.5,-0.5);
+\coordinate (D) at ($(A)+(C)-(B)$);
+
+\coordinate (N) at ($(A)!0.5!(B)$);
+\coordinate (M) at ($(C)!0.5!(D)$);
+\coordinate (H) at ($(N)!0.4!(M)$);
+\coordinate (S) at ($(H)+(0,3.5)$);
+
+\coordinate (K) at ($(A)!0.4!(D)$);
+\coordinate (L) at ($(B)!0.4!(C)$);
+
+\draw[dashed] (A)--(B) (A)--(D) (S)--(A) (N)--(M) (S)--(H) (K)--(L) (S)--(K);
+\draw (B)--(C)--(D)--(S)--(B) (S)--(C) (S)--(D) (S)--(L);
+\draw (S)--(N) (S)--(M);
+
+\foreach \p/\pos in {A/above left, B/below left, C/below right, D/right, N/left, M/right, H/below, S/above, K/above, L/below}
+  \fill (\p) circle (1.2pt) node[\pos] {$\p$};
+\end{tikzpicture}
+\end{center}
+Vì $SA = SB$, $SC = SD$ và $N, M$ lần lượt là trung điểm của $AB, CD$ nên $SN \perp AB$, $SM \perp CD$.
+
+Mặt khác $AB \perp NM$ và $AB \perp SN$ nên $AB \perp (SNM) \Rightarrow (ABCD) \perp (SNM)$.
+
+Hai mặt phẳng này cắt nhau theo giao tuyến $NM$ nên hình chiếu $H$ của $S$ trên $(ABCD)$ thuộc đoạn $NM$, và $SH \perp NM$.
+
+Hai mặt phẳng $(SAB)$ và $(SCD)$ có giao tuyến là đường thẳng $d$ đi qua $S$ và song song với $AB, CD$.
+
+Vì $SN \perp AB$ và $SM \perp CD$ nên $SN \perp d$ và $SM \perp d$.
+
+Do $(SAB) \perp (SCD)$ nên $\widehat{NSM} = 90^\circ$.
+
+Ta có:
+\[
+S_{SAB} + S_{SCD} = \dfrac{1}{2}AB \cdot SN + \dfrac{1}{2}CD \cdot SM = SN + SM = 7.
+\]
+Tam giác $SNM$ vuông tại $S$ có $NM = AD = 5$ nên:
+\[
+SN^2 + SM^2 = NM^2 = 25.
+\]
+Suy ra:
+\[
+SN \cdot SM = \dfrac{(SN + SM)^2 - (SN^2 + SM^2)}{2} = \dfrac{7^2 - 25}{2} = 12.
+\]
+Do đó đường cao:
+\[
+SH = \dfrac{SN \cdot SM}{NM} = \dfrac{12}{5}.
+\]
+Qua $H$ kẻ đường thẳng song song với $AB$, cắt $AD, BC$ lần lượt tại $K, L$.
+
+Khi đó $KL \perp AD$, $KL = AB = 2$, và $H$ là trung điểm của $KL$ nên $HK = HL = 1$.
+
+Vì $AD \parallel BC$ nên giao tuyến của $(SAD)$ và $(SBC)$ là đường thẳng $d'$ đi qua $S$ và song song với $AD$.
+
+Do $AD \perp KL$ và $AD \perp SH$ nên $AD \perp (SKL) \Rightarrow d' \perp (SKL)$, suy ra $d' \perp SK$ và $d' \perp SL$.
+
+Vậy góc giữa hai mặt phẳng $(SAD)$ và $(SBC)$ là góc giữa hai đường thẳng $SK$ và $SL$.
+
+Tam giác $SHK$ và $SHL$ vuông tại $H$:
+\[
+SK^2 = SL^2 = SH^2 + HK^2 = \left(\dfrac{12}{5}\right)^2 + 1^2 = \dfrac{144}{25} + 1 = \dfrac{169}{25}.
+\]
+Áp dụng định lý côsin trong tam giác $SKL$:
+\[
+\cos \widehat{KSL} = \dfrac{SK^2 + SL^2 - KL^2}{2 \cdot SK \cdot SL} = \dfrac{2 \cdot \dfrac{169}{25} - 4}{2 \cdot \dfrac{169}{25}} = \dfrac{\dfrac{338}{25} - \dfrac{100}{25}}{\dfrac{338}{25}} = \dfrac{238}{338} = \dfrac{119}{169} > 0.
+\]
+Do $\cos \widehat{KSL} > 0$ nên $\cos \varphi = \dfrac{119}{169}$.
+
+Vì $\dfrac{119}{169}$ là phân số tối giản nên $a = 119$ và $b = 169$.
+
+Vậy $a + b = 119 + 169 = 288$.
+}
+\end{ex}

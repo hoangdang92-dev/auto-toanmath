@@ -34,5 +34,241 @@
     "title": "Đề cuối kì 1 Toán 11 năm 2026 – 2027 trường THPT Thực hành Sư phạm – Cần Thơ",
     "updated_at": "2027-01-01T09:25:58+07:00",
     "warnings_count": 3
+  },
+  "https://toanmath.com/2026/12/de-kscl-thi-tn-thpt-2027-mon-toan-lan-1-khoi-thi-dua-so-1-phu-tho.html": {
+    "attempts": 1,
+    "date": "2027-01-02",
+    "last_error": "[key#1(...8Ayg)][gemini-flash-latest] HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head ",
+    "link": "https://toanmath.com/2026/12/de-kscl-thi-tn-thpt-2027-mon-toan-lan-1-khoi-thi-dua-so-1-phu-tho.html",
+    "model": "",
+    "pdf_url": "",
+    "source": "toanmath",
+    "status": "failed",
+    "tex_path": "",
+    "title": "Đề KSCL thi TN THPT 2027 môn Toán lần 1 khối thi đua số 1 – Phú Thọ",
+    "updated_at": "2027-01-02T03:25:51+07:00",
+    "warnings_count": 0
+  },
+  "https://toanmath.com/2026/12/de-thi-thu-tn-thpt-2027-lan-1-mon-toan-truong-thpt-bai-chay-quang-ninh.html": {
+    "attempts": 1,
+    "auto_fixes": 0,
+    "date": "2027-01-02",
+    "exam_type": "Thi thử TN THPT",
+    "grade": "Toán 12 / THPT",
+    "link": "https://toanmath.com/2026/12/de-thi-thu-tn-thpt-2027-lan-1-mon-toan-truong-thpt-bai-chay-quang-ninh.html",
+    "matrix": {
+      "chapters": {
+        "0D0": 1,
+        "1D1": 1,
+        "1D2": 1,
+        "1D6": 1,
+        "1H8": 4,
+        "2D1": 7,
+        "2D3": 2,
+        "2H2": 5
+      },
+      "id6_counts": {
+        "0D0V2-5": 1,
+        "1D1N5-3": 1,
+        "1D2N2-4": 1,
+        "1D6H3-3": 1,
+        "1H8C4-3": 1,
+        "1H8N6-1": 1,
+        "1H8N7-1": 1,
+        "1H8V5-3": 1,
+        "2D1H3-6": 1,
+        "2D1N3-1": 1,
+        "2D1N4-1": 1,
+        "2D1N5-3": 1,
+        "2D1V3-6": 2,
+        "2D1V5-4": 1,
+        "2D3H1-3": 1,
+        "2D3N1-2": 1,
+        "2H2H2-4": 1,
+        "2H2N1-2": 1,
+        "2H2N2-3": 2,
+        "2H2V2-4": 1
+      },
+      "levels": {
+        "?": 0,
+        "C": 1,
+        "H": 4,
+        "N": 11,
+        "V": 6
+      },
+      "question_types": {
+        "TN 4 PA": 12,
+        "Trả lời ngắn": 6,
+        "Đúng/Sai": 4
+      },
+      "total": 22
+    },
+    "model": "gemini-flash-latest",
+    "pdf_url": "https://toanmath.com/toanmath-pdf/de-thi-thu-tn-thpt-2027-lan-1-mon-toan-truong-thpt-bai-chay-quang-ninh.pdf",
+    "refined_figures": 0,
+    "source": "toanmath",
+    "status": "done",
+    "tags": [
+      "#co-bbt",
+      "#co-hinh",
+      "#toan-thuc-te"
+    ],
+    "tex_path": "downloads/2027-01-02/de_thi_thu_tn_thpt_2027_lan_1_mon_toan_truong_thpt_bai_chay_quang_ninh_629308.tex",
+    "title": "Đề thi thử TN THPT 2027 lần 1 môn Toán trường THPT Bãi Cháy – Quảng Ninh",
+    "todo_hinh": 0,
+    "total_ex": 22,
+    "updated_at": "2027-01-02T03:25:51+07:00",
+    "warnings_count": 0
+  },
+  "https://toanmath.com/2026/12/de-thi-thu-tn-thpt-2027-mon-toan-truong-thpt-chuyen-phan-boi-chau-nghe-an.html": {
+    "attempts": 1,
+    "auto_fixes": 0,
+    "date": "2027-01-02",
+    "exam_type": "Thi thử TN THPT",
+    "grade": "Toán 12 / THPT",
+    "link": "https://toanmath.com/2026/12/de-thi-thu-tn-thpt-2027-mon-toan-truong-thpt-chuyen-phan-boi-chau-nghe-an.html",
+    "matrix": {
+      "chapters": {
+        "0D0": 2,
+        "1D2": 1,
+        "1D5": 1,
+        "1H8": 3,
+        "2D1": 12,
+        "2H2": 3
+      },
+      "id6_counts": {
+        "0D0V2-3": 1,
+        "0D0V2-8": 1,
+        "1D2H3-8": 1,
+        "1D5H1-3": 1,
+        "1H8H6-2": 1,
+        "1H8N7-4": 1,
+        "1H8V7-9": 1,
+        "2D1H1-1": 1,
+        "2D1H2-1": 1,
+        "2D1H3-1": 1,
+        "2D1H3-2": 1,
+        "2D1H5-1": 1,
+        "2D1H5-5": 1,
+        "2D1N1-1": 1,
+        "2D1N2-2": 1,
+        "2D1N4-1": 1,
+        "2D1N5-1": 1,
+        "2D1V3-6": 2,
+        "2H2H1-2": 1,
+        "2H2H2-6": 1,
+        "2H2N2-2": 1
+      },
+      "levels": {
+        "?": 0,
+        "C": 0,
+        "H": 11,
+        "N": 6,
+        "V": 5
+      },
+      "question_types": {
+        "TN 4 PA": 12,
+        "Trả lời ngắn": 6,
+        "Đúng/Sai": 4
+      },
+      "total": 22
+    },
+    "model": "gemini-flash-latest",
+    "pdf_url": "https://toanmath.com/toanmath-pdf/de-thi-thu-tn-thpt-2027-mon-toan-truong-thpt-chuyen-phan-boi-chau-nghe-an.pdf",
+    "refined_figures": 0,
+    "source": "toanmath",
+    "status": "done",
+    "tags": [
+      "#co-hinh",
+      "#toan-thuc-te"
+    ],
+    "tex_path": "downloads/2027-01-02/de_thi_thu_tn_thpt_2027_mon_toan_truong_thpt_chuyen_phan_boi_chau_nghe_an_dde63f.tex",
+    "title": "Đề thi thử TN THPT 2027 môn Toán trường THPT chuyên Phan Bội Châu – Nghệ An",
+    "todo_hinh": 0,
+    "total_ex": 22,
+    "updated_at": "2027-01-02T03:25:51+07:00",
+    "warnings_count": 0
+  },
+  "https://toanmath.com/2027/01/de-cuoi-hoc-ky-1-toan-11-nam-2026-2027-truong-thpt-hung-vuong-dong-nai.html": {
+    "attempts": 1,
+    "date": "2027-01-02",
+    "last_error": "[key#1(...8Ayg)][gemini-flash-latest] HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head ",
+    "link": "https://toanmath.com/2027/01/de-cuoi-hoc-ky-1-toan-11-nam-2026-2027-truong-thpt-hung-vuong-dong-nai.html",
+    "model": "",
+    "pdf_url": "",
+    "source": "toanmath",
+    "status": "failed",
+    "tex_path": "",
+    "title": "Đề cuối học kỳ 1 Toán 11 năm 2026 – 2027 trường THPT Hùng Vương – Đồng Nai",
+    "updated_at": "2027-01-02T03:25:51+07:00",
+    "warnings_count": 0
+  },
+  "https://toanmath.com/2027/01/de-cuoi-ky-1-toan-11-nam-2026-2027-truong-thpt-chuyen-quang-trung-dong-nai.html": {
+    "attempts": 1,
+    "date": "2027-01-02",
+    "last_error": "[key#1(...8Ayg)][gemini-flash-latest] HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head ",
+    "link": "https://toanmath.com/2027/01/de-cuoi-ky-1-toan-11-nam-2026-2027-truong-thpt-chuyen-quang-trung-dong-nai.html",
+    "model": "",
+    "pdf_url": "",
+    "source": "toanmath",
+    "status": "failed",
+    "tex_path": "",
+    "title": "Đề cuối kỳ 1 Toán 11 năm 2026 – 2027 trường THPT chuyên Quang Trung – Đồng Nai",
+    "updated_at": "2027-01-02T03:25:51+07:00",
+    "warnings_count": 0
+  },
+  "https://toanmath.com/2027/01/de-thi-chon-hoc-sinh-gioi-quoc-gia-mon-toan-thpt-nam-hoc-2026-2027.html": {
+    "attempts": 1,
+    "auto_fixes": 19,
+    "date": "2027-01-02",
+    "exam_type": "HSG",
+    "grade": "Toán 11",
+    "link": "https://toanmath.com/2027/01/de-thi-chon-hoc-sinh-gioi-quoc-gia-mon-toan-thpt-nam-hoc-2026-2027.html",
+    "matrix": {
+      "chapters": {
+        "0C2": 1,
+        "0D8": 1,
+        "1C1": 1,
+        "1C2": 1,
+        "1D2": 1,
+        "2D1": 1,
+        "2H2": 1
+      },
+      "id6_counts": {
+        "0C2C1-1": 1,
+        "0D8C2-1": 1,
+        "1C1C6-4": 1,
+        "1C2C1-3": 1,
+        "1D2C2-5": 1,
+        "2D1C3-4": 1,
+        "2H2V2-6": 1
+      },
+      "levels": {
+        "?": 0,
+        "C": 6,
+        "H": 0,
+        "N": 0,
+        "V": 1
+      },
+      "question_types": {
+        "Khác": 7
+      },
+      "total": 7
+    },
+    "model": "gemini-flash-latest",
+    "pdf_url": "https://toanmath.com/toanmath-pdf/de-thi-chon-hoc-sinh-gioi-quoc-gia-mon-toan-thpt-nam-hoc-2026-2027.pdf",
+    "refined_figures": 0,
+    "source": "toanmath",
+    "status": "done",
+    "tags": [
+      "#co-hinh",
+      "#toan-thuc-te"
+    ],
+    "tex_path": "downloads/2027-01-02/de_thi_chon_hoc_sinh_gioi_quoc_gia_mon_toan_thpt_nam_hoc_2026_2027_2916d3.tex",
+    "title": "Đề thi chọn học sinh giỏi Quốc gia môn Toán THPT năm học 2026 – 2027",
+    "todo_hinh": 0,
+    "total_ex": 7,
+    "updated_at": "2027-01-02T03:25:51+07:00",
+    "warnings_count": 7
   }
 }

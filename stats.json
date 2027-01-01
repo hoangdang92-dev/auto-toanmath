@@ -1,0 +1,79 @@
+{
+  "total_exams": 6,
+  "clean_exams": 2,
+  "clean_rate_pct": 33.3,
+  "total_questions": 51,
+  "total_todo_hinh": 0,
+  "total_auto_fixes": 19,
+  "total_refined_figures": 0,
+  "levels": {
+    "N": 17,
+    "H": 15,
+    "V": 12,
+    "C": 7,
+    "?": 0
+  },
+  "question_types": {
+    "TN 4 PA": 24,
+    "Trả lời ngắn": 12,
+    "Đúng/Sai": 8,
+    "Khác": 7
+  },
+  "grades": {
+    "Toán 12 / THPT": 2,
+    "Toán 11": 1
+  },
+  "exam_types": {
+    "Thi thử TN THPT": 2,
+    "HSG": 1
+  },
+  "tags": {
+    "#co-hinh": 3,
+    "#toan-thuc-te": 3,
+    "#co-bbt": 1
+  },
+  "chapters": {
+    "0C2": 1,
+    "0D0": 3,
+    "0D8": 1,
+    "1C1": 1,
+    "1C2": 1,
+    "1D1": 1,
+    "1D2": 3,
+    "1D5": 1,
+    "1D6": 1,
+    "1H8": 7,
+    "2D1": 20,
+    "2D3": 2,
+    "2H2": 9
+  },
+  "top_id6": {
+    "2D1V3-6": 4,
+    "2H2N2-3": 2,
+    "2D1N4-1": 2,
+    "0D8C2-1": 1,
+    "2H2V2-6": 1,
+    "2D1C3-4": 1,
+    "0C2C1-1": 1,
+    "1D2C2-5": 1,
+    "1C1C6-4": 1,
+    "1C2C1-3": 1,
+    "1D1N5-3": 1,
+    "2D3H1-3": 1,
+    "1H8N6-1": 1,
+    "2D3N1-2": 1,
+    "2D1N5-3": 1,
+    "2D1N3-1": 1,
+    "1D2N2-4": 1,
+    "1H8N7-1": 1,
+    "2H2N1-2": 1,
+    "1D6H3-3": 1
+  },
+  "models": {
+    "gemini-flash-latest": 5,
+    "gemini-flash-lite-latest": 1
+  },
+  "by_month": {
+    "2027-01": 6
+  }
+}
