@@ -1,0 +1,496 @@
+% ====================================================================
+% Tiêu đề   : Đề cuối kì 1 Toán 11 năm 2026 – 2027 trường THPT Thực hành Sư phạm – Cần Thơ
+% Link gốc  : https://toanmath.com/2026/12/de-cuoi-ki-1-toan-11-nam-2026-2027-truong-thpt-thuc-hanh-su-pham-can-tho.html
+% PDF nguồn : https://toanmath.com/toanmath-pdf/de-cuoi-ki-1-toan-11-nam-2026-2027-truong-thpt-thuc-hanh-su-pham-can-tho.pdf
+% Ngày tạo  : 2027-01-01 (Asia/Ho_Chi_Minh)
+% Model AI  : gemini-flash-latest
+% Số câu    : 19 | Hình TODO: 0 | Cảnh báo: 3
+% [CANH BAO] Câu 17: thiếu \choice / \choiceTF / \shortans.
+% [CANH BAO] Câu 18: thiếu \choice / \choiceTF / \shortans.
+% [CANH BAO] Câu 19: thiếu \choice / \choiceTF / \shortans.
+% ====================================================================
+
+\noindent\textbf{PHẦN I. CÂU TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN}
+
+\begin{ex}%[1D1N2-4]
+Với mọi góc lượng giác $\alpha$, đẳng thức nào sau đây đúng?
+\choice
+{\True $\cos(\pi - \alpha) = -\cos\alpha$}
+{$\sin(-\alpha) = \sin\alpha$}
+{$\sin(\pi + \alpha) = \sin\alpha$}
+{$\sin\left(\dfrac{\pi}{2} - \alpha\right) = -\cos\alpha$}
+\loigiai{
+Ta có các công thức lượng giác của các góc có liên quan đặc biệt:
+\begin{itemize}
+    \item $\cos(\pi - \alpha) = -\cos\alpha$ (đúng).
+    \item $\sin(-\alpha) = -\sin\alpha$.
+    \item $\sin(\pi + \alpha) = -\sin\alpha$.
+    \item $\sin\left(\dfrac{\pi}{2} - \alpha\right) = \cos\alpha$.
+\end{itemize}
+}
+\end{ex}
+
+\begin{ex}%[1D1N3-2]
+Với mọi số thực $a$, $b$, công thức nào sau đây đúng?
+\choice
+{$\cos 2a = \sin^2 a - \cos^2 a$}
+{$\sin(a - b) = \sin a \cos b + \cos a \sin b$}
+{\True $\cos(a - b) = \cos a \cos b + \sin a \sin b$}
+{$\sin 2a = \sin a \cos a$}
+\loigiai{
+Theo công thức cộng đối với hàm số côsin, ta có:
+$$\cos(a - b) = \cos a \cos b + \sin a \sin b.$$
+Các công thức còn lại đúng phải là:
+\begin{itemize}
+    \item $\cos 2a = \cos^2 a - \sin^2 a$.
+    \item $\sin(a - b) = \sin a \cos b - \cos a \sin b$.
+    \item $\sin 2a = 2\sin a \cos a$.
+\end{itemize}
+}
+\end{ex}
+
+\begin{ex}%[1D1H4-7]
+Hình 1 là đồ thị trên đoạn $[-\pi; 3\pi]$ của một trong bốn hàm số lượng giác cơ bản. Dựa vào đồ thị, tập giá trị và chu kì của hàm số đó lần lượt là
+\begin{center}
+\begin{tikzpicture}[>=stealth, scale=0.9]
+    \draw[->] (-4,0) -- (10.5,0) node[below] {$x$};
+    \draw[->] (0,-1.7) -- (0,1.7) node[left] {$y$};
+    \node[below left] at (0,0) {$O$};
+    \draw[dashed] (-3.14,0) node[above left] {$-\pi$} -- (-3.14,0);
+    \draw[dashed] (-1.57,0) node[above] {$-\dfrac{\pi}{2}$} -- (-1.57,-1) -- (0,-1) node[left] {$-1$};
+    \draw[dashed] (1.57,0) node[below] {$\dfrac{\pi}{2}$} -- (1.57,1) -- (0,1) node[left] {$1$};
+    \draw[dashed] (4.71,0) node[above] {$\dfrac{3\pi}{2}$} -- (4.71,-1);
+    \draw[dashed] (7.85,0) node[below] {$\dfrac{5\pi}{2}$} -- (7.85,1);
+    \draw[dashed] (9.42,0) node[above right] {$3\pi$} -- (9.42,0);
+    \draw[thick,domain=-pi:3*pi,samples=200] plot (\x,{sin(\x r)});
+    \node at (8.5,-1.3) {\textit{Hình 1}};
+\end{tikzpicture}
+\end{center}
+\choice
+{$[-1;1]$ và $\pi$}
+{$[-\pi; 3\pi]$ và $2\pi$}
+{\True $[-1;1]$ và $2\pi$}
+{$[-1;1]$ và $4\pi$}
+\loigiai{
+Đồ thị đã cho là đồ thị của hàm số $y = \sin x$ trên đoạn $[-\pi; 3\pi]$.\\
+Từ đồ thị ta thấy:
+\begin{itemize}
+    \item Giá trị nhỏ nhất của hàm số bằng $-1$, giá trị lớn nhất bằng $1$, nên tập giá trị là $[-1; 1]$.
+    \item Khoảng cách giữa hai đỉnh liên tiếp là $\dfrac{5\pi}{2} - \dfrac{\pi}{2} = 2\pi$, do đó chu kì tuần hoàn của hàm số là $T = 2\pi$.
+\end{itemize}
+}
+\end{ex}
+
+\begin{ex}%[1D1N5-3]
+Tất cả các nghiệm của phương trình $\cos x = -\dfrac{\sqrt{2}}{2}$ là
+\choice
+{$x = \dfrac{3\pi}{4} + k2\pi$ và $x = \dfrac{\pi}{4} + k2\pi$ ($k \in \mathbb{Z}$)}
+{$x = \dfrac{3\pi}{4} + k\pi$ và $x = -\dfrac{3\pi}{4} + k\pi$ ($k \in \mathbb{Z}$)}
+{$x = \dfrac{\pi}{4} + k2\pi$ và $x = -\dfrac{\pi}{4} + k2\pi$ ($k \in \mathbb{Z}$)}
+{\True $x = \dfrac{3\pi}{4} + k2\pi$ và $x = -\dfrac{3\pi}{4} + k2\pi$ ($k \in \mathbb{Z}$)}
+\loigiai{
+Ta có $\cos x = -\dfrac{\sqrt{2}}{2} \Leftrightarrow \cos x = \cos\dfrac{3\pi}{4} \Leftrightarrow x = \pm\dfrac{3\pi}{4} + k2\pi$ ($k \in \mathbb{Z}$).
+}
+\end{ex}
+
+\begin{ex}%[1D2N1-4]
+Trong các dãy số $(u_n)$ cho bởi số hạng tổng quát $u_n$ sau đây, dãy số nào là dãy số tăng?
+\choice
+{$u_n = \dfrac{n+5}{n}$}
+{\True $u_n = n^2 + 4n$}
+{$u_n = (-4)^n$}
+{$u_n = 10 - 3n$}
+\loigiai{
+\begin{itemize}
+    \item Xét $u_n = \dfrac{n+5}{n} = 1 + \dfrac{5}{n}$, ta có $u_{n+1} - u_n = \dfrac{5}{n+1} - \dfrac{5}{n} < 0$ nên dãy số giảm.
+    \item Xét $u_n = n^2 + 4n$, ta có:
+    $$u_{n+1} - u_n = (n+1)^2 + 4(n+1) - (n^2 + 4n) = 2n + 5 > 0, \, \forall n \in \mathbb{N}^*.$$
+    Do đó dãy số $(u_n)$ là dãy số tăng.
+    \item Xét $u_n = (-4)^n$, dãy số có các số hạng đan dấu nên không tăng, không giảm.
+    \item Xét $u_n = 10 - 3n$, ta có $u_{n+1} - u_n = -3 < 0$ nên dãy số giảm.
+\end{itemize}
+}
+\end{ex}
+
+\begin{ex}%[1D2N2-2]
+Trong bốn dãy số hữu hạn sau có đúng một cấp số cộng. Công sai của cấp số cộng đó bằng\\
+(1): $3;\, 9;\, 27;\, 81$. \qquad (2): $17;\, 12;\, 7;\, 2$. \qquad (3): $2;\, 3;\, 5;\, 8$. \qquad (4): $1;\, 4;\, 9;\, 16$.
+\choice
+{$5$}
+{\True $-5$}
+{$3$}
+{$6$}
+\loigiai{
+Xét dãy số (2): $17;\, 12;\, 7;\, 2$, ta có:
+$$12 - 17 = 7 - 12 = 2 - 7 = -5.$$
+Do đó, dãy số (2) là cấp số cộng có công sai $d = -5$.
+}
+\end{ex}
+
+\begin{ex}%[1D2H3-4]
+Khi tìm một tên trong danh bạ bằng thuật toán tìm kiếm nhị phân, số tên còn phải xét sau các bước $1, 2, 3, \ldots$ lập thành cấp số nhân $(u_n)$. Biết $u_4 = 32$ và $u_7 = 4$, giá trị của $u_1$ bằng
+\choice
+{$64$}
+{$128$}
+{\True $256$}
+{$512$}
+\loigiai{
+Gọi $q$ là công bội của cấp số nhân $(u_n)$. Ta có:
+$$u_7 = u_4 \cdot q^3 \Rightarrow q^3 = \dfrac{u_7}{u_4} = \dfrac{4}{32} = \dfrac{1}{8} \Rightarrow q = \dfrac{1}{2}.$$
+Do đó:
+$$u_1 = \dfrac{u_4}{q^3} = \dfrac{32}{\left(\dfrac{1}{2}\right)^3} = 32 \cdot 8 = 256.$$
+}
+\end{ex}
+
+\begin{ex}%[1D5N1-3]
+Năm 2023, một nhóm nghiên cứu ở Việt Nam cho ChatGPT (mô hình GPT-3.5) làm $45$ đề thi tốt nghiệp trung học phổ thông của $9$ môn và chấm theo thang điểm $10$. Điểm của $45$ bài làm được ghép nhóm ở Bảng 1.
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+Điểm & $[4; 5)$ & $[5; 6)$ & $[6; 7)$ & $[7; 8)$ & $[8; 9)$ \\ \hline
+Số bài làm & $6$ & $9$ & $18$ & $9$ & $3$ \\ \hline
+\end{tabular}\\
+\textit{Bảng 1}
+\end{center}
+Số trung bình của mẫu số liệu ghép nhóm này bằng
+\choice
+{$\dfrac{6 \cdot 4 + 9 \cdot 5 + 18 \cdot 6 + 9 \cdot 7 + 3 \cdot 8}{45}$}
+{$\dfrac{6 \cdot 5 + 9 \cdot 6 + 18 \cdot 7 + 9 \cdot 8 + 3 \cdot 9}{45}$}
+{$\dfrac{6 \cdot 4{,}5 + 9 \cdot 5{,}5 + 18 \cdot 6{,}5 + 9 \cdot 7{,}5 + 3 \cdot 8{,}5}{5}$}
+{\True $\dfrac{6 \cdot 4{,}5 + 9 \cdot 5{,}5 + 18 \cdot 6{,}5 + 9 \cdot 7{,}5 + 3 \cdot 8{,}5}{45}$}
+\loigiai{
+Giá trị đại diện của các nhóm lần lượt là:
+$$x_1 = \dfrac{4+5}{2} = 4{,}5; \quad x_2 = 5{,}5; \quad x_3 = 6{,}5; \quad x_4 = 7{,}5; \quad x_5 = 8{,}5.$$
+Cỡ mẫu là $n = 6 + 9 + 18 + 9 + 3 = 45$.\\
+Số trung bình của mẫu số liệu ghép nhóm là:
+$$\overline{x} = \dfrac{6 \cdot 4{,}5 + 9 \cdot 5{,}5 + 18 \cdot 6{,}5 + 9 \cdot 7{,}5 + 3 \cdot 8{,}5}{45}.$$
+}
+\end{ex}
+
+\begin{ex}%[1H4N3-2]
+Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Đường thẳng nào sau đây song song với mặt phẳng $(SAD)$?
+\choice
+{$SD$}
+{$AB$}
+{$BD$}
+{\True $BC$}
+\loigiai{
+Vì $ABCD$ là hình bình hành nên $BC \parallel AD$.\\
+Mặt khác, $AD \subset (SAD)$ và $BC \not\subset (SAD)$, suy ra $BC \parallel (SAD)$.
+}
+\end{ex}
+
+\begin{ex}%[1H4N5-3]
+Cho hình hộp $ABCD.A'B'C'D'$ bất kì. Khẳng định nào sau đây đúng?
+\choice
+{\True Hai đường thẳng $AC'$ và $A'C$ cắt nhau}
+{Tứ giác $BCC'B'$ là hình chữ nhật}
+{Hai đường thẳng $A'B$ và $B'C$ song song với nhau}
+{Hai đoạn thẳng $AC'$ và $A'C$ có độ dài bằng nhau}
+\loigiai{
+Xét tứ giác $ACC'A'$, ta có $AA' \parallel CC'$ và $AA' = CC'$ nên $ACC'A'$ là hình bình hành.\\
+Do đó, hai đường chéo $AC'$ và $A'C$ cắt nhau tại trung điểm của mỗi đường.\\
+Với hình hộp bất kì:
+\begin{itemize}
+    \item $BCC'B'$ chỉ là hình bình hành, không nhất thiết là hình chữ nhật.
+    \item $A'B$ và $B'C$ là hai đường thẳng chéo nhau.
+    \item $AC'$ và $A'C$ chưa chắc có độ dài bằng nhau.
+\end{itemize}
+}
+\end{ex}
+
+\begin{ex}%[1D3N1-2]
+Từ ngày 1/6/2026, xăng không chì ở Việt Nam phải được pha thành xăng sinh học E10 (chứa $10\%$ ethanol theo thể tích). Bồn của một cửa hàng còn $2\text{ m}^3$ xăng chưa pha ethanol; nhập thêm $n$ ($\text{m}^3$) xăng E10 thì tỉ lệ ethanol trong bồn là $C_n = \dfrac{10n}{n+2}$ (phần trăm). Giới hạn $\lim_{n \to +\infty} C_n$ bằng
+\choice
+{$+\infty$}
+{\True $10$}
+{$5$}
+{$1$}
+\loigiai{
+Ta có:
+$$\lim_{n \to +\infty} C_n = \lim_{n \to +\infty} \dfrac{10n}{n+2} = \lim_{n \to +\infty} \dfrac{10}{1 + \dfrac{2}{n}} = 10.$$
+}
+\end{ex}
+
+\begin{ex}%[1D3N2-7]
+Khẳng định nào sau đây đúng?
+\choice
+{\True $\lim_{x \to 6^-} \dfrac{1}{x-6} = -\infty$}
+{$\lim_{x \to 6^+} \dfrac{1}{x-6} = -\infty$}
+{$\lim_{x \to +\infty} \dfrac{2}{x^3} = +\infty$}
+{$\lim_{x \to -\infty} \dfrac{2}{x^3} = 2$}
+\loigiai{
+Khi $x \to 6^-$, ta có $x - 6 \to 0$ và $x - 6 < 0$, do đó $\lim_{x \to 6^-} \dfrac{1}{x-6} = -\infty$.\\
+Các khẳng định còn lại sai vì:
+\begin{itemize}
+    \item $\lim_{x \to 6^+} \dfrac{1}{x-6} = +\infty$.
+    \item $\lim_{x \to +\infty} \dfrac{2}{x^3} = 0$.
+    \item $\lim_{x \to -\infty} \dfrac{2}{x^3} = 0$.
+\end{itemize}
+}
+\end{ex}
+
+\vspace{0.5cm}
+\noindent\textbf{PHẦN II. CÂU TRẮC NGHIỆM ĐÚNG SAI}
+
+\begin{ex}%[1D5H2-3]
+Năm 2024, các nguồn tái tạo (thuỷ điện, điện gió, điện mặt trời,...) đóng góp $42{,}3\%$ sản lượng điện của Việt Nam và $64{,}3\%$ sản lượng điện của Canada (nước có tỉ lệ cao nhất trong nhóm G7). Tỉ lệ này (đơn vị: phần trăm) của $94$ quốc gia và vùng lãnh thổ có từ $10$ triệu dân trở lên, theo số liệu của tổ chức Ember, được ghép nhóm ở Bảng 2:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+Tỉ lệ điện tái tạo (\%) & $[0; 20)$ & $[20; 40)$ & $[40; 60)$ & $[60; 80)$ & $[80; 100]$ \\ \hline
+Số quốc gia, vùng lãnh thổ & $31$ & $22$ & $15$ & $13$ & $13$ \\ \hline
+\end{tabular}\\
+\textit{Bảng 2}
+\end{center}
+\choiceTF
+{Theo Bảng 2, có $22$ quốc gia và vùng lãnh thổ có tỉ lệ điện tái tạo dưới $40\%$}
+{\True Trung vị của mẫu số liệu ở Bảng 2 được tính bởi $M_e = 20 + \dfrac{47 - 31}{22} \cdot 20$}
+{\True Biết rằng mốt của mẫu số liệu ở Bảng 2 là $M_o = 15{,}5$; khi đó có thể hiểu rằng số quốc gia và vùng lãnh thổ có tỉ lệ điện tái tạo khoảng $15{,}5\%$ là nhiều nhất}
+{Tứ phân vị thứ ba của mẫu số liệu lớn hơn $64{,}3$; có thể ước lượng ít nhất $25\%$ số quốc gia và vùng lãnh thổ ở Bảng 2 có tỉ lệ điện tái tạo cao hơn Canada}
+\loigiai{
+\begin{itemchoice}
+    \itemch Số quốc gia và vùng lãnh thổ có tỉ lệ điện tái tạo dưới $40\%$ là $31 + 22 = 53$. Do đó ý a) là \textbf{Sai}.
+    \itemch Cỡ mẫu là $n = 94 \Rightarrow \dfrac{n}{2} = 47$. Vì $31 < 47 \le 31 + 22 = 53$ nên nhóm chứa trung vị là $[20; 40)$.\\
+    Trung vị của mẫu số liệu ghép nhóm là:
+    $$M_e = 20 + \dfrac{47 - 31}{22} \cdot (40 - 20) = 20 + \dfrac{47 - 31}{22} \cdot 20.$$
+    Do đó ý b) là \textbf{Đúng}.
+    \itemch Nhóm có tần số lớn nhất là $[0; 20)$ với tần số $m_1 = 31$. Mốt được tính bởi:
+    $$M_o = 0 + \dfrac{31 - 0}{(31 - 0) + (31 - 22)} \cdot 20 = \dfrac{31}{40} \cdot 20 = 15{,}5.$$
+    Giá trị mốt $M_o = 15{,}5$ thể hiện tỉ lệ điện tái tạo khoảng $15{,}5\%$ có nhiều quốc gia và vùng lãnh thổ đạt được nhất. Do đó ý c) là \textbf{Đúng}.
+    \itemch Ta có $\dfrac{3n}{4} = \dfrac{3 \cdot 94}{4} = 70{,}5$.\\
+    Tần số tích lũy của ba nhóm đầu là $31 + 22 + 15 = 68 < 70{,}5 \le 68 + 13 = 81$, do đó nhóm chứa tứ phân vị thứ ba $Q_3$ là $[60; 80)$.\\
+    Áp dụng công thức:
+    $$Q_3 = 60 + \dfrac{70{,}5 - 68}{13} \cdot 20 = 60 + \dfrac{50}{13} \approx 63{,}85 < 64{,}3.$$
+    Vì $Q_3 < 64{,}3$ nên phát biểu $Q_3 > 64{,}3$ là sai. Do đó ý d) là \textbf{Sai}.
+\end{itemchoice}
+}
+\end{ex}
+
+\begin{ex}%[1D2H3-8]
+Việt Nam đang triển khai dự án điện hạt nhân Ninh Thuận. Trong lò phản ứng hạt nhân, tỉ số giữa số neutron của hai thế hệ phân hạch liên tiếp gọi là hệ số nhân $k$; khi các thanh điều khiển được đưa vào lò thì $k < 1$ và phản ứng dây chuyền tắt dần. Xét mô hình với $k = 0{,}8$: thế hệ thứ nhất có $400$ triệu neutron; số neutron của mỗi thế hệ sau bằng $80\%$ số neutron của thế hệ liền trước; quá trình lặp lại mãi. Gọi $u_n$ (triệu) là số neutron của thế hệ thứ $n$ ($n \in \mathbb{N}^*$) và $S_n = u_1 + u_2 + \ldots + u_n$.
+\choiceTF
+{\True Dãy số $(u_n)$ là một cấp số nhân lùi vô hạn có số hạng đầu $u_1 = 400$ và công bội $q = 0{,}8$}
+{\True $\lim_{n \to +\infty} u_n = 0$ vì $(u_n)$ là cấp số nhân có công bội $q$ thoả mãn $|q| < 1$}
+{\True Sau $4$ thế hệ đầu, tổng số neutron sinh ra đã vượt quá $1150$ triệu}
+{Sau đủ nhiều thế hệ, tổng số neutron sinh ra qua các thế hệ có thể đạt $2100$ triệu}
+\loigiai{
+\begin{itemchoice}
+    \itemch Ta có $u_1 = 400$ và $u_{n+1} = 0{,}8 u_n$ với mọi $n \ge 1$. Do đó dãy số $(u_n)$ là một cấp số nhân có $u_1 = 400$ và công bội $q = 0{,}8$. Vì $|q| = 0{,}8 < 1$ nên $(u_n)$ là cấp số nhân lùi vô hạn. Do đó ý a) là \textbf{Đúng}.
+    \itemch Ta có $u_n = u_1 \cdot q^{n-1} = 400 \cdot (0{,}8)^{n-1}$. Vì $|q| < 1$ nên $\lim_{n \to +\infty} (0{,}8)^{n-1} = 0$, suy ra $\lim_{n \to +\infty} u_n = 0$. Do đó ý b) là \textbf{Đúng}.
+    \itemch Tổng số neutron sinh ra sau $4$ thế hệ đầu là:
+    $$S_4 = u_1 \cdot \dfrac{1 - q^4}{1 - q} = 400 \cdot \dfrac{1 - 0{,}8^4}{1 - 0{,}8} = 400 \cdot \dfrac{1 - 0{,}4096}{0{,}2} = 2000 \cdot 0{,}5904 = 1180{,}8 \text{ (triệu)}.$$
+    Vì $1180{,}8 > 1150$ nên ý c) là \textbf{Đúng}.
+    \itemch Tổng số neutron sinh ra qua các thế hệ là tổng của cấp số nhân lùi vô hạn:
+    $$S = \lim_{n \to +\infty} S_n = \dfrac{u_1}{1 - q} = \dfrac{400}{1 - 0{,}8} = 2000 \text{ (triệu)}.$$
+    Vì $S_n = 2000(1 - 0{,}8^n) < 2000 < 2100$ với mọi $n$, nên tổng số neutron sinh ra không bao giờ đạt tới $2100$ triệu. Do đó ý d) là \textbf{Sai}.
+\end{itemchoice}
+}
+\end{ex}
+
+\begin{ex}%[1H4H4-2]
+Cho hình hộp $ABCD.A'B'C'D'$ (Hình 2).
+\begin{center}
+\begin{tikzpicture}[>=stealth, scale=0.9]
+    \coordinate (A) at (1.5,1.5);
+    \coordinate (B) at (0,0);
+    \coordinate (C) at (3.5,0);
+    \coordinate (D) at (5,1.5);
+    \coordinate (A') at (2.5,4.5);
+    \coordinate (B') at ($(B)+(A')-(A)$);
+    \coordinate (C') at ($(C)+(A')-(A)$);
+    \coordinate (D') at ($(D)+(A')-(A)$);
+
+    \draw[thick] (B) -- (C) -- (D) -- (D') -- (C') -- (B') -- cycle;
+    \draw[thick] (C) -- (C');
+    \draw[thick] (A') -- (B') (A') -- (D');
+    \draw[dashed, thick] (A) -- (B) (A) -- (D) (A) -- (A');
+
+    \node[left] at (A) {$A$};
+    \node[below left] at (B) {$B$};
+    \node[below] at (C) {$C$};
+    \node[right] at (D) {$D$};
+    \node[above] at (A') {$A'$};
+    \node[left] at (B') {$B'$};
+    \node[below right] at (C') {$C'$};
+    \node[above right] at (D') {$D'$};
+    \node at (2.2,-0.7) {\textit{Hình 2}};
+\end{tikzpicture}
+\end{center}
+\choiceTF
+{\True Hai mặt phẳng $(ADD'A')$ và $(BCC'B')$ song song với nhau}
+{\True Đường thẳng $BC'$ song song với mặt phẳng $(AB'D')$ vì $BC'$ không nằm trong mặt phẳng $(AB'D')$ và song song với đường thẳng $AD'$ nằm trong mặt phẳng đó}
+{Hai mặt phẳng $(A'BD)$ và $(ACD')$ song song với nhau vì hai đường thẳng cắt nhau $A'B$, $BD$ của mặt phẳng $(A'BD)$ lần lượt song song với hai đường thẳng $D'C$, $AC$ của mặt phẳng $(ACD')$}
+{Lấy điểm $M$ thuộc cạnh $AA'$ sao cho $A'M = 3MA$. Mặt phẳng $(\alpha)$ qua $M$, song song với $(ABCD)$, cắt $A'C$ tại $I$. Khi đó $A'C = 4A'I$}
+\loigiai{
+\begin{itemchoice}
+    \itemch Tứ giác $ABCD$ và $ABB'A'$ là các hình bình hành nên $AD \parallel BC$ và $AA' \parallel BB'$. Suy ra hai đường thẳng cắt nhau $AD, AA'$ của mặt phẳng $(ADD'A')$ lần lượt song song với hai đường thẳng $BC, BB'$ của mặt phẳng $(BCC'B')$. Do đó $(ADD'A') \parallel (BCC'B')$. Ý a) là \textbf{Đúng}.
+    \itemch Ta có $AB \parallel C'D'$ và $AB = C'D'$ nên $ABC'D'$ là hình bình hành, suy ra $BC' \parallel AD'$. Mà $AD' \subset (AB'D')$ và $BC' \not\subset (AB'D')$, do đó $BC' \parallel (AB'D')$. Ý b) là \textbf{Đúng}.
+    \itemch Hai đường thẳng $BD$ và $AC$ là hai đường chéo của hình bình hành $ABCD$ nên chúng cắt nhau, không song song. Giao điểm của $BD$ và $AC$ là điểm chung của hai mặt phẳng $(A'BD)$ và $(ACD')$, do đó hai mặt phẳng này cắt nhau chứ không song song. Ý c) là \textbf{Sai}.
+    \itemch Mặt phẳng $(\alpha) \parallel (ABCD)$ nên mặt phẳng $(ACC'A')$ cắt $(\alpha)$ và $(ABCD)$ theo hai giao tuyến song song, tức là qua $M$ kẻ đường thẳng song song với $AC$, cắt $A'C$ tại $I$, suy ra $MI \parallel AC$.\\
+    Theo định lí Thalès trong tam giác $A'AC$:
+    $$\dfrac{A'I}{A'C} = \dfrac{A'M}{A'A}.$$
+    Vì $A'M = 3MA \Rightarrow A'A = A'M + MA = 4MA \Rightarrow \dfrac{A'M}{A'A} = \dfrac{3}{4}$.\\
+    Suy ra $\dfrac{A'I}{A'C} = \dfrac{3}{4} \Rightarrow A'C = \dfrac{4}{3} A'I \ne 4A'I$. Do đó ý d) là \textbf{Sai}.
+\end{itemchoice}
+}
+\end{ex}
+
+\begin{ex}%[1D3H3-3]
+Cho hàm số $f(x) = \begin{cases} \dfrac{2x^2 - 5x - 25}{x - 5} & \text{khi } x > 5 \\ ax + 5 & \text{khi } x \le 5 \end{cases}$ (với $a$ là tham số).
+\choiceTF
+{\True Hàm số $f$ liên tục trên mỗi khoảng $(-\infty; 5)$ và $(5; +\infty)$}
+{$(x) \to 5^+$ thì $\lim_{x \to 5^+} f(x) = \lim_{x \to 5^+} (2x - 5)$}
+{\True Với mọi giá trị của $a$, ta có $\lim_{x \to 5^-} f(x) = f(5)$; tuy vậy, chỉ từ đẳng thức này chưa thể kết luận hàm số $f$ liên tục tại điểm $x = 5$}
+{Hàm số $f$ liên tục trên $\mathbb{R}$ khi và chỉ khi $a = 3$}
+\loigiai{
+\begin{itemchoice}
+    \itemch Với $x > 5$, $f(x) = \dfrac{2x^2 - 5x - 25}{x - 5}$ là hàm phân thức hữu tỉ xác định trên $(5; +\infty)$ nên liên tục trên $(5; +\infty)$.\\
+    Với $x < 5$, $f(x) = ax + 5$ là hàm đa thức nên liên tục trên $(-\infty; 5)$. Do đó ý a) là \textbf{Đúng}.
+    \itemch Với $x > 5$, ta có:
+    $$\lim_{x \to 5^+} f(x) = \lim_{x \to 5^+} \dfrac{2x^2 - 5x - 25}{x - 5} = \lim_{x \to 5^+} \dfrac{(x-5)(2x+5)}{x-5} = \lim_{x \to 5^+} (2x + 5) = 15.$$
+    Mệnh đề ghi $\lim_{x \to 5^+} (2x - 5)$ là sai. Do đó ý b) là \textbf{Sai}.
+    \itemch Ta có $\lim_{x \to 5^-} f(x) = \lim_{x \to 5^-} (ax + 5) = 5a + 5$ và $f(5) = 5a + 5$.\\
+    Do đó $\lim_{x \to 5^-} f(x) = f(5)$ với mọi $a$.\\
+    Để hàm số liên tục tại điểm $x = 5$ thì cần thêm điều kiện $\lim_{x \to 5^+} f(x) = \lim_{x \to 5^-} f(x) = f(5)$, nên chỉ từ đẳng thức $\lim_{x \to 5^-} f(x) = f(5)$ chưa thể kết luận hàm số liên tục tại $x = 5$. Do đó ý c) là \textbf{Đúng}.
+    \itemch Hàm số $f$ liên tục trên $\mathbb{R}$ khi và chỉ khi nó liên tục tại $x = 5$, tức là:
+    $$\lim_{x \to 5^+} f(x) = \lim_{x \to 5^-} f(x) = f(5) \Leftrightarrow 15 = 5a + 5 \Leftrightarrow 5a = 10 \Leftrightarrow a = 2.$$
+    Vậy hàm số liên tục trên $\mathbb{R}$ khi và chỉ khi $a = 2$. Do đó ý d) là \textbf{Sai}.
+\end{itemchoice}
+}
+\end{ex}
+
+\vspace{0.5cm}
+\noindent\textbf{PHẦN III. TỰ LUẬN}
+
+\begin{ex}%[1D2V3-8]
+Một công ty khởi nghiệp công nghệ có chi phí vận hành cố định $420$ triệu đồng mỗi tháng. Tháng thứ nhất công ty đạt doanh thu $270$ triệu đồng; từ tháng thứ hai, doanh thu mỗi tháng tăng $9\%$ so với tháng liền trước.
+\begin{enumerate}[a)]
+    \item Tính doanh thu của công ty trong tháng thứ $5$ và tổng doanh thu trong $5$ tháng đầu (làm tròn đến hàng đơn vị của triệu đồng).
+    \item Hỏi sau ít nhất bao nhiêu tháng thì tổng doanh thu của công ty không ít hơn tổng chi phí vận hành ($420$ triệu đồng mỗi tháng) trong cùng số tháng đó?
+\end{enumerate}
+\loigiai{
+Gọi $u_n$ (triệu đồng) là doanh thu của công ty trong tháng thứ $n$ ($n \in \mathbb{N}^*$).\\
+Theo giả thiết, từ tháng thứ hai doanh thu mỗi tháng tăng $9\%$ so với tháng liền trước nên:
+$$u_{n+1} = u_n + 9\% \cdot u_n = 1{,}09 u_n.$$
+Do đó, $(u_n)$ là một cấp số nhân có số hạng đầu $u_1 = 270$ và công bội $q = 1{,}09$.
+\begin{enumerate}[a)]
+    \item Doanh thu của công ty trong tháng thứ $5$ là:
+    $$u_5 = u_1 \cdot q^4 = 270 \cdot (1{,}09)^4 \approx 381 \text{ (triệu đồng)}.$$
+    Tổng doanh thu của công ty trong $5$ tháng đầu là:
+    $$S_5 = \dfrac{u_1(1 - q^5)}{1 - q} = \dfrac{270(1 - 1{,}09^5)}{1 - 1{,}09} \approx 1616 \text{ (triệu đồng)}.$$
+    \item Tổng doanh thu của công ty sau $n$ tháng là:
+    $$S_n = \dfrac{u_1(1 - q^n)}{1 - q} = \dfrac{270(1 - 1{,}09^n)}{1 - 1{,}09} = 3000(1{,}09^n - 1) \text{ (triệu đồng)}.$$
+    Tổng chi phí vận hành sau $n$ tháng là $420n$ (triệu đồng).\\
+    Yêu cầu bài toán tương đương với:
+    $$S_n \ge 420n \Leftrightarrow 3000(1{,}09^n - 1) \ge 420n.$$
+    Ta xét các giá trị của $n$:
+    \begin{itemize}
+        \item Với $n = 10$: $S_{10} = 3000(1{,}09^{10} - 1) \approx 4102{,}1$ triệu đồng; tổng chi phí là $420 \cdot 10 = 4200$ triệu đồng. Do $4102{,}1 < 4200$ nên sau $10$ tháng tổng doanh thu chưa bù được chi phí.
+        \item Với $n = 11$: $S_{11} = 3000(1{,}09^{11} - 1) \approx 4741{,}3$ triệu đồng; tổng chi phí là $420 \cdot 11 = 4620$ triệu đồng. Do $4741{,}3 \ge 4620$ nên điều kiện được thỏa mãn.
+    \end{itemize}
+    Vậy sau ít nhất $11$ tháng thì tổng doanh thu của công ty không ít hơn tổng chi phí vận hành.
+\end{enumerate}
+}
+\end{ex}
+
+\begin{ex}%[1D3H2-5]
+Do Trái Đất có dạng hình cầu, một người quan sát ở độ cao $h$ (m) so với mặt biển chỉ nhìn được tới đường chân trời, cách người đó xấp xỉ $d(h) = \sqrt{13h}$ (km); chẳng hạn $d(52) = 26$. Tính giới hạn
+$$L = \lim_{h \to 52} \dfrac{d(h) - d(52)}{h - 52} = \lim_{h \to 52} \dfrac{\sqrt{13h} - 26}{h - 52}.$$
+(Giá trị $L$ cho biết: ở độ cao khoảng $52\text{ m}$, cứ lên cao thêm $1\text{ m}$ thì tầm nhìn tới đường chân trời xa thêm xấp xỉ $L\text{ km}$).
+\loigiai{
+Nhân liên hợp ở tử số và mẫu số, ta có:
+\begin{align*}
+L &= \lim_{h \to 52} \dfrac{\sqrt{13h} - 26}{h - 52} \\
+  &= \lim_{h \to 52} \dfrac{(\sqrt{13h} - 26)(\sqrt{13h} + 26)}{(h - 52)(\sqrt{13h} + 26)} \\
+  &= \lim_{h \to 52} \dfrac{13h - 676}{(h - 52)(\sqrt{13h} + 26)} \\
+  &= \lim_{h \to 52} \dfrac{13(h - 52)}{(h - 52)(\sqrt{13h} + 26)} \\
+  &= \lim_{h \to 52} \dfrac{13}{\sqrt{13h} + 26} \\
+  &= \dfrac{13}{\sqrt{13 \cdot 52} + 26} = \dfrac{13}{26 + 26} = \dfrac{13}{52} = \dfrac{1}{4}.
+\end{align*}
+Vậy $L = \dfrac{1}{4} = 0{,}25$.
+}
+\end{ex}
+
+\begin{ex}%[1H4V4-6]
+Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $M$, $N$ lần lượt là trung điểm của các cạnh $SA$, $SD$.
+\begin{enumerate}[a)]
+    \item Vẽ hình và xác định giao tuyến $d$ của hai mặt phẳng $(SAD)$ và $(SBC)$.
+    \item Chứng minh đường thẳng $MN$ song song với mặt phẳng $(SBC)$.
+    \item Trên các cạnh $SB$, $AB$, $CD$ lần lượt lấy các điểm $P$, $Q$, $R$ sao cho $SP = 2PB$, $AQ = 2QB$, $DR = 2RC$. Chứng minh $(PQR) \parallel (SAD)$; xác định giao điểm $I$ của đường thẳng $BN$ với $(PQR)$ và tính $\dfrac{IB}{IN}$.
+\end{enumerate}
+\loigiai{
+\begin{center}
+\begin{tikzpicture}[>=stealth, scale=1]
+    \coordinate (A) at (1.5,1.5);
+    \coordinate (B) at (0,0);
+    \coordinate (C) at (4,0);
+    \coordinate (D) at (5.5,1.5);
+    \coordinate (S) at (2.5,5);
+
+    \coordinate (M) at ($(S)!0.5!(A)$);
+    \coordinate (N) at ($(S)!0.5!(D)$);
+    \coordinate (P) at ($(S)!{2/3}!(B)$);
+    \coordinate (Q) at ($(A)!{2/3}!(B)$);
+    \coordinate (R) at ($(D)!{2/3}!(C)$);
+    \coordinate (I) at ($(B)!{1/3}!(N)$);
+
+    \draw[thick] (S) -- (B) -- (C) -- (D) -- cycle;
+    \draw[thick] (S) -- (C);
+    \draw[dashed, thick] (S) -- (A) -- (B) (A) -- (D);
+    \draw[dashed, thick] (M) -- (N);
+    \draw[thick] (P) -- (Q) -- (R);
+    \draw[dashed, thick] (B) -- (N) (P) -- (I);
+    \draw[thick] (1.3,5) -- (4.3,5) node[right] {$d$};
+
+    \fill (S) circle (1.5pt) node[above] {$S$};
+    \fill (A) circle (1.5pt) node[above right] {$A$};
+    \fill (B) circle (1.5pt) node[below left] {$B$};
+    \fill (C) circle (1.5pt) node[below] {$C$};
+    \fill (D) circle (1.5pt) node[right] {$D$};
+    \fill (M) circle (1.5pt) node[left] {$M$};
+    \fill (N) circle (1.5pt) node[right] {$N$};
+    \fill (P) circle (1.5pt) node[left] {$P$};
+    \fill (Q) circle (1.5pt) node[left] {$Q$};
+    \fill (R) circle (1.5pt) node[below right] {$R$};
+    \fill (I) circle (1.5pt) node[above] {$I$};
+\end{tikzpicture}
+\end{center}
+\begin{enumerate}[a)]
+    \item Xác định giao tuyến $d$ của $(SAD)$ và $(SBC)$:\\
+    Hai mặt phẳng $(SAD)$ và $(SBC)$ có điểm chung $S$.\\
+    Mặt khác, $AD \subset (SAD)$, $BC \subset (SBC)$ và $AD \parallel BC$ (do $ABCD$ là hình bình hành).\\
+    Do đó, giao tuyến của $(SAD)$ và $(SBC)$ là đường thẳng $d$ đi qua $S$ và song song với $AD$ và $BC$.
+    \item Chứng minh $MN \parallel (SBC)$:\\
+    Trong tam giác $SAD$, $M$ và $N$ lần lượt là trung điểm của $SA$ và $SD$, do đó $MN$ là đường trung bình của tam giác $SAD$, suy ra $MN \parallel AD$.\\
+    Mà $AD \parallel BC$ nên $MN \parallel BC$.\\
+    Mặt khác, $BC \subset (SBC)$ và $MN \not\subset (SBC)$, suy ra $MN \parallel (SBC)$.
+    \item 
+    \begin{itemize}
+        \item \textit{Chứng minh $(PQR) \parallel (SAD)$:}
+        \begin{itemize}
+            \item Trên cạnh $SB$ và $AB$ có $SP = 2PB \Rightarrow \dfrac{BP}{BS} = \dfrac{1}{3}$; $AQ = 2QB \Rightarrow \dfrac{BQ}{BA} = \dfrac{1}{3}$.\\
+            Suy ra $\dfrac{BP}{BS} = \dfrac{BQ}{BA} = \dfrac{1}{3}$, theo định lí Thalès đảo trong tam giác $SAB$ ta có $PQ \parallel SA$.\\
+            Mà $SA \subset (SAD)$ và $PQ \not\subset (SAD)$ nên $PQ \parallel (SAD)$.
+            \item Mặt khác, $AQ = \dfrac{2}{3}AB$ và $DR = \dfrac{2}{3}DC$.\\
+            Do $AB \parallel CD$ và $AB = CD$ nên $AQ \parallel DR$ và $AQ = DR$.\\
+            Suy ra tứ giác $AQRD$ là hình bình hành, do đó $QR \parallel AD$.\\
+            Mà $AD \subset (SAD)$ và $QR \not\subset (SAD)$ nên $QR \parallel (SAD)$.
+        \end{itemize}
+        Hai đường thẳng $PQ$ và $QR$ cắt nhau tại $Q$ và cùng nằm trong mặt phẳng $(PQR)$, đồng thời cùng song song với $(SAD)$.\\
+        Vậy $(PQR) \parallel (SAD)$.
+        \item \textit{Xác định giao điểm $I$ của $BN$ với $(PQR)$:}
+        Xét mặt phẳng $(SBD)$ chứa đường thẳng $BN$.\\
+        Ta có $P \in SB \subset (SBD)$ và $P \in (PQR)$ nên $P$ là điểm chung của hai mặt phẳng $(PQR)$ và $(SBD)$.\\
+        Do $(PQR) \parallel (SAD)$ nên giao tuyến của $(SBD)$ với $(PQR)$ phải song song với giao tuyến của $(SBD)$ với $(SAD)$, tức là song song với $SD$.\\
+        Trong mặt phẳng $(SBD)$, qua $P$ kẻ đường thẳng song song với $SD$, cắt $BN$ tại $I$.\\
+        Khi đó, $I$ chính là giao điểm của đường thẳng $BN$ với mặt phẳng $(PQR)$.
+        \item \textit{Tính tỉ số $\dfrac{IB}{IN}$:}
+        Trong tam giác $BSN$, do $PI \parallel SN$ (vì $PI \parallel SD$ và $N \in SD$), áp dụng định lí Thalès ta có:
+        $$\dfrac{IB}{IN} = \dfrac{PB}{PS}.$$
+        Theo giả thiết $SP = 2PB$, suy ra $\dfrac{PB}{PS} = \dfrac{1}{2}$.\\
+        Vậy $\dfrac{IB}{IN} = \dfrac{1}{2}$.
+    \end{itemize}
+\end{enumerate}
+}
+\end{ex}

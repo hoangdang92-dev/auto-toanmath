@@ -1,0 +1,506 @@
+% ====================================================================
+% Tiêu đề   : Đề cuối học kì 1 Toán 11 năm 2026 – 2027 trường THPT Hương Sơn – Hà Tĩnh
+% Link gốc  : https://toanmath.com/2026/12/de-cuoi-hoc-ki-1-toan-11-nam-2026-2027-truong-thpt-huong-son-ha-tinh.html
+% PDF nguồn : https://toanmath.com/toanmath-pdf/de-cuoi-hoc-ki-1-toan-11-nam-2026-2027-truong-thpt-huong-son-ha-tinh.pdf
+% Ngày tạo  : 2027-01-01 (Asia/Ho_Chi_Minh)
+% Model AI  : gemini-flash-latest
+% Số câu    : 21 | Hình TODO: 0 | Cảnh báo: 3
+% [CANH BAO] Câu 19: thiếu \choice / \choiceTF / \shortans.
+% [CANH BAO] Câu 20: thiếu \choice / \choiceTF / \shortans.
+% [CANH BAO] Câu 21: thiếu \choice / \choiceTF / \shortans.
+% ====================================================================
+
+\textbf{PHẦN I. CÂU TRẮC NGHIỆM NHIỀU LỰA CHỌN.}
+
+\begin{ex}%[1H4N2-2]
+Cho tứ diện $ABCD$. Gọi $M$, $N$ lần lượt là trung điểm của $BC$ và $BD$.
+\begin{center}
+\begin{tikzpicture}[scale=0.8, font=\footnotesize, line join=round, line cap=round, >=stealth]
+    \coordinate (B) at (0,0);
+    \coordinate (C) at (3,-1);
+    \coordinate (D) at (4.5,0.8);
+    \coordinate (A) at (1.8,3.5);
+    \coordinate (M) at ($(B)!0.5!(C)$);
+    \coordinate (N) at ($(B)!0.5!(D)$);
+    
+    \draw (A) -- (B) -- (C) -- (A) -- (D) -- (C);
+    \draw (A) -- (M);
+    \draw[dashed] (B) -- (D) (M) -- (N);
+    
+    \fill (A) circle (1pt) node[above] {$A$};
+    \fill (B) circle (1pt) node[below left] {$B$};
+    \fill (C) circle (1pt) node[below] {$C$};
+    \fill (D) circle (1pt) node[right] {$D$};
+    \fill (M) circle (1pt) node[below] {$M$};
+    \fill (N) circle (1pt) node[above] {$N$};
+\end{tikzpicture}
+\end{center}
+Khẳng định nào sau đây đúng?
+\choice
+{$MN \parallel AB$}
+{$MN \parallel AC$}
+{\True $MN \parallel CD$}
+{$MN \parallel AD$}
+\loigiai{
+Vì $M$, $N$ lần lượt là trung điểm của $BC$, $BD$ nên $MN$ là đường trung bình của tam giác $BCD$.
+Suy ra $MN \parallel CD$.
+}
+\end{ex}
+
+\begin{ex}%[1D5N1-2]
+Bảng sau thống kê chiều cao (cm) của $40$ cây giống trong một vườn ươm.
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|}
+\hline
+Chiều cao (cm) & $[150; 155)$ & $[155; 160)$ & $[160; 165)$ & $[165; 170)$ & $[170; 175)$ \\
+\hline
+Số cây & $5$ & $12$ & $15$ & $6$ & $2$ \\
+\hline
+\end{tabular}
+\end{center}
+Giá trị đại diện của nhóm $[155; 160)$ là
+\choice
+{$155$}
+{$160$}
+{\True $157{,}5$}
+{$150$}
+\loigiai{
+Giá trị đại diện của nhóm $[155; 160)$ là $\dfrac{155 + 160}{2} = 157{,}5$.
+}
+\end{ex}
+
+\begin{ex}%[1D3N1-2]
+Giới hạn $\lim \dfrac{3n^2 + n}{n^2 + 1}$ là
+\choice
+{$4$}
+{$1$}
+{\True $3$}
+{$+\infty$}
+\loigiai{
+Ta có $\lim \dfrac{3n^2 + n}{n^2 + 1} = \lim \dfrac{3 + \dfrac{1}{n}}{1 + \dfrac{1}{n^2}} = \dfrac{3 + 0}{1 + 0} = 3$.
+}
+\end{ex}
+
+\begin{ex}%[1H4N1-3]
+Cho tứ diện $ABCD$. Gọi $M$ là trung điểm của $CD$.
+\begin{center}
+\begin{tikzpicture}[scale=0.8, font=\footnotesize, line join=round, line cap=round, >=stealth]
+    \coordinate (B) at (0,0);
+    \coordinate (C) at (3,-1);
+    \coordinate (D) at (4.5,0.8);
+    \coordinate (A) at (1.8,3.5);
+    \coordinate (M) at ($(C)!0.5!(D)$);
+    
+    \draw (A) -- (B) -- (C) -- (A) -- (D) -- (C) (A) -- (M);
+    \draw[dashed] (B) -- (D) (B) -- (M);
+    
+    \fill (A) circle (1pt) node[above] {$A$};
+    \fill (B) circle (1pt) node[below left] {$B$};
+    \fill (C) circle (1pt) node[below] {$C$};
+    \fill (D) circle (1pt) node[right] {$D$};
+    \fill (M) circle (1pt) node[below right] {$M$};
+\end{tikzpicture}
+\end{center}
+Giao tuyến của hai mặt phẳng $(ABM)$ và $(ACD)$ là đường thẳng
+\choice
+{$AD$}
+{$BM$}
+{\True $AM$}
+{$AC$}
+\loigiai{
+Ta có $A$ là điểm chung của hai mặt phẳng $(ABM)$ và $(ACD)$.\\
+Vì $M \in CD$ và $CD \subset (ACD)$ nên $M \in (ACD)$, do đó $M$ cũng là điểm chung của hai mặt phẳng $(ABM)$ và $(ACD)$.\\
+Vậy giao tuyến của hai mặt phẳng $(ABM)$ và $(ACD)$ là đường thẳng $AM$.
+}
+\end{ex}
+
+\begin{ex}%[1D3N2-2]
+Giới hạn $\lim\limits_{x \to 1} (x^2 + 3x - 2)$ là
+\choice
+{\True $2$}
+{$\dfrac{3}{2}$}
+{$0$}
+{$1$}
+\loigiai{
+Ta có $\lim\limits_{x \to 1} (x^2 + 3x - 2) = 1^2 + 3 \cdot 1 - 2 = 2$.
+}
+\end{ex}
+
+\begin{ex}%[1D2N3-4]
+Cho cấp số nhân $(u_n)$ có số hạng đầu $u_1 = 3$ và công bội $q = 2$. Số hạng $u_5$ bằng
+\choice
+{$24$}
+{$96$}
+{$30$}
+{\True $48$}
+\loigiai{
+Ta có $u_5 = u_1 \cdot q^4 = 3 \cdot 2^4 = 48$.
+}
+\end{ex}
+
+\begin{ex}%[1D1N4-2]
+Tập xác định của hàm số $y = \sin x$ là
+\choice
+{$\mathbb{R} \setminus \left\{ \dfrac{\pi}{2} + k\pi \;\middle|\; k \in \mathbb{Z} \right\}$}
+{$\mathbb{R} \setminus \{ k\pi \mid k \in \mathbb{Z} \}$}
+{$\mathbb{R} \setminus \{ k2\pi \mid k \in \mathbb{Z} \}$}
+{\True $\mathbb{R}$}
+\loigiai{
+Hàm số $y = \sin x$ xác định với mọi $x \in \mathbb{R}$ nên có tập xác định là $\mathbb{R}$.
+}
+\end{ex}
+
+\begin{ex}%[1D1N2-2]
+Giá trị của $\sin \dfrac{\pi}{4}$ bằng
+\choice
+{$\dfrac{1}{2}$}
+{$0$}
+{$1$}
+{\True $\dfrac{\sqrt{2}}{2}$}
+\loigiai{
+Ta có $\sin \dfrac{\pi}{4} = \dfrac{\sqrt{2}}{2}$.
+}
+\end{ex}
+
+\begin{ex}%[1D5N1-4]
+Kết quả bài kiểm tra Toán của $30$ học sinh được ghi lại trong bảng sau:
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|}
+\hline
+Điểm & $[5; 6)$ & $[6; 7)$ & $[7; 8)$ & $[8; 9)$ & $[9; 10)$ \\
+\hline
+Số học sinh & $2$ & $6$ & $10$ & $8$ & $4$ \\
+\hline
+\end{tabular}
+\end{center}
+Nhóm chứa mốt của mẫu số liệu ghép nhóm trên là
+\choice
+{\True $[7; 8)$}
+{$[6; 7)$}
+{$[5; 6)$}
+{$[8; 9)$}
+\loigiai{
+Nhóm $[7; 8)$ có tần số lớn nhất (bằng $10$) nên nhóm chứa mốt là $[7; 8)$.
+}
+\end{ex}
+
+\begin{ex}%[1D2N1-3]
+Cho dãy số $(u_n)$ với $u_n = \dfrac{3n - 2}{n + 1}$. Số hạng $u_5$ bằng
+\choice
+{$\dfrac{17}{6}$}
+{\True $\dfrac{13}{6}$}
+{$\dfrac{11}{6}$}
+{$\dfrac{13}{5}$}
+\loigiai{
+Ta có $u_5 = \dfrac{3 \cdot 5 - 2}{5 + 1} = \dfrac{13}{6}$.
+}
+\end{ex}
+
+\begin{ex}%[1H4N4-2]
+Cho hình hộp $ABCD.A'B'C'D'$. Mặt phẳng nào sau đây song song với mặt phẳng $(ABB'A')$?
+\choice
+{$(ADD'A')$}
+{$(BCC'B')$}
+{$(ABCD)$}
+{\True $(CDD'C')$}
+\loigiai{
+Trong hình hộp $ABCD.A'B'C'D'$, hai mặt đối diện $(ABB'A')$ và $(CDD'C')$ song song với nhau.
+}
+\end{ex}
+
+\begin{ex}%[1D1N3-2]
+Giá trị của biểu thức $\cos \dfrac{\pi}{30} \cos \dfrac{\pi}{5} + \sin \dfrac{\pi}{30} \sin \dfrac{\pi}{5}$ là
+\choice
+{$\dfrac{1}{2}$}
+{\True $\dfrac{\sqrt{3}}{2}$}
+{$-\dfrac{\sqrt{3}}{2}$}
+{$\dfrac{\sqrt{3}}{4}$}
+\loigiai{
+Ta có $\cos \dfrac{\pi}{30} \cos \dfrac{\pi}{5} + \sin \dfrac{\pi}{30} \sin \dfrac{\pi}{5} = \cos \left(\dfrac{\pi}{30} - \dfrac{\pi}{5}\right) = \cos \left(-\dfrac{\pi}{6}\right) = \cos \dfrac{\pi}{6} = \dfrac{\sqrt{3}}{2}$.
+}
+\end{ex}
+
+\textbf{PHẦN II. CÂU TRẮC NGHIỆM ĐÚNG SAI.}
+
+\begin{ex}%[1D2H2-4]
+Cho cấp số cộng $(u_n)$ có $u_1 = 4$ và $u_4 = 13$.
+\choiceTF
+{\True Công sai của cấp số cộng đã cho là $d = 3$}
+{Số hạng thứ mười của cấp số cộng là $u_{10} = 34$}
+{\True Tổng của $15$ số hạng đầu tiên của cấp số cộng là $S_{15} = 375$}
+{Số $2025$ là một số hạng của cấp số cộng đã cho}
+\loigiai{
+\begin{itemchoice}
+\itemch Đúng. Ta có $u_4 = u_1 + 3d \Leftrightarrow 13 = 4 + 3d \Leftrightarrow d = 3$.
+\itemch Sai. Ta có $u_{10} = u_1 + 9d = 4 + 9 \cdot 3 = 31$.
+\itemch Đúng. Ta có $S_{15} = \dfrac{15(2u_1 + 14d)}{2} = \dfrac{15(2 \cdot 4 + 14 \cdot 3)}{2} = 375$.
+\itemch Sai. Số hạng tổng quát của cấp số cộng là $u_n = 4 + (n - 1) \cdot 3 = 3n + 1$.\\
+Xét $3n + 1 = 2025 \Leftrightarrow n = \dfrac{2024}{3} \notin \mathbb{N}^*$.\\
+Vậy $2025$ không phải là một số hạng của cấp số cộng đã cho.
+\end{itemchoice}
+}
+\end{ex}
+
+\begin{ex}%[1H4H3-2]
+Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $M$, $N$ lần lượt là trung điểm của $SB$ và $SC$.
+\begin{center}
+\begin{tikzpicture}[scale=0.8, font=\footnotesize, line join=round, line cap=round, >=stealth]
+    \coordinate (A) at (0,0);
+    \coordinate (B) at (2.5,-1.5);
+    \coordinate (D) at (4,0.8);
+    \coordinate (C) at ($(B)+(D)-(A)$);
+    \coordinate (O) at ($(A)!0.5!(C)$);
+    \coordinate (S) at (2,3.5);
+    \coordinate (M) at ($(S)!0.5!(B)$);
+    \coordinate (N) at ($(S)!0.5!(C)$);
+    
+    \draw (S) -- (A) -- (B) -- (C) -- (S) -- (D) -- (C) (S) -- (B) (M) -- (N);
+    \draw[dashed] (A) -- (D) (A) -- (C) (B) -- (D) (S) -- (O) (M) -- (O) -- (N);
+    
+    \fill (S) circle (1pt) node[above] {$S$};
+    \fill (A) circle (1pt) node[left] {$A$};
+    \fill (B) circle (1pt) node[below] {$B$};
+    \fill (C) circle (1pt) node[right] {$C$};
+    \fill (D) circle (1pt) node[above left] {$D$};
+    \fill (O) circle (1pt) node[below] {$O$};
+    \fill (M) circle (1pt) node[left] {$M$};
+    \fill (N) circle (1pt) node[above right] {$N$};
+\end{tikzpicture}
+\end{center}
+\choiceTF
+{\True Hai đường thẳng $SA$ và $CD$ là hai đường thẳng chéo nhau}
+{\True Đường thẳng $MN$ song song với đường thẳng $AD$}
+{Đường thẳng $MN$ song song với mặt phẳng $(SCD)$}
+{\True Mặt phẳng $(OMN)$ song song với mặt phẳng $(SAD)$}
+\loigiai{
+\begin{itemchoice}
+\itemch Đúng. Vì $CD \parallel AB$, $AB \subset (SAB)$ và $CD \not\subset (SAB)$ nên $CD \parallel (SAB)$.\\
+Mà $SA \subset (SAB)$ nên $SA$ và $CD$ không có điểm chung.\\
+Mặt khác $SA$ cắt $AB$ và $AB \parallel CD$ nên $SA$ không song song với $CD$.\\
+Vậy $SA$ và $CD$ là hai đường thẳng chéo nhau.
+\itemch Đúng. Vì $M$, $N$ lần lượt là trung điểm của $SB$, $SC$ nên $MN$ là đường trung bình của tam giác $SBC$, suy ra $MN \parallel BC$.\\
+Mà $BC \parallel AD$ nên $MN \parallel AD$.
+\itemch Sai. Vì $N \in SC$ nên $N \in (SCD)$, mà $M \notin (SCD)$ nên đường thẳng $MN$ cắt mặt phẳng $(SCD)$ tại $N$.
+\itemch Đúng. Vì $N \notin (SAD)$ nên $MN$ và $ON$ không nằm trong mặt phẳng $(SAD)$.\\
+Theo ý b), $MN \parallel AD \Rightarrow MN \parallel (SAD)$.\\
+Mặt khác, $O$ là trung điểm $AC$, $N$ là trung điểm $SC$ nên $ON$ là đường trung bình của tam giác $SAC$, suy ra $ON \parallel SA \Rightarrow ON \parallel (SAD)$.\\
+Lại có $MN$ và $ON$ cắt nhau tại $N$ trong $(OMN)$ nên $(OMN) \parallel (SAD)$.
+\end{itemchoice}
+}
+\end{ex}
+
+\textbf{PHẦN III. CÂU TRẮC NGHIỆM TRẢ LỜI NGẮN.}
+
+\begin{ex}%[1D1H3-4]
+Biến đổi biểu thức $M = \sin \dfrac{7\pi}{16} + \sin \dfrac{\pi}{16}$ thành tích, ta được $M = 2\sin(a\pi)\cos(b\pi)$ với $a \in \left(-\dfrac{1}{2}; \dfrac{1}{2}\right)$ và $b \in (0; 1)$. Khi đó $4a + 8b$ bằng bao nhiêu?
+\shortans{2,5}
+\loigiai{
+Ta có:
+\[
+M = \sin \dfrac{7\pi}{16} + \sin \dfrac{\pi}{16} = 2\sin \dfrac{\dfrac{7\pi}{16} + \dfrac{\pi}{16}}{2} \cos \dfrac{\dfrac{7\pi}{16} - \dfrac{\pi}{16}}{2} = 2\sin \dfrac{\pi}{4} \cos \dfrac{3\pi}{16}.
+\]
+Suy ra $a = \dfrac{1}{4}$ và $b = \dfrac{3}{16}$ (thỏa mãn điều kiện $a \in \left(-\dfrac{1}{2}; \dfrac{1}{2}\right)$ và $b \in (0; 1)$).\\
+Do đó $4a + 8b = 4 \cdot \dfrac{1}{4} + 8 \cdot \dfrac{3}{16} = 1 + \dfrac{3}{2} = 2{,}5$.
+}
+\end{ex}
+
+\begin{ex}%[1D5H1-3]
+Điểm kiểm tra môn Toán của $36$ học sinh được thống kê trong bảng sau:
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|}
+\hline
+Điểm & $[0; 2)$ & $[2; 4)$ & $[4; 6)$ & $[6; 8)$ & $[8; 10)$ \\
+\hline
+Số học sinh & $2$ & $5$ & $11$ & $12$ & $6$ \\
+\hline
+\end{tabular}
+\end{center}
+Tính điểm trung bình môn Toán của $36$ học sinh đó (kết quả làm tròn đến hàng phần mười).
+\shortans{5,8}
+\loigiai{
+Giá trị đại diện của các nhóm lần lượt là $1$; $3$; $5$; $7$; $9$.\\
+Điểm trung bình môn Toán của $36$ học sinh là:
+\[
+\overline{x} = \dfrac{2 \cdot 1 + 5 \cdot 3 + 11 \cdot 5 + 12 \cdot 7 + 6 \cdot 9}{36} = \dfrac{210}{36} \approx 5{,}8.
+\]
+}
+\end{ex}
+
+\begin{ex}%[1H4V1-4]
+Cho tứ diện $ABCD$. Gọi $M$ là điểm thuộc cạnh $AC$ sao cho $CM = 2MA$, $N$ là trung điểm của cạnh $AB$, $E$ là điểm thuộc cạnh $AD$ sao cho $AE = 4ED$. Gọi $I$ là giao điểm của đường thẳng $CD$ và mặt phẳng $(MNE)$. Giá trị của tỉ số $\dfrac{IC}{ID}$ bằng bao nhiêu?
+\shortans{8}
+\loigiai{
+\begin{center}
+\begin{tikzpicture}[scale=0.9, font=\footnotesize, line join=round, line cap=round, >=stealth]
+    \coordinate (B) at (0,0);
+    \coordinate (C) at (3,-1.5);
+    \coordinate (D) at (5,0);
+    \coordinate (A) at (2,3.5);
+    
+    \coordinate (M) at ($(A)!1/3!(C)$);
+    \coordinate (N) at ($(A)!0.5!(B)$);
+    \coordinate (E) at ($(A)!4/5!(D)$);
+    
+    % ME intersects CD at I
+    % Vector A = (2, 3.5), C = (3, -1.5), D = (5, 0)
+    % M = A + 1/3(C - A) = (2 + 1/3, 3.5 - 5/3) = (7/3, 11/6)
+    % E = A + 4/5(D - A) = (2 + 12/5, 3.5 - 14/5) = (22/5, 7/10)
+    % Line ME: y - 11/6 = (7/10 - 11/6)/(22/5 - 7/3) * (x - 7/3)
+    % Line CD: from (3, -1.5) to (5, 0): y + 1.5 = 1.5/2 * (x - 3) = 0.75(x - 3) => y = 0.75x - 3.75
+    \coordinate (I) at (intersection of M--E and C--D);
+    % AH parallel to CD through A
+    \coordinate (H) at (intersection of M--E and A--{$(A)+(D)-(C)$});
+    
+    \draw (A) -- (B) -- (C) -- (A) -- (D) (C) -- (I) (M) -- (I) (A) -- (H) -- (M);
+    \draw (A) -- (N) (A) -- (M);
+    \draw[dashed] (B) -- (D) (N) -- (M) (N) -- (E) (D) -- (I);
+    
+    \fill (A) circle (1pt) node[above] {$A$};
+    \fill (B) circle (1pt) node[left] {$B$};
+    \fill (C) circle (1pt) node[below] {$C$};
+    \fill (D) circle (1pt) node[below right] {$D$};
+    \fill (M) circle (1pt) node[above right] {$M$};
+    \fill (N) circle (1pt) node[left] {$N$};
+    \fill (E) circle (1pt) node[above right] {$E$};
+    \fill (I) circle (1pt) node[right] {$I$};
+    \fill (H) circle (1pt) node[left] {$H$};
+\end{tikzpicture}
+\end{center}
+Trong mặt phẳng $(ACD)$, gọi $I$ là giao điểm của $ME$ và $CD$.\\
+Vì $ME \subset (MNE)$ nên $I$ là giao điểm của đường thẳng $CD$ và mặt phẳng $(MNE)$.\\
+Trong mặt phẳng $(ACD)$, qua $A$ kẻ đường thẳng song song với $CD$, cắt đường thẳng $ME$ tại $H$.\\
+Vì $AH \parallel CI$ nên theo định lí Thalès ta có:
+\[
+\dfrac{AH}{IC} = \dfrac{MA}{MC} = \dfrac{1}{2} \implies IC = 2AH.
+\]
+Vì $AH \parallel ID$ nên theo định lí Thalès ta có:
+\[
+\dfrac{AH}{ID} = \dfrac{AE}{ED} = 4 \implies ID = \dfrac{AH}{4}.
+\]
+Vậy $\dfrac{IC}{ID} = \dfrac{2AH}{\dfrac{AH}{4}} = 8$.
+}
+\end{ex}
+
+\begin{ex}%[1D3H3-3]
+Cho hàm số $f(x) = \begin{cases} \dfrac{x^2 + 3x - 4}{x - 1} & \text{khi } x \neq 1 \\ m - 2 & \text{khi } x = 1 \end{cases}$. Tìm giá trị của tham số $m$ để hàm số $f(x)$ liên tục tại $x = 1$.
+\shortans{7}
+\loigiai{
+Ta có $f(1) = m - 2$.\\
+Ta lại có:
+\[
+\lim\limits_{x \to 1} f(x) = \lim\limits_{x \to 1} \dfrac{x^2 + 3x - 4}{x - 1} = \lim\limits_{x \to 1} \dfrac{(x - 1)(x + 4)}{x - 1} = \lim\limits_{x \to 1} (x + 4) = 5.
+\]
+Hàm số $f(x)$ liên tục tại $x = 1$ khi và chỉ khi $\lim\limits_{x \to 1} f(x) = f(1)$, hay $m - 2 = 5 \Leftrightarrow m = 7$.
+}
+\end{ex}
+
+\textbf{PHẦN IV. TỰ LUẬN.}
+
+\begin{ex}%[1D1H2-2]%[1D1N5-3]
+\mbox{}
+\begin{enumerate}
+    \item[a)] Cho $\cos x = \dfrac{3}{4}$ và $0 < x < \dfrac{\pi}{2}$. Tính giá trị $\sin x$.
+    \item[b)] Giải phương trình $\cos x = \dfrac{\sqrt{2}}{2}$.
+\end{enumerate}
+\loigiai{
+\begin{enumerate}
+    \item[a)] Ta có $\sin^2 x = 1 - \cos^2 x = 1 - \left(\dfrac{3}{4}\right)^2 = \dfrac{7}{16}$.\\
+    Vì $0 < x < \dfrac{\pi}{2}$ nên $\sin x > 0$.\\
+    Vậy $\sin x = \dfrac{\sqrt{7}}{4}$.
+    \item[b)] Ta có $\cos x = \dfrac{\sqrt{2}}{2} \Leftrightarrow \cos x = \cos \dfrac{\pi}{4} \Leftrightarrow \hoac{x = \dfrac{\pi}{4} + k2\pi \\ x = -\dfrac{\pi}{4} + k2\pi}$ ($k \in \mathbb{Z}$).\\
+    Vậy phương trình có các nghiệm là $x = \dfrac{\pi}{4} + k2\pi$, $x = -\dfrac{\pi}{4} + k2\pi$ ($k \in \mathbb{Z}$).
+\end{enumerate}
+}
+\end{ex}
+
+\begin{ex}%[1D2V3-8]
+Chị Mai được công ty thưởng $60$ triệu đồng và dự định dùng số tiền này để mua xe máy. Do chưa có nhu cầu cấp thiết, chị gửi toàn bộ số tiền vào ngân hàng theo hình thức lãi kép với lãi suất $0{,}45\%$/tháng. Sau đúng một năm, thu nhập đã ổn định nên bắt đầu từ tháng thứ $13$, vào đầu mỗi tháng, chị gửi thêm $4$ triệu đồng vào tài khoản đó. Giả sử lãi suất không thay đổi và chị không rút tiền trong suốt thời gian gửi.
+\begin{enumerate}
+    \item[a)] Tính số tiền cả gốc và lãi chị Mai có được sau $1$ năm gửi.
+    \item[b)] Nếu chị Mai rút toàn bộ tiền khi tròn $3$ năm kể từ ngày gửi $60$ triệu đồng thì chị nhận được bao nhiêu tiền? (Kết quả làm tròn đến hàng đơn vị, đơn vị: đồng).
+\end{enumerate}
+\loigiai{
+\begin{enumerate}
+    \item[a)] Sau mỗi tháng, số tiền trong tài khoản bằng $1 + 0{,}45\% = 1{,}0045$ lần số tiền ở đầu tháng đó.\\
+    Do đó số tiền cả gốc và lãi sau mỗi tháng lập thành một cấp số nhân với công bội $q = 1{,}0045$.\\
+    Sau $1$ năm ($12$ tháng), số tiền cả gốc và lãi chị Mai có được là:
+    \[
+    60\,000\,000 \cdot 1{,}0045^{12} \approx 63\,321\,405 \text{ (đồng)}.
+    \]
+    \item[b)] Sau $3$ năm ($36$ tháng), số tiền $60$ triệu đồng gửi ban đầu trở thành:
+    \[
+    A = 60\,000\,000 \cdot 1{,}0045^{36} \text{ (đồng)}.
+    \]
+    Từ đầu tháng thứ $13$ đến đầu tháng thứ $36$, chị Mai gửi thêm $24$ lần, mỗi lần $4\,000\,000$ đồng.\\
+    Khoản gửi đầu tháng thứ $13$ được tính lãi $24$ tháng, khoản gửi đầu tháng thứ $14$ được tính lãi $23$ tháng, \ldots, khoản gửi đầu tháng thứ $36$ được tính lãi $1$ tháng.\\
+    Tổng số tiền cả gốc và lãi của $24$ khoản gửi thêm là:
+    \[
+    B = 4\,000\,000 \cdot (1{,}0045 + 1{,}0045^2 + \dots + 1{,}0045^{24}) \text{ (đồng)}.
+    \]
+    Tổng trong ngoặc là tổng $24$ số hạng đầu của cấp số nhân có số hạng đầu $u_1 = 1{,}0045$ và công bội $q = 1{,}0045$ nên:
+    \[
+    B = 4\,000\,000 \cdot \dfrac{1{,}0045(1 - 1{,}0045^{24})}{1 - 1{,}0045} \text{ (đồng)}.
+    \]
+    Số tiền chị Mai nhận được sau $3$ năm là:
+    \[
+    A + B = 60\,000\,000 \cdot 1{,}0045^{36} + 4\,000\,000 \cdot \dfrac{1{,}0045(1 - 1{,}0045^{24})}{1 - 1{,}0045} \approx 172\,116\,979 \text{ (đồng)}.
+    \]
+\end{enumerate}
+}
+\end{ex}
+
+\begin{ex}%[1H4H3-2]
+Cho hình hộp $ABCD.A'B'C'D'$. Gọi $I$, $J$, $E$ lần lượt là trung điểm của các cạnh $AD$, $BB'$, $BC'$.
+\begin{center}
+\begin{tikzpicture}[scale=0.8, font=\footnotesize, line join=round, line cap=round, >=stealth]
+    \coordinate (A) at (0,0);
+    \coordinate (B) at (-1.5,-1.8);
+    \coordinate (C) at (1.7,-1.8);
+    \coordinate (D) at ($(A)+(C)-(B)$);
+    
+    \coordinate (A') at (0.2,3.5);
+    \coordinate (B') at ($(B)+(A')-(A)$);
+    \coordinate (C') at ($(C)+(A')-(A)$);
+    \coordinate (D') at ($(D)+(A')-(A)$);
+    
+    \coordinate (I) at ($(A)!0.5!(D)$);
+    \coordinate (J) at ($(B)!0.5!(B')$);
+    \coordinate (E) at ($(B)!0.5!(C')$);
+    
+    \draw (B) -- (C) -- (D) -- (D') -- (C') -- (B') -- (B) (C) -- (C');
+    \draw (A') -- (B') (A') -- (D') (B) -- (C');
+    \draw (J) -- (E) (C') -- (D);
+    \draw[dashed] (A) -- (B) (A) -- (D) (A) -- (A') (B) -- (D) (I) -- (J) (I) -- (E) (D) -- (E);
+    
+    \fill (A) circle (1pt) node[above left] {$A$};
+    \fill (B) circle (1pt) node[below left] {$B$};
+    \fill (C) circle (1pt) node[below] {$C$};
+    \fill (D) circle (1pt) node[right] {$D$};
+    \fill (A') circle (1pt) node[above] {$A'$};
+    \fill (B') circle (1pt) node[above left] {$B'$};
+    \fill (C') circle (1pt) node[above] {$C'$};
+    \fill (D') circle (1pt) node[above right] {$D'$};
+    \fill (I) circle (1pt) node[below] {$I$};
+    \fill (J) circle (1pt) node[left] {$J$};
+    \fill (E) circle (1pt) node[above] {$E$};
+\end{tikzpicture}
+\end{center}
+Chứng minh rằng:
+\begin{enumerate}
+    \item[a)] $JE \parallel B'C'$.
+    \item[b)] $IJ \parallel (BDC')$.
+\end{enumerate}
+\loigiai{
+\begin{enumerate}
+    \item[a)] Xét tam giác $BB'C'$ có $J$, $E$ lần lượt là trung điểm của $BB'$, $BC'$ nên $JE$ là đường trung bình của tam giác $BB'C'$.\\
+    Suy ra $JE \parallel B'C'$ và $JE = \dfrac{1}{2}B'C'$.
+    \item[b)] Vì $ABCD.A'B'C'D'$ là hình hộp nên $B'C' \parallel AD$ và $B'C' = AD$.\\
+    Kết hợp với ý a) suy ra $JE \parallel AD$ và $JE = \dfrac{1}{2}AD$.\\
+    Mà $I$ là trung điểm của $AD$ nên $ID = \dfrac{1}{2}AD$.\\
+    Do đó $JE \parallel ID$ và $JE = ID$, suy ra tứ giác $IJED$ là hình bình hành.\\
+    Suy ra $IJ \parallel DE$.\\
+    Vì $E \in BC'$ nên $E \in (BDC')$, do đó $DE \subset (BDC')$.\\
+    Mà $IJ$ không nằm trong mặt phẳng $(BDC')$ nên $IJ \parallel (BDC')$.
+\end{enumerate}
+}
+\end{ex}

@@ -1,0 +1,380 @@
+% ====================================================================
+% Tiêu đề   : Đề cuối học kì 1 Toán 11 năm 2026 – 2027 trường THPT Xuân Phương – Hà Nội
+% Link gốc  : https://toanmath.com/2026/12/de-cuoi-hoc-ki-1-toan-11-nam-2026-2027-truong-thpt-xuan-phuong-ha-noi.html
+% PDF nguồn : https://toanmath.com/toanmath-pdf/de-cuoi-hoc-ki-1-toan-11-nam-2026-2027-truong-thpt-xuan-phuong-ha-noi.pdf
+% Ngày tạo  : 2027-01-01 (Asia/Ho_Chi_Minh)
+% Model AI  : gemini-flash-lite-latest
+% Số câu    : 22 | Hình TODO: 0 | Cảnh báo: 4
+% [CANH BAO] Câu 20: thiếu \choice / \choiceTF / \shortans.
+% [CANH BAO] Câu 21: thiếu \choice / \choiceTF / \shortans.
+% [CANH BAO] Câu 22: thiếu \choice / \choiceTF / \shortans.
+% [CANH BAO] Mã ID6 không khớp danh mục: Câu 1: [1D5?1-2], Câu 2: [1D3?1-4], Câu 3: [1D3?1-2], Câu 4: [1D3?1-2], Câu 5: [1D1?5-3], Câu 6: [1H4?3-2], Câu 7: [1D5?1-4], Câu 8: [1D2?1-3] (+14 câu).
+% ====================================================================
+
+\textbf{PHẦN I. TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN}
+
+\begin{ex}%[1D5?1-2]
+Giá trị đại diện của nhóm $[60; 75)$ trong mẫu số liệu ghép nhóm là
+\choice
+{60}
+{75}
+{\True $67{,}5$}
+{65}
+\loigiai{
+Giá trị đại diện của nhóm $[60; 75)$ là $\dfrac{60 + 75}{2} = 67{,}5$.
+}
+\end{ex}
+
+\begin{ex}%[1D3?1-4]
+Giá trị của $\lim_{x \to -\infty} x^3$ bằng
+\choice
+{0}
+{1}
+{$+\infty$}
+{\True $-\infty$}
+\loigiai{
+Vì $\lim_{x \to -\infty} x = -\infty$ và $3$ là số mũ lẻ nên $\lim_{x \to -\infty} x^3 = -\infty$.
+}
+\end{ex}
+
+\begin{ex}%[1D3?1-2]
+Giá trị của $\lim_{n \to +\infty} \left(-\dfrac{2}{3}\right)^n$ bằng
+\choice
+{$-\frac{2}{3}$}
+{$-1$}
+{$1$}
+{\True $0$}
+\loigiai{
+Vì $\left|-\dfrac{2}{3}\right| = \dfrac{2}{3} < 1$ nên $\lim_{n \to +\infty} \left(-\dfrac{2}{3}\right)^n = 0$.
+}
+\end{ex}
+
+\begin{ex}%[1D3?1-2]
+Giá trị của $\lim_{n \to +\infty} \dfrac{5}{n^2}$ bằng
+\choice
+{$1$}
+{\True $0$}
+{$+\infty$}
+{$5$}
+\loigiai{
+Ta có $\lim_{n \to +\infty} \dfrac{1}{n^2} = 0$, do đó $\lim_{n \to +\infty} \dfrac{5}{n^2} = 5 \cdot 0 = 0$.
+}
+\end{ex}
+
+\begin{ex}%[1D1?5-3]
+Phương trình $\tan x = -1$ có tập nghiệm là
+\choice
+{\True $x = -\dfrac{\pi}{4} + k\pi, k \in \mathbb{Z}$}
+{$x = -\dfrac{\pi}{2} + k\pi, k \in \mathbb{Z}$}
+{$x = -\dfrac{\pi}{4} + 2k\pi, k \in \mathbb{Z}$}
+{$x = \dfrac{\pi}{4} + k\pi, k \in \mathbb{Z}$}
+\loigiai{
+Phương trình $\tan x = -1 \iff \tan x = \tan \left(-\dfrac{\pi}{4}\right) \iff x = -\dfrac{\pi}{4} + k\pi,\, k \in \mathbb{Z}$.
+}
+\end{ex}
+
+\begin{ex}%[1H4?3-2]
+Cho hình chóp $S.ABCD$ có đáy là hình bình hành. Gọi $M$, $N$ lần lượt là trung điểm của $SA$, $SB$. Đường thẳng $MN$ song song với đường thẳng nào sau đây?
+\choice
+{$AD$}
+{$SC$}
+{$BD$}
+{\True $CD$}
+\loigiai{
+\begin{center}
+\begin{tikzpicture}[scale=0.8]
+\tkzDefPoints{0/0/A, 5/0/B, 6/-2/C, 1/-2/D, 3/4/S}
+\tkzCentroid(S,A,B)\tkzGetPoint{G} % just for ref
+\coordinate (M) at ($(S)!0.5!(A)$);
+\coordinate (N) at ($(S)!0.5!(B)$);
+\tkzDrawSegments(S,A S,B S,C S,D A,D D,C M,N)
+\tkzDrawSegments[dashed](S,D A,B)
+\tkzLabelPoints[left](A,M,D)
+\tkzLabelPoints[right](B,N,C)
+\tkzLabelPoints[above](S)
+\end{tikzpicture}
+\end{center}
+Trong tam giác $SAB$, vì $M$, $N$ lần lượt là trung điểm của $SA$, $SB$ nên $MN$ là đường trung bình của tam giác $SAB$, suy ra $MN \parallel AB$.
+Mặt khác, tứ giác $ABCD$ là hình bình hành nên $AB \parallel CD$. 
+Do đó $MN \parallel CD$.
+}
+\end{ex}
+
+\begin{ex}%[1D5?1-4]
+Khảo sát thời gian tự học mỗi ngày của một nhóm học sinh, thu được bảng số liệu sau:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+Thời gian (phút) & $[30; 45)$ & $[45; 60)$ & $[60; 75)$ & $[75; 90)$ & $[90; 105)$ \\ \hline
+Số học sinh & $5$ & $8$ & $12$ & $10$ & $5$ \\ \hline
+\end{tabular}
+\end{center}
+Mốt của mẫu số liệu trên thuộc nhóm nào?
+\choice
+{$[45; 60)$}
+{$[75; 90)$}
+{$[90; 105)$}
+{\True $[60; 75)$}
+\loigiai{
+Nhóm có tần số lớn nhất là $[60; 75)$ (với tần số bằng $12$). 
+Vậy mốt của mẫu số liệu thuộc nhóm $[60; 75)$.
+}
+\end{ex}
+
+\begin{ex}%[1D2?1-3]
+Cho dãy số $(u_n)$ có số hạng tổng quát $u_n = 2n^2 - 3n + 1$. Số hạng thứ tư của dãy số là
+\choice
+{$25$}
+{\True $21$}
+{$15$}
+{$19$}
+\loigiai{
+Số hạng thứ tư của dãy số là $u_4 = 2 \cdot 4^2 - 3 \cdot 4 + 1 = 2 \cdot 16 - 12 + 1 = 32 - 12 + 1 = 21$.
+}
+\end{ex}
+
+\begin{ex}%[1H4?1-3]
+Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Giao tuyến của hai mặt phẳng $(SAB)$ và $(SAD)$ là
+\choice
+{$AB$}
+{$SD$}
+{\True $SA$}
+{$SB$}
+\loigiai{
+Ta có $S$ là điểm chung thứ nhất của hai mặt phẳng $(SAB)$ và $(SAD)$.
+Lại có $A$ là điểm chung thứ hai của hai mặt phẳng $(SAB)$ và $(SAD)$ (vì $A \in AB \subset (SAB)$ và $A \in AD \subset (SAD)$).
+Do đó giao tuyến của hai mặt phẳng $(SAB)$ và $(SAD)$ là đường thẳng $SA$.
+}
+\end{ex}
+
+\begin{ex}%[1H4?3-1]
+Cho đường thẳng $a$ song song với mặt phẳng $(P)$. Khẳng định nào sau đây đúng?
+\choice
+{\True Đường thẳng $a$ và mặt phẳng $(P)$ không có điểm chung}
+{Đường thẳng $a$ nằm trong mặt phẳng $(P)$}
+{Đường thẳng $a$ cắt mặt phẳng $(P)$ tại một điểm}
+{Đường thẳng $a$ song song với mọi đường thẳng nằm trong $(P)$}
+\loigiai{
+Theo định nghĩa, đường thẳng $a$ song song với mặt phẳng $(P)$ khi và chỉ khi đường thẳng $a$ và mặt phẳng $(P)$ không có điểm chung nào.
+}
+\end{ex}
+
+\begin{ex}%[1D1?5-3]
+Nghiệm của phương trình $\sin x = \dfrac{1}{2}$ là
+\choice
+{$x = \dfrac{\pi}{6} + k\pi, k \in \mathbb{Z}$}
+{$x = \dfrac{\pi}{3} + 2k\pi$ hoặc $x = \dfrac{2\pi}{3} + 2k\pi, k \in \mathbb{Z}$}
+{$x = \pm\dfrac{\pi}{6} + 2k\pi, k \in \mathbb{Z}$}
+{\True $x = \dfrac{\pi}{6} + 2k\pi$ hoặc $x = \dfrac{5\pi}{6} + 2k\pi, k \in \mathbb{Z}$}
+\loigiai{
+Phương trình $\sin x = \dfrac{1}{2} \iff \sin x = \sin \dfrac{\pi}{6} \iff \left[\begin{aligned}&x = \dfrac{\pi}{6} + 2k\pi\\&x = \pi - \dfrac{\pi}{6} + 2k\pi\end{aligned}\right. \iff \left[\begin{aligned}&x = \dfrac{\pi}{6} + 2k\pi\\&x = \dfrac{5\pi}{6} + 2k\pi\end{aligned}\right. (k \in \mathbb{Z})$.
+}
+\end{ex}
+
+\begin{ex}%[1H4?4-2]
+Cho hình hộp $ABCD.A'B'C'D'$. Mặt phẳng nào sau đây song song với mặt phẳng $(ABB'A')$?
+\choice
+{$(BCC'B')$}
+{\True $(DCC'D')$}
+{$(ADD'A')$}
+{$(ABCD)$}
+\loigiai{
+Trong hình hộp $ABCD.A'B'C'D'$, mặt phẳng $(ABB'A')$ và mặt phẳng $(DCC'D')$ là hai mặt phẳng đối diện nên chúng song song với nhau.
+}
+\end{ex}
+
+\vspace{0.5cm}
+\textbf{PHẦN II. TRẮC NGHIỆM ĐÚNG SAI}
+
+\begin{ex}%[1D2?2-4]
+Cho cấp số cộng $(u_n)$ có $u_1 = 3$, $u_2 = 7$ và cấp số nhân $(v_n)$ có $v_1 = 2$, $v_2 = 6$.
+\choiceTF
+{\True Tổng sáu số hạng đầu tiên của cấp số nhân $(v_n)$ bằng $728$}
+{\True Số hạng thứ năm của cấp số nhân $(v_n)$ là $162$}
+{Cấp số nhân $(v_n)$ có công bội $q = 2$}
+{\True Cấp số cộng $(u_n)$ có công sai $d = 4$}
+\loigiai{
+\begin{itemchoice}
+\itemch Đúng. Cấp số nhân $(v_n)$ có số hạng đầu $v_1 = 2$ và công bội $q = \dfrac{v_2}{v_1} = \dfrac{6}{2} = 3$. Tổng sáu số hạng đầu tiên là $S_6 = \dfrac{v_1(1 - q^6)}{1 - q} = \dfrac{2(1 - 3^6)}{1 - 3} = 728$.
+\itemch Đúng. Số hạng thứ năm của cấp số nhân $(v_n)$ là $v_5 = v_1 \cdot q^4 = 2 \cdot 3^4 = 162$.
+\itemch Sai. Cấp số nhân $(v_n)$ có công bội $q = 3$.
+\itemch Đúng. Cấp số cộng $(u_n)$ có công sai $d = u_2 - u_1 = 7 - 3 = 4$.
+\end{itemchoice}
+}
+\end{ex}
+
+\begin{ex}%[1D3?3-3]
+Cho hàm số $f(x)$ xác định bởi $f(x) = \begin{cases} \dfrac{x^2 - 4}{x - 2} & \text{khi } x > 2 \\ 3x - 2 & \text{khi } x \le 2 \end{cases}$.
+\choiceTF
+{$\lim\limits_{x \to 2^+} f(x) = 2$}
+{Hàm số $f(x)$ không liên tục tại $x = 2$}
+{\True $\lim\limits_{x \to 2^-} f(x) = 4$}
+{\True Giá trị của hàm số tại $x = 2$ là $f(2) = 4$}
+\loigiai{
+\begin{itemchoice}
+\itemch Sai. Ta có $\lim\limits_{x \to 2^+} f(x) = \lim\limits_{x \to 2^+} \dfrac{x^2 - 4}{x - 2} = \lim\limits_{x \to 2^+} (x + 2) = 4$.
+\itemch Sai. Ta có $\lim\limits_{x \to 2^-} f(x) = \lim\limits_{x \to 2^-} (3x - 2) = 3(2) - 2 = 4$. 
+Vì $\lim\limits_{x \to 2^+} f(x) = \lim\limits_{x \to 2^-} f(x) = 4$ nên $\lim\limits_{x \to 2} f(x) = 4$.
+Lại có $f(2) = 3(2) - 2 = 4$. Do đó $\lim\limits_{x \to 2} f(x) = f(2) = 4$, nên hàm số liên tục tại $x = 2$.
+\itemch Đúng. $\lim\limits_{x \to 2^-} f(x) = \lim\limits_{x \to 2^-} (3x - 2) = 3(2) - 2 = 4$.
+\itemch Đúng. $f(2) = 3(2) - 2 = 4$.
+\end{itemchoice}
+}
+\end{ex}
+
+\begin{ex}%[1D5?2-2]
+Thống kê điểm kiểm tra môn Toán của một số học sinh trong một lớp, thu được mẫu số liệu ghép nhóm sau:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+Điểm kiểm tra & $[0; 2)$ & $[2; 4)$ & $[4; 6)$ & $[6; 8)$ & $[8; 10)$ \\ \hline
+Số học sinh & $2$ & $4$ & $10$ & $18$ & $6$ \\ \hline
+\end{tabular}
+\end{center}
+\choiceTF
+{Nhóm chứa mốt là nhóm $[4; 6)$}
+{\True Cỡ mẫu của mẫu số liệu trên bằng $40$}
+{\True Số trung bình của mẫu số liệu ghép nhóm bằng $6{,}1$}
+{Tứ phân vị thứ ba của mẫu số liệu ghép nhóm (làm tròn đến hàng phần trăm) bằng $7{,}67$}
+\loigiai{
+\begin{itemchoice}
+\itemch Sai. Nhóm có tần số lớn nhất là $[6; 8)$ (tần số $18$) nên nhóm chứa mốt là $[6; 8)$.
+\itemch Đúng. Cỡ mẫu là $n = 2 + 4 + 10 + 18 + 6 = 40$.
+\itemch Đúng. Giá trị đại diện của các nhóm lần lượt là $x_1 = 1, x_2 = 3, x_3 = 5, x_4 = 7, x_5 = 9$.
+Số trung bình là $\bar{x} = \dfrac{2 \cdot 1 + 4 \cdot 3 + 10 \cdot 5 + 18 \cdot 7 + 6 \cdot 9}{40} = \dfrac{244}{40} = 6{,}1$.
+\itemch Sai. Ta có $\dfrac{3n}{4} = \dfrac{3 \cdot 40}{4} = 30$. Nhóm chứa tứ phân vị thứ ba $Q_3$ là nhóm $[6; 8)$ (vì tích lũy đến hết nhóm $[4; 6)$ là $16$, đến hết nhóm $[6; 8)$ là $34$).
+Áp dụng công thức, ta có $Q_3 = 6 + \dfrac{\dfrac{3 \cdot 40}{4} - 16}{18} \cdot (8 - 6) = 6 + \dfrac{14}{18} \cdot 2 = 6 + \dfrac{14}{9} \approx 7{,}56$.
+\end{itemchoice}
+}
+\end{ex}
+
+\begin{ex}%[1H4?3-2]
+Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $M$, $N$, $P$, $Q$ lần lượt là trung điểm của các cạnh $SA$, $SB$, $SC$, $SD$.
+\choiceTF
+{\True Hai mặt phẳng $(MNP)$ và $(ABCD)$ song song với nhau}
+{\True Đường thẳng $MN$ song song với mặt phẳng $(ABCD)$}
+{Diện tích tứ giác $MNPQ$ bằng một nửa diện tích tứ giác $ABCD$}
+{Đường thẳng $MP$ song song với mặt phẳng $(SAC)$}
+\loigiai{
+\begin{center}
+\begin{tikzpicture}[scale=0.8]
+\tkzDefPoints{0/0/A, 5/0/B, 6/-2/C, 1/-2/D, 3/4/S}
+\coordinate (M) at ($(S)!0.5!(A)$);
+\coordinate (N) at ($(S)!0.5!(B)$);
+\coordinate (P) at ($(S)!0.5!(C)$);
+\coordinate (Q) at ($(S)!0.5!(D)$);
+\tkzDrawSegments(S,A S,B S,C S,D A,D D,C M,N N,P)
+\tkzDrawSegments[dashed](S,D A,B P,Q Q,M)
+\tkzLabelPoints[left](A,M,D)
+\tkzLabelPoints[right](B,N,C)
+\tkzLabelPoints[above](S)
+\tkzLabelPoints[above right](P)
+\tkzLabelPoints[above left](Q)
+\end{tikzpicture}
+\end{center}
+\begin{itemchoice}
+\itemch Đúng. Trong tam giác $SAB$, $MN$ là đường trung bình nên $MN \parallel AB \subset (ABCD)$, suy ra $MN \parallel (ABCD)$. 
+Tương tự, $NP$ là đường trung bình của tam giác $SBC$ nên $NP \parallel BC \subset (ABCD)$, suy ra $NP \parallel (ABCD)$.
+Vì $MN, NP \subset (MNP)$ và cắt nhau tại $N$, nên $(MNP) \parallel (ABCD)$.
+\itemch Đúng. Do $MN \parallel AB$ và $AB \subset (ABCD)$ nên $MN \parallel (ABCD)$.
+\itemch Sai. Theo tính chất đường trung bình, ta có $MN = \dfrac{1}{2}AB$, $NP = \dfrac{1}{2}BC$, $PQ = \dfrac{1}{2}CD$, $QM = \dfrac{1}{2}AD$. Tỷ số đồng dạng của $\Delta MNP$ và $\Delta ABC$ là $\dfrac{1}{2}$, tỷ số diện tích là $\dfrac{1}{4}$. Do đó diện tích tứ giác $MNPQ$ bằng $\dfrac{1}{4}$ diện tích tứ giác $ABCD$.
+\itemch Sai. Do $M \in SA, P \in SC$ nên $M, P \in (SAC)$, suy ra $MP \subset (SAC)$.
+\end{itemchoice}
+}
+\end{ex}
+
+\vspace{0.5cm}
+\textbf{PHẦN III. TRẮC NGHIỆM TRẢ LỜI NGẮN}
+
+\begin{ex}%[1D3?3-3]
+Cho hàm số $f(x)$ xác định bởi $f(x) = \begin{cases} \dfrac{\sqrt{2x + 5} - 3}{x - 2} & \text{khi } x \neq 2 \\ m^2 - 1 & \text{khi } x = 2 \end{cases}$. Gọi $m_1$, $m_2$ là hai giá trị của tham số $m$ để hàm số liên tục tại $x = 2$. Tính $m_1^2 + m_2^2$ (làm tròn kết quả đến hàng phần trăm).
+\loigiai{
+Ta có $f(2) = m^2 - 1$.
+Xét giới hạn:
+$$\lim_{x \to 2} f(x) = \lim_{x \to 2} \dfrac{\sqrt{2x + 5} - 3}{x - 2} = \lim_{x \to 2} \dfrac{2x + 5 - 9}{(x - 2)(\sqrt{2x + 5} + 3)} = \lim_{x \to 2} \dfrac{2(x - 2)}{(x - 2)(\sqrt{2x + 5} + 3)}$$
+$$= \lim_{x \to 2} \dfrac{2}{\sqrt{2x + 5} + 3} = \dfrac{2}{\sqrt{2(2) + 5} + 3} = \dfrac{2}{3+3} = \dfrac{1}{3}.$$
+Hàm số liên tục tại $x = 2$ khi và chỉ khi $\lim_{x \to 2} f(x) = f(2) \iff m^2 - 1 = \dfrac{1}{3} \iff m^2 = \dfrac{4}{3} \iff m = \pm\dfrac{2\sqrt{3}}{3}$.
+Khi đó $m_1^2 = \dfrac{4}{3}$ và $m_2^2 = \dfrac{4}{3}$.
+Vậy $m_1^2 + m_2^2 = \dfrac{4}{3} + \dfrac{4}{3} = \dfrac{8}{3} \approx 2{,}67$.
+\shortans{2,67}
+}
+\end{ex}
+
+\begin{ex}%[1D2?3-8]
+Một quả bóng được thả từ độ cao $12\text{ m}$ so với mặt đất. Sau mỗi lần chạm đất, quả bóng nảy lên đến độ cao bằng $\dfrac{2}{3}$ độ cao mà quả bóng đã rơi chạm đất trước đó. Giả sử quả bóng chuyển động theo phương thẳng đứng và quá trình này diễn ra vô hạn lần. Tính tổng quãng đường quả bóng di chuyển trong toàn bộ quá trình chuyển động kể từ lúc được thả (đơn vị: mét).
+\loigiai{
+Quãng đường bóng rơi lần đầu tiên là $h_1 = 12\text{ m}$.
+Sau đó, bóng nảy lên và rơi xuống các đoạn đường tiếp theo. Độ cao các lần nảy lên lập thành cấp số nhân lùi vô hạn với số hạng đầu $u_1 = 12 \cdot \dfrac{2}{3} = 8$ và công bội $q = \dfrac{2}{3}$.
+Tổng các độ cao nảy lên là $S_{\text{nảy}} = \dfrac{u_1}{1 - q} = \dfrac{8}{1 - \dfrac{2}{3}} = 24\text{ m}$.
+Vì mỗi đoạn nảy lên ứng với một đoạn rơi xuống có độ dài bằng nhau nên tổng quãng đường quả bóng di chuyển là:
+$$S = h_1 + 2S_{\text{nảy}} = 12 + 2 \cdot 24 = 60\text{ m}$$.
+\shortans{60}
+}
+\end{ex}
+
+\begin{ex}%[1H4?3-5]
+Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang với hai đáy $AB = 12\text{ cm}$, $CD = 8\text{ cm}$ và đường cao bằng $6\text{ cm}$. Mặt phẳng $(\alpha)$ song song với mặt phẳng đáy, cắt các cạnh $SA$, $SB$, $SC$, $SD$ lần lượt tại $M$, $N$, $P$, $Q$. Biết tổng diện tích hai tam giác $SMN$ và $SAB$ bằng $\dfrac{13}{9}$ diện tích tam giác $SAB$. Tính diện tích tứ giác $MNPQ$ (đơn vị: $\text{cm}^2$, làm tròn đến hàng phần mười).
+\loigiai{
+Diện tích hình thang $ABCD$ là $S_{ABCD} = \dfrac{(12 + 8) \cdot 6}{2} = 60\text{ cm}^2$.
+Vì $(\alpha) \parallel (ABCD)$ nên các giao tuyến song song, suy ra $\Delta SMN \sim \Delta SAB$ theo tỷ số $k = \dfrac{SM}{SA}$.
+Ta có $S_{SMN} = k^2 S_{SAB}$.
+Theo giả thiết: $S_{SMN} + S_{SAB} = \dfrac{13}{9} S_{SAB} \iff k^2 S_{SAB} + S_{SAB} = \dfrac{13}{9} S_{SAB} \iff k^2 + 1 = \dfrac{13}{9} \iff k^2 = \dfrac{4}{9}$.
+Do $\Delta MNP \sim \Delta ABC$ và $\Delta MPQ \sim \Delta ACD$ cùng tỷ số $k$, nên diện tích tứ giác $MNPQ$ là:
+$$S_{MNPQ} = S_{MNP} + S_{MPQ} = k^2 S_{ABC} + k^2 S_{ACD} = k^2 (S_{ABC} + S_{ACD}) = k^2 S_{ABCD}$$
+$$S_{MNPQ} = \dfrac{4}{9} \cdot 60 = \dfrac{240}{9} \approx 26{,}7\text{ cm}^2$$.
+\shortans{26,7}
+}
+\end{ex}
+
+\vspace{0.5cm}
+\textbf{PHẦN IV. TỰ LUẬN}
+
+\begin{ex}%[1D6?2-4]
+Một người gửi tiết kiệm số tiền $200$ triệu đồng vào ngân hàng kì hạn một năm theo hình thức lãi kép với lãi suất $6\%/\text{năm}$. Giả sử lãi suất không thay đổi trong suốt thời gian gửi và người đó không rút tiền trước hạn. Tính tổng số tiền cả gốc lẫn lãi (đơn vị: triệu đồng) người đó nhận được sau $5$ năm (làm tròn đến hàng phần trăm).
+\loigiai{
+Gọi $u_n$ (triệu đồng) là số tiền cả gốc lẫn lãi người đó có được sau $n$ năm ($n \in \mathbb{N}^*$).
+Số tiền sau năm thứ nhất là $u_1 = 200 + 200 \cdot 6\% = 200 \cdot 1{,}06 = 212$ (triệu đồng).
+Số tiền sau mỗi năm tiếp theo tăng lên theo hình thức lãi kép với công bội $q = 1{,}06$.
+Số tiền người đó nhận được sau $5$ năm là:
+$$u_5 = u_1 \cdot q^4 = 212 \cdot (1{,}06)^4 \approx 267{,}65 \text{ (triệu đồng).}$$
+Vậy sau $5$ năm, người đó nhận được khoảng $267{,}65$ triệu đồng.
+}
+\end{ex}
+
+\begin{ex}%[1D3?2-5]
+Tính giới hạn $L = \lim_{x \to 3} \dfrac{x^2 - 5x + 6}{x^2 - 9}$.
+\loigiai{
+Ta có:
+$$L = \lim_{x \to 3} \dfrac{(x - 2)(x - 3)}{(x - 3)(x + 3)} = \lim_{x \to 3} \dfrac{x - 2}{x + 3} = \dfrac{3 - 2}{3 + 3} = \dfrac{1}{6}.$$
+Vậy $L = \dfrac{1}{6}$.
+}
+\end{ex}
+
+\begin{ex}%[1H4?1-6]
+Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $M$, $N$ lần lượt là trọng tâm của hai tam giác $SAB$ và $SCD$. Chứng minh rằng $MN \parallel (ABCD)$.
+\loigiai{
+\begin{center}
+\begin{tikzpicture}[scale=0.8]
+\tkzDefPoints{0/0/A, 5/0/B, 6/-2/C, 1/-2/D, 3/4/S}
+\coordinate (E) at ($(A)!0.5!(B)$);
+\coordinate (F) at ($(C)!0.5!(D)$);
+\coordinate (M) at ($(S)!2/3!(E)$);
+\coordinate (N) at ($(S)!2/3!(F)$);
+\tkzDrawSegments(S,A S,B S,C S,D A,D D,C S,E S,F)
+\tkzDrawSegments[dashed](S,D A,B E,F M,N)
+\tkzLabelPoints[left](A,D)
+\tkzLabelPoints[right](B,C)
+\tkzLabelPoints[above](S)
+\tkzLabelPoints[below](E,F)
+\tkzLabelPoints[above left](M)
+\tkzLabelPoints[above right](N)
+\end{tikzpicture}
+\end{center}
+Gọi $E$ và $F$ lần lượt là trung điểm của $AB$ và $CD$.
+Vì $M$ là trọng tâm tam giác $SAB$ nên $M$ thuộc đoạn thẳng $SE$ và $\dfrac{SM}{SE} = \dfrac{2}{3}$.
+Vì $N$ là trọng tâm tam giác $SCD$ nên $N$ thuộc đoạn thẳng $SF$ và $\dfrac{SN}{SF} = \dfrac{2}{3}$.
+Xét tam giác $SEF$, ta có $\dfrac{SM}{SE} = \dfrac{SN}{SF} = \dfrac{2}{3}$, theo định lý Thalès đảo suy ra $MN \parallel EF$.
+Mặt khác, tứ giác $ABCD$ là hình bình hành và $E, F$ là trung điểm của $AB, CD$ nên $EF \parallel AD \subset (ABCD)$ (hoặc $EF \subset (ABCD)$).
+Vì $EF \subset (ABCD)$ và $MN \parallel EF$, ta suy ra $MN \parallel (ABCD)$ (điều phải chứng minh).
+}
+\end{ex}
