@@ -2,38 +2,171 @@
   "https://toanmath.com/2026/12/de-cuoi-hoc-ki-1-toan-11-nam-2026-2027-truong-thpt-huong-son-ha-tinh.html": {
     "attempts": 1,
     "date": "2027-01-01",
+    "exam_type": "Cuối kì 1",
+    "grade": "Toán 11",
     "link": "https://toanmath.com/2026/12/de-cuoi-hoc-ki-1-toan-11-nam-2026-2027-truong-thpt-huong-son-ha-tinh.html",
+    "matrix": {
+      "chapters": {
+        "1D1": 5,
+        "1D2": 4,
+        "1D3": 3,
+        "1D5": 3,
+        "1H4": 6
+      },
+      "id6_counts": {
+        "1D1H2-2": 1,
+        "1D1H3-4": 1,
+        "1D1N2-2": 1,
+        "1D1N3-2": 1,
+        "1D1N4-2": 1,
+        "1D2H2-4": 1,
+        "1D2N1-3": 1,
+        "1D2N3-4": 1,
+        "1D2V3-8": 1,
+        "1D3H3-3": 1,
+        "1D3N1-2": 1,
+        "1D3N2-2": 1,
+        "1D5H1-3": 1,
+        "1D5N1-2": 1,
+        "1D5N1-4": 1,
+        "1H4H3-2": 2,
+        "1H4N1-3": 1,
+        "1H4N2-2": 1,
+        "1H4N4-2": 1,
+        "1H4V1-4": 1
+      },
+      "levels": {
+        "?": 0,
+        "C": 0,
+        "H": 7,
+        "N": 12,
+        "V": 2
+      },
+      "question_types": {
+        "TN 4 PA": 12,
+        "Trả lời ngắn": 4,
+        "Tự luận": 3,
+        "Đúng/Sai": 2
+      },
+      "total": 21
+    },
     "model": "gemini-flash-latest",
     "pdf_url": "https://toanmath.com/toanmath-pdf/de-cuoi-hoc-ki-1-toan-11-nam-2026-2027-truong-thpt-huong-son-ha-tinh.pdf",
     "status": "done",
+    "tags": [
+      "#co-hinh",
+      "#toan-thuc-te",
+      "#tu-luan"
+    ],
     "tex_path": "downloads/2027-01-01/de_cuoi_hoc_ki_1_toan_11_nam_2026_2027_truong_thpt_huong_son_ha_tinh_b33c8e.tex",
     "title": "Đề cuối học kì 1 Toán 11 năm 2026 – 2027 trường THPT Hương Sơn – Hà Tĩnh",
+    "todo_hinh": 0,
+    "total_ex": 21,
     "updated_at": "2027-01-01T09:25:58+07:00",
-    "warnings_count": 3
+    "warnings_count": 0
   },
   "https://toanmath.com/2026/12/de-cuoi-hoc-ki-1-toan-11-nam-2026-2027-truong-thpt-xuan-phuong-ha-noi.html": {
     "attempts": 1,
     "date": "2027-01-01",
+    "exam_type": "Cuối kì 1",
+    "grade": "Toán 11",
     "link": "https://toanmath.com/2026/12/de-cuoi-hoc-ki-1-toan-11-nam-2026-2027-truong-thpt-xuan-phuong-ha-noi.html",
+    "matrix": {
+      "chapters": {},
+      "id6_counts": {},
+      "levels": {
+        "?": 22,
+        "C": 0,
+        "H": 0,
+        "N": 0,
+        "V": 0
+      },
+      "question_types": {
+        "TN 4 PA": 12,
+        "Trả lời ngắn": 3,
+        "Tự luận": 3,
+        "Đúng/Sai": 4
+      },
+      "total": 22
+    },
     "model": "gemini-flash-lite-latest",
     "pdf_url": "https://toanmath.com/toanmath-pdf/de-cuoi-hoc-ki-1-toan-11-nam-2026-2027-truong-thpt-xuan-phuong-ha-noi.pdf",
     "status": "done",
+    "tags": [
+      "#co-hinh",
+      "#toan-thuc-te",
+      "#tu-luan"
+    ],
     "tex_path": "downloads/2027-01-01/de_cuoi_hoc_ki_1_toan_11_nam_2026_2027_truong_thpt_xuan_phuong_ha_noi_51a435.tex",
     "title": "Đề cuối học kì 1 Toán 11 năm 2026 – 2027 trường THPT Xuân Phương – Hà Nội",
+    "todo_hinh": 0,
+    "total_ex": 22,
     "updated_at": "2027-01-01T09:25:58+07:00",
-    "warnings_count": 4
+    "warnings_count": 1
   },
   "https://toanmath.com/2026/12/de-cuoi-ki-1-toan-11-nam-2026-2027-truong-thpt-thuc-hanh-su-pham-can-tho.html": {
     "attempts": 1,
     "date": "2027-01-01",
+    "exam_type": "Cuối kì 1",
+    "grade": "Toán 11",
     "link": "https://toanmath.com/2026/12/de-cuoi-ki-1-toan-11-nam-2026-2027-truong-thpt-thuc-hanh-su-pham-can-tho.html",
+    "matrix": {
+      "chapters": {
+        "1D1": 4,
+        "1D2": 5,
+        "1D3": 4,
+        "1D5": 2,
+        "1H4": 4
+      },
+      "id6_counts": {
+        "1D1H4-7": 1,
+        "1D1N2-4": 1,
+        "1D1N3-2": 1,
+        "1D1N5-3": 1,
+        "1D2H3-4": 1,
+        "1D2H3-8": 1,
+        "1D2N1-4": 1,
+        "1D2N2-2": 1,
+        "1D2V3-8": 1,
+        "1D3H2-5": 1,
+        "1D3H3-3": 1,
+        "1D3N1-2": 1,
+        "1D3N2-7": 1,
+        "1D5H2-3": 1,
+        "1D5N1-3": 1,
+        "1H4H4-2": 1,
+        "1H4N3-2": 1,
+        "1H4N5-3": 1,
+        "1H4V4-6": 1
+      },
+      "levels": {
+        "?": 0,
+        "C": 0,
+        "H": 7,
+        "N": 10,
+        "V": 2
+      },
+      "question_types": {
+        "TN 4 PA": 12,
+        "Tự luận": 3,
+        "Đúng/Sai": 4
+      },
+      "total": 19
+    },
     "model": "gemini-flash-latest",
     "pdf_url": "https://toanmath.com/toanmath-pdf/de-cuoi-ki-1-toan-11-nam-2026-2027-truong-thpt-thuc-hanh-su-pham-can-tho.pdf",
     "status": "done",
+    "tags": [
+      "#co-hinh",
+      "#toan-thuc-te",
+      "#tu-luan"
+    ],
     "tex_path": "downloads/2027-01-01/de_cuoi_ki_1_toan_11_nam_2026_2027_truong_thpt_thuc_hanh_su_pham_can_tho_9fe9eb.tex",
     "title": "Đề cuối kì 1 Toán 11 năm 2026 – 2027 trường THPT Thực hành Sư phạm – Cần Thơ",
+    "todo_hinh": 0,
+    "total_ex": 19,
     "updated_at": "2027-01-01T09:25:58+07:00",
-    "warnings_count": 3
+    "warnings_count": 0
   },
   "https://toanmath.com/2026/12/de-kscl-thi-tn-thpt-2027-mon-toan-lan-1-khoi-thi-dua-so-1-phu-tho.html": {
     "attempts": 2,
@@ -329,9 +462,9 @@
         "V": 3
       },
       "question_types": {
-        "Khác": 3,
         "TN 4 PA": 12,
         "Trả lời ngắn": 4,
+        "Tự luận": 3,
         "Đúng/Sai": 2
       },
       "total": 21
@@ -343,14 +476,15 @@
     "status": "done",
     "tags": [
       "#co-hinh",
-      "#toan-thuc-te"
+      "#toan-thuc-te",
+      "#tu-luan"
     ],
     "tex_path": "downloads/2027-01-01/de_cuoi_hoc_ky_1_toan_11_nam_2026_2027_truong_thpt_hung_vuong_dong_nai_a1d412.tex",
     "title": "Đề cuối học kỳ 1 Toán 11 năm 2026 – 2027 trường THPT Hùng Vương – Đồng Nai",
     "todo_hinh": 0,
     "total_ex": 21,
     "updated_at": "2027-01-01T22:54:46+07:00",
-    "warnings_count": 3
+    "warnings_count": 0
   },
   "https://toanmath.com/2027/01/de-cuoi-ky-1-toan-11-nam-2026-2027-truong-thpt-chuyen-quang-trung-dong-nai.html": {
     "attempts": 2,

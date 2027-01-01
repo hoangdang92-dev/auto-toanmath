@@ -317,20 +317,47 @@ def parse_todo_hinh(latex_code: str) -> list[dict]:
     return items
 
 
-def build_exam_matrix(ex_blocks: list[tuple[str, str]], id6_descriptions: dict[str, str] | None = None) -> dict:
+ESSAY_HEADER_RE = re.compile(r"\\textbf\{[^}]*PHẦN\s+[IVX0-9]+[^}]*\}", re.IGNORECASE)
+
+
+def _find_essay_positions(latex_code: str) -> list[tuple[int, bool]]:
+    """Trả về danh sách (offset, is_essay) mỗi khi gặp tiêu đề PHẦN ..."""
+    markers = []
+    for m in ESSAY_HEADER_RE.finditer(latex_code):
+        markers.append((m.start(), "tự luận" in m.group(0).lower()))
+    return markers
+
+
+def _is_in_essay_section(pos: int, markers: list[tuple[int, bool]]) -> bool:
+    current = False
+    for m_pos, is_essay in markers:
+        if m_pos > pos:
+            break
+        current = is_essay
+    return current
+
+
+def build_exam_matrix(
+    ex_blocks: list[tuple[str, str]],
+    id6_descriptions: dict[str, str] | None = None,
+    essay_flags: list[bool] | None = None,
+) -> dict:
     levels = Counter()
     chapters = Counter()
     qtypes = Counter()
     id6_counts = Counter()
 
-    for full_block, inner in ex_blocks:
+    for idx, (full_block, inner) in enumerate(ex_blocks):
         inner_clean = strip_latex_comments(inner)
+        is_essay = essay_flags[idx] if essay_flags and idx < len(essay_flags) else False
         if re.search(r"\\choiceTF\b", inner_clean):
             qtypes["Đúng/Sai"] += 1
         elif re.search(r"\\shortans\b", inner_clean):
             qtypes["Trả lời ngắn"] += 1
         elif re.search(r"\\choice\b", inner_clean):
             qtypes["TN 4 PA"] += 1
+        elif is_essay:
+            qtypes["Tự luận"] += 1
         else:
             qtypes["Khác"] += 1
 
@@ -372,6 +399,8 @@ def detect_exam_tags(latex_code: str, id6_descriptions: dict[str, str] | None = 
                 break
     if is_real_world:
         tags.append("#toan-thuc-te")
+    if "tự luận" in lower_code:
+        tags.append("#tu-luan")
     return tags
 
 
@@ -441,7 +470,11 @@ def validate_latex(
     if brace_diff != 0:
         warnings.append(f"Lệch dấu ngoặc nhọn {{}}: chênh lệch {brace_diff:+d}.")
 
-    ex_blocks = re.findall(r"(\\begin\{ex\}(.*?)\\end\{ex\})", latex_code, flags=re.DOTALL)
+    essay_markers = _find_essay_positions(latex_code)
+    ex_matches = list(re.finditer(r"(\\begin\{ex\}(.*?)\\end\{ex\})", latex_code, flags=re.DOTALL))
+    ex_blocks = [(m.group(1), m.group(2)) for m in ex_matches]
+    essay_flags = [_is_in_essay_section(m.start(), essay_markers) for m in ex_matches]
+
     todo_items = parse_todo_hinh(latex_code)
     invalid_id6 = []
     missing_id6 = 0
@@ -464,9 +497,11 @@ def validate_latex(
         has_choice_tf = bool(re.search(r"\\choiceTF\b", inner_clean))
         has_choice = bool(re.search(r"\\choice\b", inner_clean)) and not has_choice_tf
         has_shortans = bool(re.search(r"\\shortans\b", inner_clean))
+        is_essay = essay_flags[idx - 1]
 
         if not (has_choice or has_choice_tf or has_shortans):
-            warnings.append(f"Câu {idx}: thiếu \\choice / \\choiceTF / \\shortans.")
+            if not is_essay:
+                warnings.append(f"Câu {idx}: thiếu \\choice / \\choiceTF / \\shortans.")
         elif has_choice_tf:
             if r"\begin{itemchoice}" not in inner_clean:
                 warnings.append(f"Câu {idx} (Đúng/Sai): thiếu môi trường itemchoice trong lời giải.")
@@ -500,7 +535,7 @@ def validate_latex(
     if missing_loigiai:
         warnings.append(f"Có {missing_loigiai} câu thiếu \\loigiai{{...}}.")
 
-    matrix = build_exam_matrix(ex_blocks, id6_descriptions)
+    matrix = build_exam_matrix(ex_blocks, id6_descriptions, essay_flags)
     tags = detect_exam_tags(latex_code, id6_descriptions)
     stats = {
         "total_ex": len(ex_blocks),
