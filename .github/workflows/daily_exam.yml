@@ -4,7 +4,11 @@ on:
   schedule:
     # Chạy tự động lúc 13:00 UTC = 20:00 giờ Việt Nam mỗi ngày
     - cron: '0 13 * * *'
-  workflow_dispatch:
+  workflow_dispatch: # Cho phép bấm chạy thủ công bất cứ lúc nào
+
+concurrency:
+  group: toanmath-auto-scrape
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -12,6 +16,7 @@ permissions:
 jobs:
   scrape-and-convert:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -20,6 +25,7 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+          cache: 'pip'
 
       - name: Install dependencies
         run: pip install -r requirements.txt
@@ -27,19 +33,23 @@ jobs:
       - name: Run scraper
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ secrets.GEMINI_MODEL }}
           EMAIL_SENDER: ${{ secrets.EMAIL_SENDER }}
           EMAIL_PASSWORD: ${{ secrets.EMAIL_PASSWORD }}
           EMAIL_RECEIVER: ${{ secrets.EMAIL_RECEIVER }}
         run: python scraper.py
 
-      - name: Commit and push new exams
+      - name: Commit and push new .tex exams and links
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          if [ -d "downloads" ]; then
-            git add downloads/
+          mkdir -p downloads
+          [ -f processed.json ] || echo '{}' > processed.json
+          git add downloads/ processed.json
+          if git diff --staged --quiet; then
+            echo "Không có đề mới để commit."
+            exit 0
           fi
-          if [ -f "processed.json" ]; then
-            git add processed.json
-          fi
-          git diff --staged --quiet || (git commit -m "Auto: Thêm đề thi PDF và LaTeX mới" && git push)
+          git commit -m "Auto: Cập nhật đề thi LaTeX (.tex) và link gốc"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push
