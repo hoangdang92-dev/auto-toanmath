@@ -1,0 +1,587 @@
+% ====================================================================
+% Tiêu đề    : Đề thi thử TN THPT 2027 môn Toán trường THPT chuyên Phan Bội Châu – Nghệ An
+% Nguồn      : toanmath
+% Link gốc   : https://toanmath.com/2026/12/de-thi-thu-tn-thpt-2027-mon-toan-truong-thpt-chuyen-phan-boi-chau-nghe-an.html
+% PDF nguồn  : https://toanmath.com/toanmath-pdf/de-thi-thu-tn-thpt-2027-mon-toan-truong-thpt-chuyen-phan-boi-chau-nghe-an.pdf
+% Khối/Loại  : Toán 12 / THPT / Thi thử TN THPT
+% Thẻ        : #co-bbt #co-hinh #toan-thuc-te
+% Ngày tạo   : 2027-01-01 (Asia/Ho_Chi_Minh)
+% Model AI   : gemini-flash-latest
+% Số câu     : 22 | Hình TODO còn lại: 0 | TikZ lượt 2: 0
+% Auto-fix   : 0 chỗ (0 tốn token) | Cảnh báo: 0
+% Ma trận    : N:8 H:8 V:6 C:0 | Chương: 0D0:2, 1D2:1, 1D5:1, 1H8:3, 2D1:12, 2H2:3
+% ====================================================================
+
+\textbf{PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. Thí sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi thí sinh chỉ chọn một phương án.}
+
+\begin{ex}%[2D1N1-1]
+Hàm số nào sau đây đồng biến trên $\mathbb{R}$?
+\choice
+{\True $y=x^3-x^2+x$}
+{$y=\left(x^2-1\right)^2$}
+{$y=\dfrac{2x-3}{x-1}$}
+{$y=\log_3 x$}
+\loigiai{
+Xét hàm số $y=x^3-x^2+x$ có tập xác định $\mathscr{D}=\mathbb{R}$.\\
+Ta có $y'=3x^2-2x+1=3\left(x-\dfrac{1}{3}\right)^2+\dfrac{2}{3}>0,\,\forall x\in\mathbb{R}$.\\
+Do đó hàm số $y=x^3-x^2+x$ đồng biến trên $\mathbb{R}$.
+}
+\end{ex}
+
+\begin{ex}%[2D1H4-1]
+Số đường tiệm cận của đồ thị hàm số $y=\dfrac{x-3}{x^2-3x+2}$ là
+\choice
+{$4$}
+{$1$}
+{\True $3$}
+{$2$}
+\loigiai{
+Tập xác định: $\mathscr{D}=\mathbb{R}\setminus\{1;2\}$.\\
+Ta có $\lim\limits_{x\to \pm\infty} y = \lim\limits_{x\to \pm\infty} \dfrac{x-3}{x^2-3x+2}=0$ nên đường thẳng $y=0$ là tiệm cận ngang của đồ thị hàm số.\\
+Lại có:
+\begin{itemize}
+    \item $\lim\limits_{x\to 1^+} y = \lim\limits_{x\to 1^+} \dfrac{x-3}{(x-1)(x-2)} = +\infty$ nên đường thẳng $x=1$ là tiệm cận đứng.
+    \item $\lim\limits_{x\to 2^+} y = \lim\limits_{x\to 2^+} \dfrac{x-3}{(x-1)(x-2)} = -\infty$ nên đường thẳng $x=2$ là tiệm cận đứng.
+\end{itemize}
+Vậy đồ thị hàm số có tất cả $3$ đường tiệm cận.
+}
+\end{ex}
+
+\begin{ex}%[1D5N1-3]
+Thống kê chiều cao (đơn vị cm) của 42 học sinh lớp 12A ta được mẫu số liệu ghép nhóm sau:
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|}
+\hline
+Nhóm & $[155; 160)$ & $[160; 165)$ & $[165; 170)$ & $[170; 175)$ & $[175; 180)$ \\
+\hline
+Tần số & $10$ & $12$ & $7$ & $8$ & $5$ \\
+\hline
+\end{tabular}
+\end{center}
+Tính chiều cao trung bình của học sinh lớp 12A (làm tròn đến hàng phần mười của cm).
+\choice
+{$165{,}5\text{ cm}$}
+{\True $165{,}8\text{ cm}$}
+{$165{,}7\text{ cm}$}
+{$165{,}6\text{ cm}$}
+\loigiai{
+Các giá trị đại diện của từng nhóm lần lượt là $157{,}5$; $162{,}5$; $167{,}5$; $172{,}5$; $177{,}5$.\\
+Chiều cao trung bình của học sinh lớp 12A là
+\[
+\overline{x}=\dfrac{10\cdot 157{,}5 + 12\cdot 162{,}5 + 7\cdot 167{,}5 + 8\cdot 172{,}5 + 5\cdot 177{,}5}{42} = \dfrac{6965}{42} \approx 165{,}8\text{ (cm)}.
+\]
+}
+\end{ex}
+
+\begin{ex}%[2H2H1-2]
+Cho hình hộp $ABCD.A'B'C'D'$. Gọi $O$ là tâm của hình bình hành $CDD'C'$. Biết $\vec{AO} = x\vec{AB} + y\vec{AD} + z\vec{AA'}$, tính $2x+3y+4z$.
+\choice
+{$7$}
+{\True $6$}
+{$12$}
+{$\dfrac{7}{2}$}
+\loigiai{
+Vì $O$ là tâm của hình bình hành $CDD'C'$ nên $\vec{DO} = \dfrac{1}{2}\left(\vec{DC}+\vec{DD'}\right) = \dfrac{1}{2}\vec{AB} + \dfrac{1}{2}\vec{AA'}$.\\
+Khi đó:
+\[
+\vec{AO} = \vec{AD} + \vec{DO} = \dfrac{1}{2}\vec{AB} + \vec{AD} + \dfrac{1}{2}\vec{AA'}.
+\]
+Suy ra $x=\dfrac{1}{2}$, $y=1$, $z=\dfrac{1}{2}$.\\
+Vậy $2x+3y+4z = 2\cdot\dfrac{1}{2} + 3\cdot 1 + 4\cdot\dfrac{1}{2} = 1+3+2=6$.
+}
+\end{ex}
+
+\begin{ex}%[1H8N7-4]
+Cho khối lăng trụ có diện tích đáy bằng $30\text{ cm}^2$ và chiều cao bằng $10\text{ cm}$. Tính thể tích khối lăng trụ đã cho.
+\choice
+{$100\text{ cm}^2$}
+{$100\text{ cm}^3$}
+{\True $300\text{ cm}^3$}
+{$300\text{ cm}^2$}
+\loigiai{
+Thể tích của khối lăng trụ là
+\[
+V = B\cdot h = 30\cdot 10 = 300\text{ }\left(\text{cm}^3\right).
+\]
+}
+\end{ex}
+
+\begin{ex}%[2D1N5-1]
+Đồ thị trong hình bên dưới là đồ thị của hàm số nào trong các hàm số sau?
+\begin{center}
+\begin{tikzpicture}[>=stealth, scale=0.7]
+    \draw[->] (-3,0) -- (5,0) node[below] {$x$};
+    \draw[->] (0,-4) -- (0,4) node[left] {$y$};
+    \node[below left] at (0,0) {$O$};
+    \draw[dashed] (2,-4) -- (2,4);
+    \draw[dashed] (-3,1) -- (5,1);
+    \node[below right] at (2,0) {$2$};
+    \node[above left] at (0,1) {$1$};
+    \clip (-3,-4) rectangle (5,4);
+    \draw[thick,smooth,samples=100,domain=-3:1.8] plot(\x, {(\x+1)/(\x-2)});
+    \draw[thick,smooth,samples=100,domain=2.2:5] plot(\x, {(\x+1)/(\x-2)});
+\end{tikzpicture}
+\end{center}
+\choice
+{$y=\dfrac{x-1}{x-2}$}
+{$y=\dfrac{x+1}{x+2}$}
+{\True $y=\dfrac{x+1}{x-2}$}
+{$y=\dfrac{2x+1}{x-1}$}
+\loigiai{
+Dựa vào đồ thị ta thấy:
+\begin{itemize}
+    \item Đồ thị có tiệm cận đứng $x=2$ và tiệm cận ngang $y=1$, do đó loại các hàm số $y=\dfrac{x+1}{x+2}$ và $y=\dfrac{2x+1}{x-1}$.
+    \item Đồ thị cắt trục tung tại điểm có tung độ âm.
+    \begin{itemize}
+        \item Với $y=\dfrac{x-1}{x-2}$, khi $x=0 \implies y=\dfrac{1}{2}>0$ (loại).
+        \item Với $y=\dfrac{x+1}{x-2}$, khi $x=0 \implies y=-\dfrac{1}{2}<0$ (thỏa mãn).
+    \end{itemize}
+\end{itemize}
+Vậy đồ thị đã cho là của hàm số $y=\dfrac{x+1}{x-2}$.
+}
+\end{ex}
+
+\begin{ex}%[2H2N2-2]
+Trong không gian với hệ toạ độ $Oxyz$, cho điểm $M(2;3;4)$. Toạ độ điểm $M'$ đối xứng với $M$ qua mặt phẳng $(Oyz)$ là
+\choice
+{$M'(0;3;4)$}
+{\True $M'(-2;3;4)$}
+{$M'(2;0;0)$}
+{$M'(-2;0;0)$}
+\loigiai{
+Điểm đối xứng với $M(2;3;4)$ qua mặt phẳng $(Oyz)$ có hoành độ đổi dấu, tung độ và cao độ giữ nguyên.\\
+Vậy $M'(-2;3;4)$.
+}
+\end{ex}
+
+\begin{ex}%[2D1N3-1]
+Tìm giá trị nhỏ nhất của hàm số $y=2\ln x - x$ trên đoạn $[1;3]$.
+\choice
+{$2\ln 3 - 3$}
+{$\ln 2 - 2$}
+{\True $-1$}
+{$2\ln 2 - 2$}
+\loigiai{
+Hàm số liên tục trên đoạn $[1;3]$.\\
+Ta có $y' = \dfrac{2}{x}-1 = \dfrac{2-x}{x}$.\\
+$y'=0 \iff x=2 \in (1;3)$.\\
+Tính giá trị tại các điểm:
+\[
+y(1) = 2\ln 1 - 1 = -1; \quad y(2) = 2\ln 2 - 2 \approx -0{,}61; \quad y(3) = 2\ln 3 - 3 \approx -0{,}80.
+\]
+Vậy $\min\limits_{[1;3]} y = y(1) = -1$.
+}
+\end{ex}
+
+\begin{ex}%[2D1N1-1]
+Hàm số $y=x^3-3x^2-2$ nghịch biến trên khoảng
+\choice
+{$(2;+\infty)$}
+{$(3;+\infty)$}
+{$(-\infty;0)$}
+{\True $(0;1)$}
+\loigiai{
+Ta có $y'=3x^2-6x = 3x(x-2)$.\\
+$y'<0 \iff 0<x<2$.\\
+Do đó hàm số nghịch biến trên khoảng $(0;2)$.\\
+Vì $(0;1) \subset (0;2)$ nên hàm số cũng nghịch biến trên khoảng $(0;1)$.
+}
+\end{ex}
+
+\begin{ex}%[1D2H3-8]
+Vào lúc 6h30 sáng, bạn An đổ nước sôi $100^\circ\text{C}$ vào bình giữ nhiệt. Biết rằng nhiệt độ môi trường luôn không đổi là $25^\circ\text{C}$ và cứ sau 30 phút thì chênh lệch giữa nhiệt độ nước trong bình và nhiệt độ môi trường sẽ giảm $10\%$. Tính nhiệt độ nước trong bình vào lúc 11h sáng cùng ngày (làm tròn đến hàng đơn vị).
+\choice
+{$39^\circ\text{C}$}
+{\True $54^\circ\text{C}$}
+{$29^\circ\text{C}$}
+{$64^\circ\text{C}$}
+\loigiai{
+Lúc 6h30, độ chênh lệch nhiệt độ giữa nước trong bình và môi trường là $100 - 25 = 75^\circ\text{C}$.\\
+Cứ sau mỗi 30 phút, độ chênh lệch nhiệt độ giảm $10\%$, tức là bằng $1 - 10\% = 0{,}9$ lần độ chênh lệch trước đó.\\
+Từ 6h30 đến 11h có thời gian là 4 giờ 30 phút, tương ứng với $9$ khoảng thời gian 30 phút.\\
+Độ chênh lệch nhiệt độ lúc 11h sáng là
+\[
+\Delta T = 75 \cdot 0{,}9^9 \approx 29{,}06^\circ\text{C}.
+\]
+Nhiệt độ của nước trong bình vào lúc 11h là
+\[
+T = 25 + 75\cdot 0{,}9^9 \approx 54^\circ\text{C}.
+\]
+}
+\end{ex}
+
+\begin{ex}%[2D1N2-2]
+Cho hàm số $f(x)=ax^3+bx^2+cx+d$ có đồ thị như hình sau đây.
+\begin{center}
+\begin{tikzpicture}[>=stealth, scale=0.7]
+    \draw[->] (-3.5,0) -- (3.5,0) node[below] {$x$};
+    \draw[->] (0,-2.5) -- (0,5) node[left] {$y$};
+    \node[below left] at (0,0) {$O$};
+    \foreach \x in {-3,-2,-1,1,2,3}
+        \draw (\x,0.05) -- (\x,-0.05) node[below] {\footnotesize $\x$};
+    \foreach \y in {-2,-1,1,2,3,4}
+        \draw (0.05,\y) -- (-0.05,\y) node[left] {\footnotesize $\y$};
+    \draw[dashed] (2,0) -- (2,3) -- (0,3);
+    \draw[thick,smooth,samples=100,domain=-0.6:2.6] plot(\x, {-(\x)*(\x)*(\x) + 3*(\x)*(\x) - 1});
+    \fill (0,-1) circle (2pt);
+    \fill (2,3) circle (2pt);
+\end{tikzpicture}
+\end{center}
+Điểm cực tiểu của đồ thị hàm số $y=f(x)$ là
+\choice
+{$(2;3)$}
+{\True $(0;-1)$}
+{$x=0$}
+{$x=-1$}
+\loigiai{
+Từ đồ thị hàm số, ta thấy điểm cực tiểu của đồ thị hàm số $y=f(x)$ là $(0;-1)$.
+}
+\end{ex}
+
+\begin{ex}%[2D1H2-1]
+Giá trị cực đại của hàm số $y=2^{x^3-3x}$ là
+\choice
+{$-1$}
+{\True $4$}
+{$1$}
+{$\dfrac{1}{4}$}
+\loigiai{
+Ta có $y' = (3x^2-3)\cdot 2^{x^3-3x}\ln 2$.\\
+$y'=0 \iff 3x^2-3=0 \iff \hoac{x=-1 \\ x=1.}$\\
+Bảng xét dấu $y'$:
+\begin{center}
+\begin{tikzpicture}
+\tkzTabInit[lgt=1.5,espcl=2.5]{$x$/0.8,$y'$/0.8,$y$/1.5}{$-\infty$,$-1$,$1$,$+\infty$}
+\tkzTabLine{,+,0,-,0,+,}
+\tkzTabVar{-/$0$,+/$4$,-/$\frac{1}{4}$,+/$+\infty$}
+\end{tikzpicture}
+\end{center}
+Hàm số đạt cực đại tại $x=-1$, khi đó giá trị cực đại của hàm số là $y_{\text{CĐ}} = y(-1) = 2^{(-1)^3 - 3(-1)} = 2^2 = 4$.
+}
+\end{ex}
+
+\textbf{PHẦN II. Câu trắc nghiệm đúng sai. Thí sinh trả lời từ câu 1 đến câu 4. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai.}
+
+\begin{ex}%[0D0H2-3]
+Có ba viên bi đỏ được đánh số 1, 2, 3 và hai viên bi xanh được đánh số 4, 5. Năm viên bi được sắp xếp ngẫu nhiên vào 5 ô kề nhau được đánh số thứ tự từ 1 đến 5.
+\choiceTF
+{\True Số cách sắp xếp 5 viên bi là 120}
+{Xác suất để tích hai số trên hai bi kề nhau bất kỳ là số chẵn bằng $\dfrac{1}{20}$}
+{\True Xác suất để ba bi đỏ cạnh nhau hoặc hai bi xanh cạnh nhau là $\dfrac{1}{2}$}
+{Xác suất để không có bi nào có số trên bi trùng với số thứ tự trên ô là $\dfrac{19}{30}$}
+\loigiai{
+\begin{itemchoice}
+    \itemch Đúng. Số cách sắp xếp 5 viên bi vào 5 ô là $5! = 120$.
+    \itemch Sai. Tích hai số trên hai bi kề nhau bất kỳ là số chẵn khi và chỉ khi không có hai bi mang số lẻ nào kề nhau.\\
+    Các viên bi mang số lẻ là 1, 3, 5 (3 viên), các viên bi mang số chẵn là 2, 4 (2 viên).\\
+    Để không có hai số lẻ kề nhau, ba bi mang số lẻ bắt buộc phải đặt vào các ô 1, 3, 5 và hai bi mang số chẵn đặt vào các ô 2, 4.\\
+    Số cách xếp thỏa mãn là $3! \cdot 2! = 12$.\\
+    Xác suất cần tìm là $\dfrac{12}{120} = \dfrac{1}{10}$.
+    \itemch Đúng. Gọi $A$ là biến cố ``Ba bi đỏ cạnh nhau'' và $B$ là biến cố ``Hai bi xanh cạnh nhau''.\\
+    - Coi 3 bi đỏ là một phần tử, số cách xếp là $n(A) = 3! \cdot 3! = 36$.\\
+    - Coi 2 bi xanh là một phần tử, số cách xếp là $n(B) = 2! \cdot 4! = 48$.\\
+    - Biến cố $A \cap B$ là cả ba bi đỏ cạnh nhau và hai bi xanh cạnh nhau: coi nhóm bi đỏ và nhóm bi xanh là 2 phần tử, số cách xếp là $n(A \cap B) = 2! \cdot 3! \cdot 2! = 24$.\\
+    Khi đó, số kết quả thuận lợi cho biến cố $A \cup B$ là
+    \[
+    n(A \cup B) = n(A) + n(B) - n(A \cap B) = 36 + 48 - 24 = 60.
+    \]
+    Xác suất cần tìm là $\mathrm{P}(A \cup B) = \dfrac{60}{120} = \dfrac{1}{2}$.
+    \itemch Sai. Xét bài toán tìm số hoán vị không có điểm cố định (derangements) của 5 phần tử:
+    \[
+    D_5 = 5! \left(1 - \dfrac{1}{1!} + \dfrac{1}{2!} - \dfrac{1}{3!} + \dfrac{1}{4!} - \dfrac{1}{5!}\right) = 44.
+    \]
+    Xác suất để không có bi nào trùng số thứ tự với ô là $\dfrac{44}{120} = \dfrac{11}{30}$.
+\end{itemchoice}
+}
+\end{ex}
+
+\begin{ex}%[2D1H5-1]
+Cho hàm số $y=\dfrac{ax^2+bx+c}{x+d}$ có đồ thị như hình vẽ. Đồ thị cắt trục $Oy$ tại $A\left(0;\dfrac{5}{2}\right)$.
+\begin{center}
+\begin{tikzpicture}[>=stealth, scale=0.65]
+    \draw[->] (-4,0) -- (6,0) node[below] {$x$};
+    \draw[->] (0,-4) -- (0,5) node[left] {$y$};
+    \node[below left] at (0,0) {$O$};
+    \foreach \x in {-3,-2,-1,1,2,3,4,5}
+        \draw (\x,0.05) -- (\x,-0.05) node[below] {\footnotesize $\x$};
+    \foreach \y in {-3,-2,-1,1,2,3,4}
+        \draw (0.05,\y) -- (-0.05,\y) node[left] {\footnotesize $\y$};
+    \draw[dashed] (2,-4) -- (2,5);
+    \draw[dashed,domain=-3.5:4] plot(\x, {\x+1});
+    \clip (-4,-4) rectangle (6,5);
+    \draw[thick,smooth,samples=100,domain=-3.5:1.5] plot(\x, {\x+1 - 3/(\x-2)});
+    \draw[thick,smooth,samples=100,domain=2.5:5.5] plot(\x, {\x+1 - 3/(\x-2)});
+    \fill (0,2.5) circle (2pt) node[above left] {$A$};
+\end{tikzpicture}
+\end{center}
+\choiceTF
+{\True Đồ thị $y=f(x)$ có đường tiệm cận đứng là $x=2$}
+{\True $f'(x)>0,\,\forall x\neq 2$}
+{Đồ thị $y=f(x)$ có đường tiệm cận xiên là $y=x-1$}
+{Giá trị lớn nhất của hàm số $f(x)$ trên đoạn $[3;5]$ bằng $\dfrac{14}{3}$}
+\loigiai{
+\begin{itemchoice}
+    \itemch Đúng. Từ đồ thị, ta thấy đường tiệm cận đứng là $x=2$.
+    \itemch Đúng. Đường tiệm cận xiên đi qua hai điểm $(-1;0)$ và $(0;1)$ nên có phương trình $y=x+1$.\\
+    Do đó, hàm số có dạng $f(x) = x+1 + \dfrac{m}{x-2}$.\\
+    Đồ thị đi qua $A\left(0;\dfrac{5}{2}\right)$ nên $0+1+\dfrac{m}{-2}=\dfrac{5}{2} \iff -\dfrac{m}{2} = \dfrac{3}{2} \iff m=-3$.\\
+    Vậy $f(x) = x+1 - \dfrac{3}{x-2}$.\\
+    Ta có $f'(x) = 1 + \dfrac{3}{(x-2)^2} > 0,\,\forall x\neq 2$.
+    \itemch Sai. Đường tiệm cận xiên của đồ thị là $y=x+1$.
+    \itemch Sai. Do $f'(x)>0,\,\forall x\in [3;5]$ nên hàm số đồng biến trên $[3;5]$.\\
+    Do đó $\max\limits_{[3;5]} f(x) = f(5) = 5+1 - \dfrac{3}{5-2} = 5$.
+\end{itemchoice}
+}
+\end{ex}
+
+\begin{ex}%[1H8V7-9]
+Trong một trung tâm thương mại, người ta làm một tháp trang trí dạng hình chóp tứ giác đều $S.ABCD$ bằng kính cường lực. Chiều cao của tháp bằng $2\text{ m}$ và cạnh đáy của tháp bằng $2\text{ m}$. Chi phí làm tháp được tính theo diện tích mặt bên và mặt đáy với đơn giá là $1{,}2$ triệu đồng trên $1\text{ m}^2$. Bên trong tháp, một số quả cầu được sắp thành 13 tầng với tầng trên cùng có một quả và số quả tầng dưới nhiều hơn tầng trên 2 quả. Bên ngoài tháp, trang trí một dải đèn LED xuất phát từ điểm $A$, đi qua hai điểm trên hai cạnh $SB$, $SC$ và kết thúc tại trung điểm cạnh $SD$.
+\choiceTF
+{\True Thể tích của tháp là $\dfrac{8}{3}\text{ m}^3$}
+{\True Số quả cầu bên trong tháp là 169}
+{Chi phí làm tháp là $15{,}52$ triệu đồng (làm tròn đến hàng phần trăm của triệu đồng)}
+{Độ dài ngắn nhất của dải đèn LED là $3{,}51\text{ m}$ (làm tròn đến hàng phần trăm của m)}
+\loigiai{
+\begin{itemchoice}
+    \itemch Đúng. Diện tích đáy là $S_{\text{đáy}} = 2^2 = 4\text{ m}^2$, chiều cao $h = 2\text{ m}$.\\
+    Thể tích của tháp là $V = \dfrac{1}{3}S_{\text{đáy}}h = \dfrac{1}{3}\cdot 4 \cdot 2 = \dfrac{8}{3}\text{ m}^3$.
+    \itemch Đúng. Số quả cầu ở các tầng lập thành cấp số cộng với $u_1=1$, công sai $d=2$ và có $n=13$ số hạng.\\
+    Tổng số quả cầu là $S_{13} = \dfrac{13}{2}[2\cdot 1 + 12\cdot 2] = 169$.
+    \itemch Sai. Gọi $O$ là tâm đáy và $M$ là trung điểm của $CD$, ta có $SO=2\text{ m}$, $OM=1\text{ m}$.\\
+    Độ dài trung đoạn của chóp là $SM = \sqrt{SO^2+OM^2} = \sqrt{2^2+1^2} = \sqrt{5}\text{ m}$.\\
+    Diện tích toàn phần của tháp gồm diện tích đáy và 4 mặt bên:
+    \[
+    S_{tp} = S_{ABCD} + 4 S_{SCD} = 2^2 + 4\cdot\left(\dfrac{1}{2}\cdot 2 \cdot \sqrt{5}\right) = 4 + 4\sqrt{5}\text{ (m}^2).
+    \]
+    Chi phí làm tháp là $1{,}2 \cdot (4+4\sqrt{5}) \approx 15{,}53$ triệu đồng.
+    \itemch Sai. Ta có $OA = \sqrt{1^2+1^2} = \sqrt{2}\text{ m}$.\\
+    Cạnh bên $SA = SB = SC = SD = \sqrt{SO^2+OA^2} = \sqrt{2^2+2} = \sqrt{6}\text{ m}$.\\
+    Gọi $\alpha = \widehat{ASB} = \widehat{BSC} = \widehat{CSD}$. Áp dụng định lí côsin trong tam giác $SAB$:
+    \[
+    \cos\alpha = \dfrac{SA^2+SB^2-AB^2}{2\cdot SA\cdot SB} = \dfrac{6+6-4}{2\cdot 6} = \dfrac{2}{3}.
+    \]
+    Trải ba mặt bên $SAB$, $SBC$, $SCD$ lên cùng một mặt phẳng. Khi đó, dải đèn LED ngắn nhất là độ dài đoạn thẳng nối $A$ và trung điểm $N$ của $SD$ với góc ở đỉnh là $\widehat{ASN} = 3\alpha$.\\
+    Ta có:
+    \[
+    \cos 3\alpha = 4\cos^3\alpha - 3\cos\alpha = 4\left(\dfrac{2}{3}\right)^3 - 3\left(\dfrac{2}{3}\right) = -\dfrac{22}{27}.
+    \]
+    Trong tam giác $ASN$, có $SA = \sqrt{6}$, $SN = \dfrac{\sqrt{6}}{2}$:
+    \[
+    AN^2 = SA^2 + SN^2 - 2 SA\cdot SN\cos 3\alpha = 6 + \dfrac{6}{4} - 2\cdot\sqrt{6}\cdot\dfrac{\sqrt{6}}{2}\cdot\left(-\dfrac{22}{27}\right) = \dfrac{15}{2} + \dfrac{44}{9} = \dfrac{223}{18}.
+    \]
+    Suy ra $AN = \sqrt{\dfrac{223}{18}} \approx 3{,}52\text{ m}$.
+\end{itemchoice}
+}
+\end{ex}
+
+\begin{ex}%[2D1H1-2]
+Cho hàm số đa thức bậc bốn $y=f(x)$ có đồ thị $y=f'(x)$ như hình bên dưới.
+\begin{center}
+\begin{tikzpicture}[>=stealth, scale=0.7]
+    \draw[->] (-3.5,0) -- (3.5,0) node[below] {$x$};
+    \draw[->] (0,-2.5) -- (0,4) node[left] {$y$};
+    \node[below left] at (0,0) {$O$};
+    \foreach \x in {-3,-2,-1,1,2,3}
+        \draw (\x,0.05) -- (\x,-0.05) node[below] {\footnotesize $\x$};
+    \foreach \y in {-2,-1,1,2,3}
+        \draw (0.05,\y) -- (-0.05,\y) node[left] {\footnotesize $\y$};
+    \draw[thick,smooth,samples=100,domain=-2.4:3.1] plot(\x, {0.25*(\x+2)*(\x-1)*(\x-2)});
+    \node[above] at (-2,0) {$-2$};
+\end{tikzpicture}
+\end{center}
+\choiceTF
+{\True Tập nghiệm của phương trình $f'(x)=0$ là $\{-2;1;2\}$}
+{Hàm số $y=f(x)$ đồng biến trên khoảng $(-\infty;-2)$}
+{\True Điểm cực đại của hàm số $y=f(x)$ là $x=1$}
+{Giá trị lớn nhất của hàm số $y=f'(x)$ trên $[0;3]$ là $\dfrac{9}{4}$}
+\loigiai{
+\begin{itemchoice}
+    \itemch Đúng. Đồ thị hàm số $y=f'(x)$ cắt trục hoành tại ba điểm có hoành độ $-2$, $1$, $2$ nên tập nghiệm của $f'(x)=0$ là $\{-2;1;2\}$.
+    \itemch Sai. Trên khoảng $(-\infty;-2)$, đồ thị $y=f'(x)$ nằm hoàn toàn phía dưới trục hoành nên $f'(x)<0$, do đó hàm số $y=f(x)$ nghịch biến trên $(-\infty;-2)$.
+    \itemch Đúng. Khi đi qua $x=1$, $f'(x)$ đổi dấu từ dương sang âm nên $x=1$ là điểm cực đại của hàm số $y=f(x)$.
+    \itemch Sai. Do $f'(x)$ là đa thức bậc ba có ba nghiệm $-2$, $1$, $2$ nên $f'(x)=k(x+2)(x-1)(x-2)$.\\
+    Đồ thị đi qua $(0;1)$ nên $k(2)(-1)(-2)=1 \iff 4k=1 \iff k=\dfrac{1}{4}$.\\
+    Vậy $f'(x) = \dfrac{1}{4}(x^3-x^2-4x+4)$.\\
+    Xét hàm số $g(x)=f'(x)$ trên $[0;3]$:\\
+    $g'(x) = \dfrac{1}{4}(3x^2-2x-4) = 0 \iff x = \dfrac{1\pm\sqrt{13}}{3}$.\\
+    Trên $[0;3]$, nghiệm $x_0 = \dfrac{1+\sqrt{13}}{3} \in (1;2)$ cho giá trị cực tiểu của $g(x)$.\\
+    Ta có $g(0) = 1$ và $g(3) = \dfrac{1}{4}(27-9-12+4) = \dfrac{10}{4} = \dfrac{5}{2} = 2{,}5$.\\
+    Vì $\dfrac{5}{2} > \dfrac{9}{4} = 2{,}25$ nên giá trị lớn nhất của $f'(x)$ trên $[0;3]$ là $\dfrac{5}{2}$.
+\end{itemchoice}
+}
+\end{ex}
+
+\textbf{PHẦN III. Câu trắc nghiệm trả lời ngắn. Thí sinh trả lời từ câu 1 đến câu 6.}
+
+\begin{ex}%[2D1V3-6]
+Một tấm pano quảng cáo dạng parabol với $EF=4\text{ m}$, $OH=4\text{ m}$. Phần trang trí chủ đạo là hai hoạ tiết hình chữ nhật $ABCD$ và hình chữ nhật $MNPQ$ với chi phí là 1 triệu đồng trên $1\text{ m}^2$ (tham khảo hình vẽ). Tính chi phí lớn nhất của phần hoạ tiết này (làm tròn đến hàng phần mười của triệu đồng).
+\begin{center}
+\begin{tikzpicture}[>=stealth, scale=0.8]
+    \draw[thick] (-3,0) -- (3,0);
+    \draw[thick] (0,0) -- (0,4.5);
+    \draw[thick,smooth,samples=100,domain=-2.1:2.1] plot(\x, {4 - \x*\x});
+    \node[above] at (0,4) {$H$};
+    \node[below] at (0,0) {$O$};
+    \node[below] at (-2,0) {$E$};
+    \node[below] at (2,0) {$F$};
+    \coordinate (D) at (-1.5,0);
+    \coordinate (C) at (1.5,0);
+    \coordinate (A) at (-1.5,1.75);
+    \coordinate (B) at (1.5,1.75);
+    \draw[thick] (D) -- (A) -- (B) -- (C);
+    \node[below] at (D) {$D$};
+    \node[below] at (C) {$C$};
+    \node[above left] at (A) {$A$};
+    \node[above right] at (B) {$B$};
+    \coordinate (Q) at (-0.8,1.75);
+    \coordinate (P) at (0.8,1.75);
+    \coordinate (M) at (-0.8,3.36);
+    \coordinate (N) at (0.8,3.36);
+    \draw[thick] (Q) -- (M) -- (N) -- (P);
+    \node[below left] at (Q) {$Q$};
+    \node[below right] at (P) {$P$};
+    \node[above left] at (M) {$M$};
+    \node[above right] at (N) {$N$};
+    \fill (0,0) circle (1.5pt);
+    \fill (0,4) circle (1.5pt);
+    \fill (-2,0) circle (1.5pt);
+    \fill (2,0) circle (1.5pt);
+    \fill (A) circle (1.5pt);
+    \fill (B) circle (1.5pt);
+    \fill (C) circle (1.5pt);
+    \fill (D) circle (1.5pt);
+    \fill (M) circle (1.5pt);
+    \fill (N) circle (1.5pt);
+    \fill (P) circle (1.5pt);
+    \fill (Q) circle (1.5pt);
+\end{tikzpicture}
+\end{center}
+\shortans{7,9}
+\loigiai{
+Chọn hệ trục toạ độ $Oxy$ với gốc $O$ là trung điểm $EF$, tia $Ox$ trùng tia $OF$, tia $Oy$ trùng tia $OH$.\\
+Parabol có đỉnh $H(0;4)$ và đi qua $F(2;0)$ nên có phương trình $y=4-x^2$.\\
+Gọi tọa độ các điểm $B\left(b;4-b^2\right)$ và $N\left(n;4-n^2\right)$ với $0<n<b<2$.\\
+Diện tích hình chữ nhật $ABCD$ là $S_1 = 2b(4-b^2)$.\\
+Diện tích hình chữ nhật $MNPQ$ là $S_2 = 2n\left[(4-n^2)-(4-b^2)\right] = 2n(b^2-n^2) = 2b^2n - 2n^3$.\\
+Tổng diện tích hai hoạ tiết là
+\[
+S = S_1 + S_2 = 8b - 2b^3 + 2b^2n - 2n^3.
+\]
+Cố định $b$, xét hàm số $g(n) = 2b^2n - 2n^3$ với $n\in (0;b)$:\\
+$g'(n) = 2b^2 - 6n^2 = 0 \iff n = \dfrac{b}{\sqrt{3}}$.\\
+Giá trị lớn nhất của $g(n)$ là $g\left(\dfrac{b}{\sqrt{3}}\right) = 2b^2\cdot\dfrac{b}{\sqrt{3}} - 2\left(\dfrac{b}{\sqrt{3}}\right)^3 = \dfrac{4\sqrt{3}}{9}b^3$.\\
+Khi đó tổng diện tích lớn nhất theo $b$ là
+\[
+h(b) = 8b - 2b^3 + \dfrac{4\sqrt{3}}{9}b^3 = 8b - \dfrac{18-4\sqrt{3}}{9}b^3 \quad (0<b<2).
+\]
+Ta có $h'(b) = 8 - \dfrac{18-4\sqrt{3}}{3}b^2 = 0 \iff b^2 = \dfrac{24}{18-4\sqrt{3}} = \dfrac{12}{9-2\sqrt{3}}$.\\
+Suy ra $b_0 = \sqrt{\dfrac{12}{9-2\sqrt{3}}} \approx 1{,}47$.\\
+Tại $b=b_0$, ta có:
+\[
+h(b_0) = 8b_0 - \dfrac{8}{3}b_0 = \dfrac{16}{3}b_0 = \dfrac{16}{3}\sqrt{\dfrac{12}{9-2\sqrt{3}}} \approx 7{,}86.
+\]
+Vì đơn giá là 1 triệu đồng/$\text{m}^2$, chi phí lớn nhất khoảng $7{,}9$ triệu đồng.
+}
+\end{ex}
+
+\begin{ex}%[2D1H3-2]
+Cho hàm số $y=x^3+ax+b$ có giá trị nhỏ nhất trên khoảng $(0;+\infty)$ bằng 3 tại $x=1$. Tính $2a+3b$.
+\shortans{9}
+\loigiai{
+Ta có $y'=3x^2+a$.\\
+Hàm số đạt giá trị nhỏ nhất trên $(0;+\infty)$ tại $x=1$ nên $y'(1)=0 \iff 3(1)^2+a=0 \iff a=-3$.\\
+Khi $a=-3$, hàm số có GTNN bằng 3 tại $x=1$, suy ra $y(1)=3 \iff 1^3-3(1)+b=3 \iff b=5$.\\
+Thử lại: Với $a=-3, b=5 \implies y=x^3-3x+5$, $y'=3x^2-3=3(x-1)(x+1)$.\\
+Trên khoảng $(0;+\infty)$, $y'<0$ khi $0<x<1$ và $y'>0$ khi $x>1$, do đó hàm số đạt GTNN tại $x=1$ với $y(1)=3$ (thỏa mãn).\\
+Vậy $2a+3b = 2(-3) + 3(5) = 9$.
+}
+\end{ex}
+
+\begin{ex}%[0D0V2-8]
+Xung quanh bờ hồ điều hoà có trồng 20 cây hoa sữa. Để giảm bớt mùi hương nồng nàn của hoa sữa, ban quản lý chọn ngẫu nhiên 5 cây để chặt. Tính xác suất để 5 cây đó không có hai cây nào kề nhau (làm tròn đến hàng phần trăm).
+\shortans{0,26}
+\loigiai{
+Số phần tử của không gian mẫu là số cách chọn 5 cây từ 20 cây:
+\[
+n(\Omega) = \mathrm{C}_{20}^5 = 15\,504.
+\]
+Đánh số các cây quanh bờ hồ từ 1 đến 20 theo thứ tự vòng tròn.\\
+Số cách chọn $k=5$ cây từ $n=20$ cây xếp thành vòng tròn sao cho không có hai cây nào kề nhau là
+\[
+N = \dfrac{n}{n-k}\mathrm{C}_{n-k}^k = \dfrac{20}{20-5}\mathrm{C}_{15}^5 = \dfrac{4}{3}\cdot 3003 = 4004.
+\]
+Xác suất cần tìm là
+\[
+\mathrm{P} = \dfrac{4004}{15\,504} \approx 0{,}26.
+\]
+}
+\end{ex}
+
+\begin{ex}%[2H2V2-6]
+Trong không gian với hệ toạ độ $Oxyz$, mặt phẳng $(Oxy)$ là mặt đất và đơn vị trên mỗi trục là $10\text{ m}$. Một cabin cáp treo chạy thẳng từ điểm $A(1;2;3)$ đến điểm $B(7;10;27)$ với tốc độ $2{,}6\text{ m/s}$. Tính độ cao của cabin so với mặt đất theo đơn vị m sau khi cabin xuất phát từ điểm $A(1;2;3)$ được một phút.
+\shortans{174}
+\loigiai{
+Ta có $\vec{AB} = (6;8;24) \implies AB = \sqrt{6^2+8^2+24^2} = 26$ (đơn vị toạ độ).\\
+Vì đơn vị trên mỗi trục là $10\text{ m}$ nên khoảng cách thực tế giữa $A$ và $B$ là $26 \cdot 10 = 260\text{ m}$.\\
+Quãng đường cabin đi được sau 1 phút (60 giây) là
+\[
+s = 2{,}6 \cdot 60 = 156\text{ (m)}.
+\]
+Gọi $M(x;y;z)$ là vị trí của cabin sau 1 phút, ta có:
+\[
+\dfrac{AM}{AB} = \dfrac{156}{260} = \dfrac{3}{5} \implies \vec{AM} = \dfrac{3}{5}\vec{AB}.
+\]
+Suy ra:
+\[
+z_M - z_A = \dfrac{3}{5}(z_B - z_A) \iff z_M - 3 = \dfrac{3}{5}\cdot 24 = 14{,}4 \iff z_M = 17{,}4.
+\]
+Độ cao của cabin so với mặt đất là $17{,}4 \cdot 10 = 174\text{ m}$.
+}
+\end{ex}
+
+\begin{ex}%[2D1V3-6]
+Một tàu chở hàng chạy từ bến $A$ đến bến $B$ cách nhau $100\text{ km}$. Khi tàu chạy với tốc độ không đổi là $v\text{ (km/h)}$, lượng nhiên liệu tiêu thụ của tàu trong một giờ là $f(v) = 0{,}5v^2 + 128$ lít. Giá nhiên liệu là $20\,000$ đồng 1 lít. Chi phí vận hành cho mỗi giờ tàu chạy là $1{,}2$ triệu đồng. Tìm $v\text{ (km/h)}$ để tổng chi phí nhiên liệu và chi phí vận hành cho chuyến hàng từ bến $A$ đến bến $B$ là thấp nhất (làm tròn đến hàng phần mười).
+\shortans{19,4}
+\loigiai{
+Thời gian tàu chạy hết quãng đường $100\text{ km}$ là $t = \dfrac{100}{v}$ (giờ) với $v>0$.\\
+Đổi $20\,000$ đồng $= 0{,}02$ triệu đồng.\\
+Tổng chi phí của chuyến đi tính bằng triệu đồng là
+\[
+C(v) = t \cdot \left[0{,}02\cdot\left(0{,}5v^2+128\right) + 1{,}2\right] = \dfrac{100}{v}\left(0{,}01v^2 + 2{,}56 + 1{,}2\right) = \dfrac{100}{v}\left(0{,}01v^2 + 3{,}76\right) = v + \dfrac{376}{v}.
+\]
+Áp dụng bất đẳng thức Cauchy hoặc xét đạo hàm:
+\[
+C'(v) = 1 - \dfrac{376}{v^2} = 0 \iff v^2 = 376 \iff v = \sqrt{376} = 2\sqrt{94} \approx 19{,}4\text{ (km/h)}.
+\]
+Vì $C'(v)<0$ với $0<v<2\sqrt{94}$ và $C'(v)>0$ với $v>2\sqrt{94}$ nên hàm số đạt giá trị nhỏ nhất tại $v = 2\sqrt{94} \approx 19{,}4\text{ km/h}$.
+}
+\end{ex}
+
+\begin{ex}%[1H8V6-2]
+Cho hình chóp $S.ABCD$ có đáy là hình vuông và $SA$ vuông góc với đáy, $SA=3$, $AB=2$. Tính số đo góc nhị diện $[B, SC, D]$ theo đơn vị độ (làm tròn đến hàng đơn vị).
+\shortans{108}
+\loigiai{
+Ta có $\heva{&BC \perp AB \\ &BC \perp SA} \implies BC \perp (SAB) \implies BC \perp SB \implies \triangle SBC$ vuông tại $B$.\\
+Tương tự, $\heva{&CD \perp AD \\ &CD \perp SA} \implies CD \perp (SAD) \implies CD \perp SD \implies \triangle SDC$ vuông tại $D$.\\
+Ta tính được:
+\[
+SB = SD = \sqrt{SA^2+AB^2} = \sqrt{3^2+2^2} = \sqrt{13}.
+\]
+\[
+SC = \sqrt{SB^2+BC^2} = \sqrt{13+2^2} = \sqrt{17}.
+\]
+Hai tam giác vuông $SBC$ và $SDC$ bằng nhau (cạnh huyền - cạnh góc vuông).\\
+Kẻ $BH \perp SC$ tại $H$, khi đó $DH \perp SC$ và $DH = BH$.\\
+Do đó, góc phẳng của góc nhị diện $[B,SC,D]$ là $\widehat{BHD}$.\\
+Trong tam giác vuông $SBC$:
+\[
+BH = \dfrac{SB\cdot BC}{SC} = \dfrac{\sqrt{13}\cdot 2}{\sqrt{17}} = \dfrac{2\sqrt{13}}{\sqrt{17}} \implies BH^2 = DH^2 = \dfrac{52}{17}.
+\]
+Vì đáy $ABCD$ là hình vuông cạnh 2 nên $BD = 2\sqrt{2} \implies BD^2 = 8$.\\
+Áp dụng định lí côsin trong tam giác $BHD$:
+\[
+\cos\widehat{BHD} = \dfrac{BH^2+DH^2-BD^2}{2\cdot BH\cdot DH} = \dfrac{2\cdot\dfrac{52}{17} - 8}{2\cdot\dfrac{52}{17}} = \dfrac{\dfrac{104}{17} - 8}{\dfrac{104}{17}} = \dfrac{104-136}{104} = -\dfrac{32}{104} = -\dfrac{4}{13}.
+\]
+Suy ra $\widehat{BHD} = \arccos\left(-\dfrac{4}{13}\right) \approx 107{,}92^\circ \approx 108^\circ$.
+}
+\end{ex}
