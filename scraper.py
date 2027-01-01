@@ -24,7 +24,7 @@ RSS_URL = f"{BASE_SITE}/feed"
 GEMINI_API_BASE = "https://generativelanguage.googleapis.com"
 VN_TZ = timezone(timedelta(hours=7))
 
-INCLUDE_KEYWORDS = ["đề kiểm tra", "đề thi", "đề khảo sát"]
+INCLUDE_KEYWORDS = ["đề"]
 EXCLUDE_KEYWORDS = ["bộ đề", "đề cương", "chuyên đề", "tuyển tập", "tổng hợp"]
 MAX_FILES_PER_RUN = 3
 MAX_RETRIES_PER_POST = 3
