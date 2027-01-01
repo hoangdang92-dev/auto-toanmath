@@ -1,0 +1,535 @@
+% ====================================================================
+% Tiêu đề    : Đề cuối học kỳ 1 Toán 11 năm 2026 – 2027 trường THPT Hùng Vương – Đồng Nai
+% Nguồn      : toanmath
+% Link gốc   : https://toanmath.com/2027/01/de-cuoi-hoc-ky-1-toan-11-nam-2026-2027-truong-thpt-hung-vuong-dong-nai.html
+% PDF nguồn  : https://toanmath.com/toanmath-pdf/de-cuoi-hoc-ky-1-toan-11-nam-2026-2027-truong-thpt-hung-vuong-dong-nai.pdf
+% Khối/Loại  : Toán 11 / Cuối kì 1
+% Thẻ        : #co-hinh #toan-thuc-te
+% Ngày tạo   : 2027-01-01 (Asia/Ho_Chi_Minh)
+% Model AI   : gemini-flash-latest
+% Số câu     : 21 | Hình TODO còn lại: 0 | TikZ lượt 2: 0
+% Auto-fix   : 7 chỗ (0 tốn token) | Cảnh báo: 3
+% Ma trận    : N:11 H:7 V:3 C:0 | Chương: 1D1:2, 1D2:2, 1D3:10, 1D5:2, 1H4:5
+% [CANH BAO] Câu 19: thiếu \choice / \choiceTF / \shortans.
+% [CANH BAO] Câu 20: thiếu \choice / \choiceTF / \shortans.
+% [CANH BAO] Câu 21: thiếu \choice / \choiceTF / \shortans.
+% ====================================================================
+
+\textbf{PHẦN I. Thí sinh trả lời từ câu 1 đến câu 12. Mỗi câu thí sinh chỉ chọn một phương án.}
+
+\begin{ex}%[1H4N2-2]
+Cho tứ diện $ABCD$, gọi $M, N$ lần lượt là trọng tâm của các tam giác $ABC, ABD$. Khẳng định nào sau đây là đúng?
+\choice
+{$MN \parallel BD$}
+{\True $MN \parallel CD$}
+{$MN \parallel AD$}
+{$MN \parallel CA$}
+\loigiai{
+\begin{center}
+\begin{tikzpicture}[scale=0.8, font=\footnotesize, line join=round, line cap=round, >=stealth]
+    \coordinate (A) at (2,4);
+    \coordinate (C) at (0,1);
+    \coordinate (B) at (3,-0.5);
+    \coordinate (D) at (5,1);
+    \coordinate (E) at ($(B)!0.5!(C)$);
+    \coordinate (F) at ($(B)!0.5!(D)$);
+    \coordinate (M) at ($(A)!2/3!(E)$);
+    \coordinate (N) at ($(A)!2/3!(F)$);
+
+    \draw (A) -- (C) -- (B) -- (D) -- (A) (A) -- (B);
+    \draw[dashed] (C) -- (D) (A) -- (E) (A) -- (F) (E) -- (F) (M) -- (N);
+
+    \node[above] at (A) {$A$};
+    \node[left] at (C) {$C$};
+    \node[below] at (B) {$B$};
+    \node[right] at (D) {$D$};
+    \node[below left] at (E) {$E$};
+    \node[below right] at (F) {$F$};
+    \node[left] at (M) {$M$};
+    \node[right] at (N) {$N$};
+    \fill (M) circle (1.2pt) (N) circle (1.2pt);
+\end{tikzpicture}
+\end{center}
+Gọi $E, F$ lần lượt là trung điểm của $BC, BD$.\\
+Vì $M, N$ là trọng tâm $\triangle ABC, \triangle ABD$ nên
+\[
+\dfrac{AM}{AE} = \dfrac{AN}{AF} = \dfrac{2}{3} \Rightarrow \dfrac{AM}{ME} = \dfrac{AN}{NF} = 2 \Rightarrow MN \parallel EF \text{ (theo định lí Thalès đảo)}.
+\]
+Mặt khác, $EF$ là đường trung bình của $\triangle BCD$ nên $EF \parallel CD$.\\
+Từ đó suy ra $MN \parallel CD$.
+}
+\end{ex}
+
+\begin{ex}%[1D2N2-4]
+Cho cấp số cộng có số hạng đầu $u_1 = 1$, công sai $d = -\dfrac{1}{3}$. Số hạng thứ $4$ của cấp số cộng trên là
+\choice
+{$\dfrac{2}{3}$}
+{$-\dfrac{1}{3}$}
+{\True $0$}
+{$-2$}
+\loigiai{
+Số hạng thứ $4$ của cấp số cộng là:
+\[
+u_4 = u_1 + 3d = 1 + 3 \cdot \left(-\dfrac{1}{3}\right) = 0.
+\]
+}
+\end{ex}
+
+\begin{ex}%[1D3N3-2]
+Cho hàm số $f(x)$ có đồ thị như hình vẽ bên dưới. Chọn khẳng định \textbf{sai} trong các khẳng định sau?
+\begin{center}
+\begin{tikzpicture}[>=stealth, scale=0.8, font=\footnotesize]
+    \draw[->] (-1.5,0) -- (4,0) node[below] {$x$};
+    \draw[->] (0,-0.5) -- (0,4.2) node[left] {$y$};
+    \node[below left] at (0,0) {$O$};
+    \draw[domain=-1:0.95, smooth, samples=100] plot (\x, {2*(\x)^2 + 1});
+    \draw[domain=1:3.2, smooth] plot (\x, {\x - 1});
+    \draw[dashed] (1,0) node[below] {$1$} -- (1,3) -- (0,3) node[left] {$3$};
+    \draw[dashed] (2,0) node[below] {$2$} -- (2,1) -- (0,1) node[left] {$1$};
+    \draw (1,3) circle (1.5pt);
+    \filldraw (1,0) circle (1.5pt);
+\end{tikzpicture}
+\end{center}
+\choice
+{Hàm số $f(x)$ liên tục tại $x = 0$}
+{\True Hàm số $f(x)$ liên tục trên khoảng $(0; 2)$}
+{Hàm số $f(x)$ gián đoạn tại $x = 1$}
+{Hàm số $f(x)$ liên tục trên khoảng $(1; 3)$}
+\loigiai{
+Quan sát đồ thị hàm số, tại điểm $x = 1$, đồ thị bị đứt quãng (tồn tại bước nhảy). Do đó hàm số gián đoạn tại $x = 1$.\\
+Vì $1 \in (0; 2)$ nên hàm số không liên tục trên khoảng $(0; 2)$. Do đó khẳng định ``Hàm số $f(x)$ liên tục trên khoảng $(0; 2)$'' là sai.
+}
+\end{ex}
+
+\begin{ex}%[1H4N6-1]
+Qua phép chiếu song song, tính chất nào \textbf{không} được bảo toàn?
+\choice
+{Thẳng hàng}
+{Đồng quy}
+{\True Chéo nhau}
+{Song song}
+\loigiai{
+Phép chiếu song song bảo toàn tính thẳng hàng, thứ tự ba điểm thẳng hàng, tính đồng quy và tính song song của hai đường thẳng.\\
+Hai đường thẳng chéo nhau trong không gian có thể có hình chiếu là hai đường thẳng cắt nhau, song song hoặc trùng nhau, nên tính chất chéo nhau không được bảo toàn.
+}
+\end{ex}
+
+\begin{ex}%[1D3H2-3]
+Giá trị của $\lim\limits_{x \to -\infty} \dfrac{\sqrt{9x^2 + 1}}{x + 1}$ bằng
+\choice
+{$-9$}
+{$3$}
+{$9$}
+{\True $-3$}
+\loigiai{
+Ta có:
+\[
+\lim\limits_{x \to -\infty} \dfrac{\sqrt{9x^2 + 1}}{x + 1} = \lim\limits_{x \to -\infty} \dfrac{|x|\sqrt{9 + \dfrac{1}{x^2}}}{x\left(1 + \dfrac{1}{x}\right)} = \lim\limits_{x \to -\infty} \dfrac{-x\sqrt{9 + \dfrac{1}{x^2}}}{x\left(1 + \dfrac{1}{x}\right)} = \lim\limits_{x \to -\infty} \dfrac{-\sqrt{9 + \dfrac{1}{x^2}}}{1 + \dfrac{1}{x}} = \dfrac{-\sqrt{9}}{1} = -3.
+\]
+}
+\end{ex}
+
+\begin{ex}%[1D3N1-2]
+Giá trị của $\lim\limits_{n \to +\infty} \dfrac{2n + 1}{1 + n}$ bằng
+\choice
+{\True $2$}
+{$\dfrac{1}{2}$}
+{$0$}
+{$1$}
+\loigiai{
+Ta có:
+\[
+\lim\limits_{n \to +\infty} \dfrac{2n + 1}{1 + n} = \lim\limits_{n \to +\infty} \dfrac{2 + \dfrac{1}{n}}{\dfrac{1}{n} + 1} = \dfrac{2 + 0}{0 + 1} = 2.
+\]
+}
+\end{ex}
+
+\begin{ex}%[1D3N3-3]
+Hàm số nào sau đây liên tục tại $x = 2$?
+\choice
+{$y = \sqrt{x - 3}$}
+{\True $y = \sin x$}
+{$y = \dfrac{x + 1}{x - 2}$}
+{$y = \dfrac{1}{4 - x^2}$}
+\loigiai{
+Hàm số lượng giác $y = \sin x$ có tập xác định $\mathscr{D} = \mathbb{R}$ nên liên tục trên $\mathbb{R}$, do đó nó liên tục tại $x = 2$.\\
+Các hàm số còn lại đều không xác định tại $x = 2$ nên không liên tục tại $x = 2$.
+}
+\end{ex}
+
+\begin{ex}%[1D5N1-3]
+Cân nặng (đơn vị: kg) của $40$ học sinh lớp 11 được thống kê trong bảng tần số ghép nhóm sau:
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|}
+\hline
+Cân nặng & $[40; 45)$ & $[45; 50)$ & $[50; 55)$ & $[55; 60)$ & $[60; 65)$ \\
+\hline
+Số học sinh & $4$ & $10$ & $14$ & $8$ & $4$ \\
+\hline
+\end{tabular}
+\end{center}
+Cân nặng trung bình của $40$ học sinh trên bằng
+\choice
+{$51{,}25$}
+{$50{,}25$}
+{$53{,}25$}
+{\True $52{,}25$}
+\loigiai{
+Giá trị đại diện của các nhóm lần lượt là: $42{,}5$; $47{,}5$; $52{,}5$; $57{,}5$; $62{,}5$.\\
+Cân nặng trung bình của $40$ học sinh là:
+\[
+\overline{x} = \dfrac{4 \cdot 42{,}5 + 10 \cdot 47{,}5 + 14 \cdot 52{,}5 + 8 \cdot 57{,}5 + 4 \cdot 62{,}5}{40} = \dfrac{2090}{40} = 52{,}25.
+\]
+}
+\end{ex}
+
+\begin{ex}%[1D3N2-1]
+Cho hai hàm số $f(x), g(x)$ thỏa mãn $\lim\limits_{x \to 1} f(x) = 9$ và $\lim\limits_{x \to 1} g(x) = -3$. Giá trị của $\lim\limits_{x \to 1} [f(x) \cdot g(x)]$ bằng
+\choice
+{\True $-27$}
+{$12$}
+{$9$}
+{$-3$}
+\loigiai{
+Ta có:
+\[
+\lim\limits_{x \to 1} [f(x) \cdot g(x)] = \left(\lim\limits_{x \to 1} f(x)\right) \cdot \left(\lim\limits_{x \to 1} g(x)\right) = 9 \cdot (-3) = -27.
+\]
+}
+\end{ex}
+
+\begin{ex}%[1D1N3-1]
+Trong các công thức sau, công thức nào đúng?
+\choice
+{$\cos 2a = 2\sin^2 a - 1$}
+{$\cos 2a = 2\cos^2 a + 1$}
+{\True $\cos 2a = \cos^2 a - \sin^2 a$}
+{$\cos 2a = \cos^2 a + \sin^2 a$}
+\loigiai{
+Theo công thức nhân đôi, ta có: $\cos 2a = \cos^2 a - \sin^2 a = 2\cos^2 a - 1 = 1 - 2\sin^2 a$.
+}
+\end{ex}
+
+\begin{ex}%[1D3N1-1]
+Giá trị của $\lim\limits_{n \to +\infty} q^n$ với $|q| < 1$ bằng
+\choice
+{$-\infty$}
+{$1$}
+{$+\infty$}
+{\True $0$}
+\loigiai{
+Theo định lí về giới hạn cơ bản của dãy số, nếu $|q| < 1$ thì $\lim\limits_{n \to +\infty} q^n = 0$.
+}
+\end{ex}
+
+\begin{ex}%[1H4N1-4]
+Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang, đáy lớn $AB$. Gọi $M$ là trung điểm của $SC$. Giao điểm của đường thẳng $BC$ với mặt phẳng $(ADM)$ là giao điểm của
+\choice
+{\True $BC$ và $AD$}
+{$BC$ và $DM$}
+{$BC$ và $AM$}
+{$BC$ và $SD$}
+\loigiai{
+\begin{center}
+\begin{tikzpicture}[scale=0.8, font=\footnotesize, line join=round, line cap=round, >=stealth]
+    \coordinate (A) at (0,0);
+    \coordinate (B) at (5,0);
+    \coordinate (D) at (-1,-1.5);
+    \coordinate (C) at (3,-1.5);
+    \coordinate (S) at (1.5,3.5);
+    \coordinate (M) at ($(S)!0.5!(C)$);
+
+    \draw (S) -- (D) -- (C) -- (B) -- (S) -- (C) (D) -- (M);
+    \draw[dashed] (S) -- (A) -- (B) (A) -- (D) (A) -- (M);
+
+    \node[above] at (S) {$S$};
+    \node[left] at (A) {$A$};
+    \node[right] at (B) {$B$};
+    \node[below left] at (D) {$D$};
+    \node[below right] at (C) {$C$};
+    \node[right] at (M) {$M$};
+    \fill (M) circle (1.2pt);
+\end{tikzpicture}
+\end{center}
+Trong mặt phẳng đáy $(ABCD)$, ta có đường thẳng $BC$ và đường thẳng $AD$ cùng nằm trong mặt phẳng $(ABCD)$ và không song song (do đáy lớn là $AB$).\\
+Mặt khác $AD \subset (ADM)$ nên giao điểm của $BC$ với $(ADM)$ chính là giao điểm của $BC$ và $AD$.
+}
+\end{ex}
+
+\textbf{PHẦN II. Thí sinh trả lời từ câu 1 đến câu 2. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai.}
+
+\begin{ex}%[1D3H2-3]
+Cho hai hàm số $f(x) = \dfrac{6x}{x - 4}$ và $g(x) = \dfrac{\sqrt{x + 3} - 2}{x - 1}$. Xét tính đúng sai của các khẳng định sau:
+\choiceTF
+{\False $\lim\limits_{x \to +\infty} f(x) = 4$}
+{\False $\lim\limits_{x \to 6} g(x) = 0$}
+{\True $\lim\limits_{x \to 4^+} f(x) = +\infty$}
+{\True $\lim\limits_{x \to 1} g(x) = \dfrac{1}{4}$}
+\loigiai{
+\begin{itemchoice}
+    \itemch Sai. Ta có: $\lim\limits_{x \to +\infty} f(x) = \lim\limits_{x \to +\infty} \dfrac{6x}{x - 4} = \lim\limits_{x \to +\infty} \dfrac{6}{1 - \dfrac{4}{x}} = 6 \neq 4$.
+    \itemch Sai. Ta có: $\lim\limits_{x \to 6} g(x) = \lim\limits_{x \to 6} \dfrac{\sqrt{x + 3} - 2}{x - 1} = \dfrac{\sqrt{6 + 3} - 2}{6 - 1} = \dfrac{3 - 2}{5} = \dfrac{1}{5} \neq 0$.
+    \itemch Đúng. Ta có: $\heva{&\lim\limits_{x \to 4^+} (x - 4) = 0 \\ &\lim\limits_{x \to 4^+} 6x = 24 > 0 \\ &x \to 4^+ \Rightarrow x - 4 > 0} \Rightarrow \lim\limits_{x \to 4^+} \dfrac{6x}{x - 4} = +\infty$.
+    \itemch Đúng. Ta có:
+    \[
+    \lim\limits_{x \to 1} g(x) = \lim\limits_{x \to 1} \dfrac{\sqrt{x + 3} - 2}{x - 1} = \lim\limits_{x \to 1} \dfrac{(\sqrt{x + 3} - 2)(\sqrt{x + 3} + 2)}{(x - 1)(\sqrt{x + 3} + 2)} = \lim\limits_{x \to 1} \dfrac{x - 1}{(x - 1)(\sqrt{x + 3} + 2)} = \lim\limits_{x \to 1} \dfrac{1}{\sqrt{x + 3} + 2} = \dfrac{1}{4}.
+    \]
+\end{itemchoice}
+}
+\end{ex}
+
+\begin{ex}%[1D3H3-3]
+Cho hàm số $f(x) = \heva{&\dfrac{x^2 - 3x - 10}{x - 5} &&\text{khi } x \neq 5 \\ &7 &&\text{khi } x = 5}$. Xét tính đúng sai của các khẳng định sau:
+\choiceTF
+{\True Hàm số $f(x)$ liên tục trên khoảng $(5; +\infty)$}
+{\True Hàm số $f(x)$ liên tục tại $x = 1$}
+{\False Hàm số $f(x)$ gián đoạn tại $x = 5$}
+{\True Hàm số $f(x)$ liên tục trên khoảng $(-2; 8)$}
+\loigiai{
+\begin{itemchoice}
+    \itemch Đúng. Với $x \in (5; +\infty)$, ta có $f(x) = \dfrac{x^2 - 3x - 10}{x - 5}$ là hàm phân thức hữu tỉ xác định trên khoảng $(5; +\infty)$ nên liên tục trên khoảng $(5; +\infty)$.
+    \itemch Đúng. Tại $x = 1 \neq 5$, hàm số xác định trong một lân cận của $1$ và là hàm phân thức hữu tỉ nên liên tục tại $x = 1$.
+    \itemch Sai. Ta có:
+    \[
+    \lim\limits_{x \to 5} f(x) = \lim\limits_{x \to 5} \dfrac{x^2 - 3x - 10}{x - 5} = \lim\limits_{x \to 5} \dfrac{(x - 5)(x + 2)}{x - 5} = \lim\limits_{x \to 5} (x + 2) = 7 = f(5).
+    \]
+    Do đó hàm số $f(x)$ liên tục tại $x = 5$, nên khẳng định hàm số gián đoạn tại $x = 5$ là sai.
+    \itemch Đúng. Vì $f(x)$ liên tục trên $(-\infty; 5)$, liên tục trên $(5; +\infty)$ và liên tục tại điểm $x = 5$, nên hàm số $f(x)$ liên tục trên toàn bộ $\mathbb{R}$. Do đó $f(x)$ liên tục trên khoảng $(-2; 8)$.
+\end{itemchoice}
+}
+\end{ex}
+
+\textbf{PHẦN III. Thí sinh trả lời từ câu 1 đến câu 4.}
+
+\begin{ex}%[1D5H2-2]
+Kết quả thu thập điểm số môn Toán của $38$ học sinh khi tham gia kì thi học sinh giỏi toán 11 (thang điểm 20) cho ta bảng tần số ghép nhóm sau:
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|}
+\hline
+Điểm & $[0; 4)$ & $[4; 8)$ & $[8; 12)$ & $[12; 16)$ & $[16; 20)$ \\
+\hline
+Số học sinh & $3$ & $20$ & $9$ & $4$ & $2$ \\
+\hline
+\end{tabular}
+\end{center}
+Tìm trung vị của mẫu số liệu ghép nhóm trên.
+\shortans{7,2}
+\loigiai{
+Cỡ mẫu là $n = 38$.\\
+Ta có $\dfrac{n}{2} = 19$. Tần số tích lũy của nhóm $[0; 4)$ là $cf_1 = 3 < 19$, của nhóm $[4; 8)$ là $cf_2 = 3 + 20 = 23 \ge 19$.\\
+Do đó, nhóm chứa trung vị là nhóm $[4; 8)$, với $u_m = 4$, độ dài khoảng $h = 8 - 4 = 4$, tần số nhóm $n_m = 20$, tần số tích lũy của nhóm đứng trước là $cf_{m-1} = 3$.\\
+Áp dụng công thức tính trung vị của mẫu số liệu ghép nhóm:
+\[
+M_e = u_m + \dfrac{\dfrac{n}{2} - cf_{m-1}}{n_m} \cdot h = 4 + \dfrac{19 - 3}{20} \cdot 4 = 4 + \dfrac{16}{20} \cdot 4 = 7{,}2.
+\]
+}
+\end{ex}
+
+\begin{ex}%[1H4H4-2]
+Cho hình chóp $S.ABC$. Gọi $M, N$ lần lượt là các điểm thuộc cạnh $SA, SC$ sao cho $\dfrac{SM}{SA} = x$ và $\dfrac{NC}{NS} = y$ ($0 < x < 1$), điểm $P$ thuộc cạnh $SB$ thỏa mãn $\dfrac{SP}{SB} = \dfrac{3}{5}$. Khi mặt phẳng $(MNP)$ song song mặt phẳng $(ABC)$ thì $5x + 6y$ bằng bao nhiêu?
+\shortans{7}
+\loigiai{
+\begin{center}
+\begin{tikzpicture}[scale=0.8, font=\footnotesize, line join=round, line cap=round, >=stealth]
+    \coordinate (S) at (2,4);
+    \coordinate (A) at (0,1);
+    \coordinate (B) at (1.5,-0.5);
+    \coordinate (C) at (5,1);
+    \coordinate (M) at ($(S)!0.6!(A)$);
+    \coordinate (P) at ($(S)!0.6!(B)$);
+    \coordinate (N) at ($(S)!0.6!(C)$);
+
+    \draw (S) -- (A) -- (B) -- (C) -- (S) -- (B) (M) -- (P) -- (N);
+    \draw[dashed] (A) -- (C) (M) -- (N);
+
+    \node[above] at (S) {$S$};
+    \node[left] at (A) {$A$};
+    \node[below] at (B) {$B$};
+    \node[right] at (C) {$C$};
+    \node[left] at (M) {$M$};
+    \node[below left] at (P) {$P$};
+    \node[above right] at (N) {$N$};
+    \fill (M) circle (1.2pt) (P) circle (1.2pt) (N) circle (1.2pt);
+\end{tikzpicture}
+\end{center}
+Để $(MNP) \parallel (ABC)$ thì $MP \parallel AB$ và $NP \parallel BC$.\\
+Theo định lí Thalès đảo trong các tam giác $\triangle SAB$ và $\triangle SBC$, ta có:
+\[
+\dfrac{SM}{SA} = \dfrac{SP}{SB} = \dfrac{SN}{SC} = \dfrac{3}{5}.
+\]
+Suy ra $x = \dfrac{SM}{SA} = \dfrac{3}{5}$.\\
+Mặt khác, $\dfrac{SN}{SC} = \dfrac{3}{5} \Rightarrow \dfrac{NC}{SC} = \dfrac{2}{5} \Rightarrow \dfrac{NC}{NS} = \dfrac{2}{3} \Rightarrow y = \dfrac{2}{3}$.\\
+Vậy $5x + 6y = 5 \cdot \dfrac{3}{5} + 6 \cdot \dfrac{2}{3} = 3 + 4 = 7$.
+}
+\end{ex}
+
+\begin{ex}%[1D1V5-3]
+Giả sử một vật dao động điều hòa xung quanh vị trí cân bằng theo phương trình $x = 6\cos\left(5\pi t + \dfrac{\pi}{6}\right)$, với $t$ là thời gian tính bằng giây và $|x|$ là khoảng cách từ vật đến vị trí cân bằng tính bằng cm. Hãy cho biết trong khoảng thời gian từ $0$ đến $4$ giây, vật đi qua vị trí cân bằng bao nhiêu lần?
+\shortans{20}
+\loigiai{
+Vật đi qua vị trí cân bằng khi $x = 0$, ta có:
+\[
+\cos\left(5\pi t + \dfrac{\pi}{6}\right) = 0 \Leftrightarrow 5\pi t + \dfrac{\pi}{6} = \dfrac{\pi}{2} + k\pi \Leftrightarrow 5\pi t = \dfrac{\pi}{3} + k\pi \Leftrightarrow t = \dfrac{1}{15} + \dfrac{k}{5} \quad (k \in \mathbb{Z}).
+\]
+Xét trong khoảng thời gian từ $0$ đến $4$ giây ($0 < t < 4$), ta có:
+\[
+0 < \dfrac{1}{15} + \dfrac{k}{5} < 4 \Leftrightarrow -\dfrac{1}{15} < \dfrac{k}{5} < \dfrac{59}{15} \Leftrightarrow -\dfrac{1}{3} < k < \dfrac{59}{3} \approx 19{,}67.
+\]
+Vì $k \in \mathbb{Z}$ nên $k \in \{0; 1; 2; \ldots; 19\}$.\\
+Có tất cả $20$ giá trị của $k$, tương ứng vật đi qua vị trí cân bằng $20$ lần.
+}
+\end{ex}
+
+\begin{ex}%[1D3V1-5]
+Bạn Nam muốn trang trí một góc cầu thang bằng cách tô màu các hình vuông như hình vẽ bên dưới. Biết góc cầu thang có dạng một tam giác vuông cân có cạnh $11\text{ m}$ và bạn trang trí như sau:
+\begin{itemize}
+    \item Lấy trung điểm cạnh huyền dựng đoạn thẳng song song hai cạnh tạo hình vuông (1) và tô màu nó.
+    \item Phần trắng trên cùng và dưới cùng là $2$ tam giác vuông cân và bạn lại tiếp tục thực hiện như ban đầu dựng hai hình vuông (2) và tô màu nó.
+    \item Phần trắng trên cùng và dưới cùng là $2$ tam giác vuông cân và bạn lại tiếp tục thực hiện như ban đầu dựng hai hình vuông (3) và tô màu nó.
+\end{itemize}
+Bạn Nam tiếp tục quá trình như thế đến khi các hình vuông không thể tô được nữa. Tính tổng diện tích mà bạn Nam đã tô màu theo đơn vị $\text{m}^2$. (Kết quả làm tròn đến hàng phần mười.)
+\shortans{50,4}
+\loigiai{
+Góc cầu thang là tam giác vuông cân có hai cạnh góc vuông bằng $11\text{ m}$.\\
+Độ dài cạnh hình vuông thứ nhất (1) bằng một nửa cạnh góc vuông, tức là $a_1 = \dfrac{11}{2}\text{ m}$.\\
+Diện tích của hình vuông (1) là:
+\[
+S_1 = a_1^2 = \left(\dfrac{11}{2}\right)^2 = \dfrac{121}{4}.
+\]
+Sau bước 1, còn lại $2$ tam giác vuông cân ở hai góc, mỗi tam giác có cạnh góc vuông là $\dfrac{11}{2}\text{ m}$.\\
+Hình vuông (2) được dựng trong mỗi tam giác vuông cân đó sẽ có cạnh là $a_2 = \dfrac{1}{2} \cdot \dfrac{11}{2} = \dfrac{11}{4}\text{ m}$.\\
+Diện tích mỗi hình vuông (2) là $S_2 = \left(\dfrac{11}{4}\right)^2 = \dfrac{121}{16}$, có $2$ hình vuông (2).\\
+Tương tự, ở bước $n \ge 2$, có $2$ hình vuông $(n)$ mới được tô màu, mỗi hình vuông có cạnh là $a_n = \dfrac{11}{2^n}\text{ m}$, diện tích mỗi hình là $S_n = \left(\dfrac{11}{2^n}\right)^2 = \dfrac{121}{4^n}$.\\
+Tổng diện tích các hình vuông được tô màu là:
+\[
+S = S_1 + 2S_2 + 2S_3 + \cdots + 2S_n + \cdots
+\]
+Ta có:
+\[
+2S_2 + 2S_3 + 2S_4 + \cdots = 2 \cdot \left(\dfrac{11}{4}\right)^2 \cdot \left[1 + \dfrac{1}{4} + \left(\dfrac{1}{4}\right)^2 + \cdots\right] = 2 \cdot \dfrac{121}{16} \cdot \dfrac{1}{1 - \dfrac{1}{4}} = \dfrac{121}{8} \cdot \dfrac{4}{3} = \dfrac{121}{6}.
+\]
+Do đó:
+\[
+S = \dfrac{121}{4} + \dfrac{121}{6} = \dfrac{605}{12} \approx 50{,}4\text{ m}^2.
+\]
+}
+\end{ex}
+
+\textbf{PHẦN IV. Tự luận}
+
+\begin{ex}%[1H4H2-2]
+Cho hình chóp $S.ABCD$ có đáy là hình bình hành, tâm $O$. Gọi $M, N$ lần lượt là trung điểm của $SB, SC$, gọi $K$ là điểm thuộc $SD$ sao cho $KD = 2KS$.
+\begin{enumerate}[a)]
+    \item Chứng minh rằng đường thẳng $MN$ song song đường thẳng $AD$.
+    \item Gọi $G$ là trọng tâm tam giác $ACD$. Chứng minh đường thẳng $KG$ song song mặt phẳng $(SAC)$.
+\end{enumerate}
+\loigiai{
+\begin{center}
+\begin{tikzpicture}[scale=0.85, font=\footnotesize, line join=round, line cap=round, >=stealth]
+    \coordinate (A) at (1,1);
+    \coordinate (B) at (-1,-1);
+    \coordinate (C) at (4,-1);
+    \coordinate (D) at (6,1);
+    \coordinate (S) at (2.5,4.5);
+    \coordinate (O) at ($(A)!0.5!(C)$);
+    \coordinate (M) at ($(S)!0.5!(B)$);
+    \coordinate (N) at ($(S)!0.5!(C)$);
+    \coordinate (K) at ($(S)!1/3!(D)$);
+    \coordinate (G) at ($(D)!2/3!(O)$);
+
+    \draw (S) -- (B) -- (C) -- (D) -- (S) -- (C) (M) -- (N);
+    \draw[dashed] (S) -- (A) -- (B) (A) -- (D) (A) -- (C) (B) -- (D) (S) -- (O) (K) -- (G) (M) -- (K);
+
+    \node[above] at (S) {$S$};
+    \node[left] at (A) {$A$};
+    \node[below left] at (B) {$B$};
+    \node[below right] at (C) {$C$};
+    \node[right] at (D) {$D$};
+    \node[below] at (O) {$O$};
+    \node[left] at (M) {$M$};
+    \node[right] at (N) {$N$};
+    \node[above right] at (K) {$K$};
+    \node[below] at (G) {$G$};
+    \fill (O) circle (1.2pt) (M) circle (1.2pt) (N) circle (1.2pt) (K) circle (1.2pt) (G) circle (1.2pt);
+\end{tikzpicture}
+\end{center}
+\begin{enumerate}[a)]
+    \item Xét tam giác $SBC$, có $M, N$ lần lượt là trung điểm của $SB, SC$ nên $MN$ là đường trung bình của $\triangle SBC$.\\
+    Suy ra $MN \parallel BC$.\\
+    Mặt khác, tứ giác $ABCD$ là hình bình hành nên $AD \parallel BC$.\\
+    Từ đó suy ra $MN \parallel AD$.
+    \item Trong mặt phẳng $(ABCD)$, gọi $O$ là giao điểm của $AC$ và $BD$, do đó $DO$ là đường trung tuyến của $\triangle ACD$.\\
+    Vì $G$ là trọng tâm tam giác $ACD$ nên $G \in DO$ và $\dfrac{DG}{DO} = \dfrac{2}{3}$.\\
+    Theo giả thiết, điểm $K \in SD$ thỏa mãn $KD = 2KS \Rightarrow \dfrac{DK}{DS} = \dfrac{2}{3}$.\\
+    Xét trong tam giác $SDO$, ta có:
+    \[
+    \dfrac{DG}{DO} = \dfrac{DK}{DS} = \dfrac{2}{3}.
+    \]
+    Theo định lí Thalès đảo, suy ra $KG \parallel SO$.\\
+    Mà $SO \subset (SAC)$ và $KG \not\subset (SAC)$, suy ra $KG \parallel (SAC)$.
+\end{enumerate}
+}
+\end{ex}
+
+\begin{ex}%[1D2H1-3]%[1D2V2-7]
+\hfill
+\begin{enumerate}[a)]
+    \item Cho dãy số $(u_n)$ xác định bởi $\heva{&u_1 = 2 \\ &u_{n+1} = 3u_n - 1}$. Tìm số hạng thứ $3$ của dãy số.
+    \item Một kĩ sư thiết kế xếp $670$ viên gạch trang trí trên một bức tường. Hàng trên cùng (hàng 1) dùng $5$ viên gạch, kể từ hàng thứ $2$ trở xuống, mỗi hàng dùng nhiều hơn hàng liền trước $3$ viên gạch. Hỏi bức tường đó được xếp bao nhiêu hàng gạch?
+\end{enumerate}
+\loigiai{
+\begin{enumerate}[a)]
+    \item Ta có:
+    \begin{align*}
+        u_2 &= 3u_1 - 1 = 3 \cdot 2 - 1 = 5, \\
+        u_3 &= 3u_2 - 1 = 3 \cdot 5 - 1 = 14.
+    \end{align*}
+    Vậy số hạng thứ $3$ của dãy số là $14$.
+    \item Gọi $u_n$ là số viên gạch ở hàng thứ $n$ ($n \in \mathbb{N}^*$).\\
+    Theo bài ra, số viên gạch ở các hàng lập thành một cấp số cộng $(u_n)$ có số hạng đầu $u_1 = 5$ và công sai $d = 3$.\\
+    Tổng số viên gạch của $n$ hàng là $S_n = 670$.\\
+    Áp dụng công thức tính tổng $n$ số hạng đầu của cấp số cộng:
+    \[
+    S_n = \dfrac{n}{2}[2u_1 + (n - 1)d] = 670
+    \]
+    \[
+    \Leftrightarrow \dfrac{n}{2}[2 \cdot 5 + 3(n - 1)] = 670 \Leftrightarrow n(3n + 7) = 1340 \Leftrightarrow 3n^2 + 7n - 1340 = 0.
+    \]
+    Giải phương trình bậc hai trên, ta có:
+    \[
+    \Delta = 7^2 - 4 \cdot 3 \cdot (-1340) = 49 + 16080 = 16129 = 127^2.
+    \]
+    Suy ra $\hoac{&n = \dfrac{-7 + 127}{6} = 20 \text{ (thỏa mãn)} \\ &n = \dfrac{-7 - 127}{6} = -\dfrac{67}{3} \text{ (loại vì } n \in \mathbb{N}^*).}$ \\
+    Vậy bức tường đó được xếp $20$ hàng gạch.
+\end{enumerate}
+}
+\end{ex}
+
+\begin{ex}%[1D3V3-6]
+Tại một xưởng sản xuất bột đá thạch anh, giá bán (tính theo nghìn đồng) của $x$ (kg) bột đá thạch anh được tính theo công thức sau:
+\[
+P(x) = \heva{&5x &&\text{khi } 0 < x \le 600 \\ &4{,}5x + m &&\text{khi } x > 600} \quad (m \text{ là hằng số}).
+\]
+Biết hàm số $\mathrm{P}(x)$ liên tục trên khoảng $(0; +\infty)$. Tính số tiền khi bán $800\text{ (kg)}$ bột đá thạch anh.
+\loigiai{
+Hàm số $\mathrm{P}(x)$ liên tục trên các khoảng $(0; 600)$ và $(600; +\infty)$.\\
+Để hàm số $\mathrm{P}(x)$ liên tục trên khoảng $(0; +\infty)$ thì $\mathrm{P}(x)$ phải liên tục tại điểm $x = 600$, tức là:
+\[
+\lim\limits_{x \to 600^+} P(x) = \lim\limits_{x \to 600^-} P(x) = P(600).
+\]
+Ta có:
+\begin{itemize}
+    \item $\mathrm{P}(600) = 5 \cdot 600 = 3000$.
+    \item $\lim\limits_{x \to 600^-} \mathrm{P}(x) = \lim\limits_{x \to 600^-} (5x) = 5 \cdot 600 = 3000$.
+    \item $\lim\limits_{x \to 600^+} \mathrm{P}(x) = \lim\limits_{x \to 600^+} (4{,}5x + m) = 4{,}5 \cdot 600 + m = 2700 + m$.
+\end{itemize}
+Do đó:
+\[
+2700 + m = 3000 \Leftrightarrow m = 300.
+\]
+Khi bán $x = 800\text{ kg}$ bột đá thạch anh ($x > 600$), số tiền thu được là:
+\[
+P(800) = 4{,}5 \cdot 800 + 300 = 3600 + 300 = 3900\text{ (nghìn đồng)} = 3\,900\,000\text{ đồng}.
+\]
+}
+\end{ex}
