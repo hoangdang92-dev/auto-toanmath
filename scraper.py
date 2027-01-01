@@ -7,10 +7,9 @@ import re
 import smtplib
 import time
 import unicodedata
-import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.message import EmailMessage
-from urllib.parse import urljoin, urlparse, parse_qs
+from urllib.parse import parse_qs, unquote, urljoin, urlparse
 
 import requests
 from bs4 import BeautifulSoup
@@ -20,12 +19,32 @@ from urllib3.util.retry import Retry
 # ================= CẤU HÌNH =================
 BASE_SITE = "https://toanmath.com"
 HOME_URL = f"{BASE_SITE}/"
-RSS_URL = f"{BASE_SITE}/feed"
 GEMINI_API_BASE = "https://generativelanguage.googleapis.com"
 VN_TZ = timezone(timedelta(hours=7))
 
-INCLUDE_KEYWORDS = ["đề"]
-EXCLUDE_KEYWORDS = ["bộ đề", "đề cương", "chuyên đề", "tuyển tập", "tổng hợp"]
+POST_URL_RE = re.compile(r"^https://toanmath\.com/\d{4}/\d{2}/[^\"'#?]+\.html$")
+INCLUDE_KEYWORDS = [
+    "đề kiểm tra",
+    "đề thi",
+    "đề khảo sát",
+    "đề kscl",
+    "đề cuối học kì",
+    "đề cuối học kỳ",
+    "đề cuối kì",
+    "đề cuối kỳ",
+    "đề giữa học kì",
+    "đề giữa học kỳ",
+    "đề giữa kì",
+    "đề giữa kỳ",
+    "đề học kì",
+    "đề học kỳ",
+    "đề minh họa",
+    "đề tham khảo",
+    "đề học sinh giỏi",
+    "đề hsg",
+]
+EXCLUDE_KEYWORDS = ["bộ đề", "đề cương", "chuyên đề", "tuyển tập", "tổng hợp", "giáo án", "lý thuyết"]
+MULTI_EXAM_RE = re.compile(r"^\s*\d+\s+đề\b", re.IGNORECASE)
 MAX_FILES_PER_RUN = 3
 MAX_RETRIES_PER_POST = 3
 INLINE_PDF_LIMIT_BYTES = 10 * 1024 * 1024  # >10MB chuyển sang Gemini File API
@@ -227,37 +246,13 @@ def update_index_markdown(processed):
 
 # ================= QUÉT BÀI & TẢI PDF =================
 def match_exam_title(title):
-    title_lower = title.lower()
+    title_lower = title.lower().strip()
+    if MULTI_EXAM_RE.search(title_lower):
+        return False
     return (
         any(kw in title_lower for kw in INCLUDE_KEYWORDS)
         and not any(kw in title_lower for kw in EXCLUDE_KEYWORDS)
     )
-
-
-def fetch_posts_from_rss(session):
-    posts = []
-    seen = set()
-    print(f"Đang quét RSS feed: {RSS_URL}", flush=True)
-    resp = session.get(RSS_URL, timeout=30)
-    if resp.status_code != 200:
-        print(f"  -> RSS trả về HTTP {resp.status_code}, chuyển sang quét HTML.", flush=True)
-        return []
-
-    root = ET.fromstring(resp.content)
-    for item in root.findall(".//item"):
-        title_el = item.find("title")
-        link_el = item.find("link")
-        if title_el is None or link_el is None:
-            continue
-        title = (title_el.text or "").strip()
-        link = (link_el.text or "").strip()
-        if not link.startswith(f"{BASE_SITE}/") or link in seen or len(title) < 15:
-            continue
-        seen.add(link)
-        if match_exam_title(title):
-            print(f"  - [RSS] Khớp bộ lọc: {title}", flush=True)
-            posts.append({"title": title, "link": link})
-    return posts
 
 
 def fetch_posts_from_homepage(session):
@@ -267,44 +262,37 @@ def fetch_posts_from_homepage(session):
     resp.raise_for_status()
 
     soup = BeautifulSoup(resp.text, "html.parser")
-    anchors = soup.select("article h2 a, article h3 a, .entry-title a, .post-title a, main h2 a, main h3 a")
-    if not anchors:
-        anchors = soup.find_all("a", href=True)
-
     posts = []
+    all_titles = []
     seen = set()
-    skip_parts = ("/category/", "/tag/", "/page/", "#", "/author/", "/wp-", "/feed")
 
-    for a in anchors:
-        href = a.get("href", "").strip()
-        if not href:
-            continue
-        href = urljoin(HOME_URL, href)
-        if not href.startswith(f"{BASE_SITE}/"):
-            continue
-        if any(part in href for part in skip_parts):
-            continue
-        if href.rstrip("/") == BASE_SITE:
+    # toanmath.com dùng cấu trúc URL bài viết ổn định: /YYYY/MM/<slug>.html
+    for a in soup.find_all("a", href=True):
+        href = urljoin(HOME_URL, a["href"].strip()).split("#", 1)[0]
+        if not POST_URL_RE.match(href):
             continue
 
         title = a.get_text(" ", strip=True) or (a.get("title") or "").strip()
         if len(title) < 15 or href in seen:
             continue
         seen.add(href)
+        all_titles.append(title)
 
         if match_exam_title(title):
-            print(f"  - [HTML] Khớp bộ lọc: {title}", flush=True)
+            print(f"  - Khớp bộ lọc: {title}", flush=True)
             posts.append({"title": title, "link": href})
+
+    print(f"Tổng số bài viết tìm thấy trên trang chủ: {len(all_titles)} | Khớp bộ lọc: {len(posts)}", flush=True)
+    if not posts and all_titles:
+        print("  -> Một số tiêu đề mẫu chưa khớp bộ lọc:", flush=True)
+        for sample in all_titles[:5]:
+            print(f"     * {sample}", flush=True)
     return posts
 
 
 def get_recent_exam_posts(session):
-    try:
-        posts = fetch_posts_from_rss(session)
-        if posts:
-            return posts
-    except Exception as e:
-        print(f"  -> Lỗi đọc RSS ({e}), chuyển sang quét HTML.", flush=True)
+    # Lưu ý: https://toanmath.com/feed hiện chuyển hướng về HTML trang chủ (không phải RSS XML),
+    # nên quét trực tiếp trang chủ là ổn định và tiết kiệm request nhất.
     return fetch_posts_from_homepage(session)
 
 
@@ -321,6 +309,7 @@ def normalize_drive_url(href):
 
 
 def find_pdf_download_url(session, post_url):
+    time.sleep(2)  # Tránh kích hoạt giới hạn tốc độ (HTTP 429)
     resp = session.get(post_url, timeout=30)
     resp.raise_for_status()
     soup = BeautifulSoup(resp.text, "html.parser")
@@ -347,12 +336,21 @@ def find_pdf_download_url(session, post_url):
 
         if any(kw in label for kw in ("đề thi", "đề kiểm tra", "lời giải", "đáp án", "tải xuống", "download", "tải về")):
             score += 20
-        if any(kw in href_lower for kw in ("de-thi", "de-kiem-tra", "de-khao-sat", "dap-an", "loi-giai")):
+        if any(kw in href_lower for kw in ("de-thi", "de-kiem-tra", "de-khao-sat", "dap-an", "loi-giai", "toanmath-pdf")):
             score += 10
         if any(kw in label or kw in href_lower for kw in ("ma-tran", "ma trận", "dac-ta", "đặc tả", "ban-dac-ta")):
             score -= 30
 
         candidates.append((score, href, label.strip()))
+
+    # Dự phòng: lấy URL PDF từ khung nhúng wonderplugin-pdf-embed (iframe src=...&file=...)
+    if not candidates:
+        for iframe in container.find_all("iframe", src=True):
+            qs = parse_qs(urlparse(iframe["src"]).query)
+            for val in qs.get("file", []):
+                embedded_url = unquote(val).strip()
+                if ".pdf" in embedded_url.lower():
+                    candidates.append((40, urljoin(post_url, embedded_url), "iframe-embed"))
 
     if not candidates:
         return None
