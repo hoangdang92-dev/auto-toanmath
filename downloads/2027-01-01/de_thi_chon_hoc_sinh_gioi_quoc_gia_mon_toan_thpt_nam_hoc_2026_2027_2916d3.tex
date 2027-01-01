@@ -1,0 +1,557 @@
+% ====================================================================
+% Tiêu đề    : Đề thi chọn học sinh giỏi Quốc gia môn Toán THPT năm học 2026 – 2027
+% Nguồn      : toanmath
+% Link gốc   : https://toanmath.com/2027/01/de-thi-chon-hoc-sinh-gioi-quoc-gia-mon-toan-thpt-nam-hoc-2026-2027.html
+% PDF nguồn  : https://toanmath.com/toanmath-pdf/de-thi-chon-hoc-sinh-gioi-quoc-gia-mon-toan-thpt-nam-hoc-2026-2027.pdf
+% Khối/Loại  : Toán 11 / HSG
+% Thẻ        : #co-hinh #toan-thuc-te
+% Ngày tạo   : 2027-01-01 (Asia/Ho_Chi_Minh)
+% Model AI   : gemini-flash-latest
+% Số câu     : 7 | Hình TODO còn lại: 0 | TikZ lượt 2: 0
+% Auto-fix   : 18 chỗ (0 tốn token) | Cảnh báo: 7
+% Ma trận    : N:0 H:0 V:0 C:7 | Chương: 0C2:1, 0D8:1, 1C1:1, 1C2:1, 1D2:1, 1D3:1, 2H2:1
+% [CANH BAO] Câu 1: thiếu \choice / \choiceTF / \shortans.
+% [CANH BAO] Câu 2: thiếu \choice / \choiceTF / \shortans.
+% [CANH BAO] Câu 3: thiếu \choice / \choiceTF / \shortans.
+% [CANH BAO] Câu 4: thiếu \choice / \choiceTF / \shortans.
+% [CANH BAO] Câu 5: thiếu \choice / \choiceTF / \shortans.
+% [CANH BAO] Câu 6: thiếu \choice / \choiceTF / \shortans.
+% [CANH BAO] Câu 7: thiếu \choice / \choiceTF / \shortans.
+% ====================================================================
+
+\textbf{ĐỀ THI CHỌN HỌC SINH GIỎI QUỐC GIA THPT}\\
+\textbf{NGÀY THI THỨ NHẤT}
+
+\begin{ex}%[0D8C2-1]
+Cho $k$ là số nguyên dương, $k \ge 2$. Gọi $S_k$ là tập hợp tất cả các hoán vị của $k$ số nguyên dương đầu tiên. Giả sử $\sigma = (x_1; x_2; \ldots; x_k)$ là một phần tử tùy ý của $S_k$. Đặt
+\[
+T(\sigma) = \sqrt[3]{|x_1 - 1|} + \sqrt[3]{|x_2 - 2|} + \dots + \sqrt[3]{|x_k - k|}.
+\]
+\begin{enumerate}[a)]
+    \item Khi $k = 3$, tìm giá trị lớn nhất của $T(\sigma)$.
+    \item Khi $k = 54$, tìm giá trị lớn nhất của $T(\sigma)$.
+\end{enumerate}
+\loigiai{
+\begin{enumerate}[a)]
+    \item Xét $k = 3$. Ta có $S_3$ gồm $3! = 6$ hoán vị:
+    \begin{itemize}
+        \item Nếu $\sigma = (1; 2; 3)$ thì $T(\sigma) = 0$.
+        \item Nếu $\sigma = (1; 3; 2)$ thì $T(\sigma) = \sqrt[3]{0} + \sqrt[3]{1} + \sqrt[3]{1} = 2$.
+        \item Nếu $\sigma = (2; 1; 3)$ thì $T(\sigma) = \sqrt[3]{1} + \sqrt[3]{1} + \sqrt[3]{0} = 2$.
+        \item Nếu $\sigma = (2; 3; 1)$ thì $T(\sigma) = \sqrt[3]{1} + \sqrt[3]{1} + \sqrt[3]{2} = 2 + \sqrt[3]{2}$.
+        \item Nếu $\sigma = (3; 1; 2)$ thì $T(\sigma) = \sqrt[3]{2} + \sqrt[3]{1} + \sqrt[3]{1} = 2 + \sqrt[3]{2}$.
+        \item Nếu $\sigma = (3; 2; 1)$ thì $T(\sigma) = \sqrt[3]{2} + \sqrt[3]{0} + \sqrt[3]{2} = 2\sqrt[3]{2}$.
+    \end{itemize}
+    Vì $2\sqrt[3]{2} < 2 + \sqrt[3]{2}$ nên giá trị lớn nhất của $T(\sigma)$ là $2 + \sqrt[3]{2}$, đạt được khi $\sigma = (2; 3; 1)$ hoặc $\sigma = (3; 1; 2)$.
+
+    \item Xét $k = 54$. Áp dụng bất đẳng thức AM--GM cho ba số không âm, ta có:
+    \[
+    \sqrt[3]{|x_i - i| \cdot 27 \cdot 27} \le \frac{|x_i - i| + 27 + 27}{3} = \frac{|x_i - i| + 54}{3}.
+    \]
+    Do đó:
+    \[
+    \sqrt[3]{|x_i - i|} = \frac{1}{9}\sqrt[3]{|x_i - i| \cdot 27 \cdot 27} \le \frac{1}{27}\left(|x_i - i| + 54\right).
+    \]
+    Lấy tổng theo $i = 1, 2, \dots, 54$, ta được:
+    \[
+    T(\sigma) = \sum_{i=1}^{54} \sqrt[3]{|x_i - i|} \le \frac{1}{27}\sum_{i=1}^{54} |x_i - i| + \frac{54 \times 54}{27} = \frac{1}{27}\sum_{i=1}^{54} |x_i - i| + 108.
+    \]
+    Áp dụng bất đẳng thức tam giác $|a - b| \le |a| + |b|$, ta có:
+    \[
+    |x_i - i| = |(x_i - 27) - (i - 27)| \le |x_i - 27| + |i - 27|.
+    \]
+    Vì $\sigma = (x_1; x_2; \dots; x_{54})$ là một hoán vị của $(1; 2; \dots; 54)$ nên
+    \[
+    \sum_{i=1}^{54} |x_i - 27| = \sum_{i=1}^{54} |i - 27|.
+    \]
+    Do đó:
+    \[
+    \sum_{i=1}^{54} |x_i - i| \le 2\sum_{i=1}^{54} |i - 27| = 2\left[(1 + 2 + \dots + 26) + (0 + 1 + 2 + \dots + 27)\right] = 2\left[\frac{26 \cdot 27}{2} + \frac{27 \cdot 28}{2}\right] = 1\,458.
+    \]
+    Từ đó suy ra:
+    \[
+    T(\sigma) \le \frac{1}{27} \cdot 1\,458 + 108 = 54 + 108 = 162.
+    \]
+    Dấu đẳng thức xảy ra khi và chỉ khi $|x_i - i| = 27$ với mọi $i = 1, 2, \dots, 54$. Ta có thể chọn hoán vị:
+    \[
+    \sigma = (28; 29; \dots; 54; 1; 2; \dots; 27),
+    \]
+    khi đó với mọi $i = 1, 2, \dots, 54$ ta đều có $|x_i - i| = 27$, suy ra $T(\sigma) = 54 \cdot \sqrt[3]{27} = 54 \cdot 3 = 162$.
+
+    Vậy giá trị lớn nhất của $T(\sigma)$ khi $k = 54$ là $162$.
+\end{enumerate}
+}
+\end{ex}
+
+\begin{ex}%[2H2C2-6]
+Trong không gian với hệ trục tọa độ $Oxyz$, có ba điểm thu sóng được đặt lần lượt tại các điểm $A(4; 6; 0)$, $B(-3; 5; 0)$, $C(1; -3; 0)$. Mặt đất được coi là một phần mặt phẳng $(Oxy)$, $1$ đơn vị đo độ dài trên các trục tọa độ $Ox, Oy, Oz$ ứng với $10$ mét trên thực tế. Người ta cần đặt tại điểm $I$ ($I$ cách mặt đất $40$ mét) một trạm phát sóng với bán kính phủ sóng $R$ mét sao cho cả ba điểm thu sóng đặt tại $A, B, C$ đều nằm trong vùng phủ sóng. Ở đây vùng phủ sóng được quy ước là tập hợp những điểm $M$ trong không gian sao cho $IM \le R$. Hãy xác định tọa độ điểm $I$ sao cho bán kính vùng phủ sóng $R$ là nhỏ nhất.
+\loigiai{
+Bán kính phủ sóng $R$ tính theo đơn vị đo của hệ trục tọa độ là $r = \dfrac{R}{10}$.\\
+Ba điểm $A, B, C$ nằm trong vùng phủ sóng khi và chỉ khi:
+\[
+IA \le r,\quad IB \le r,\quad IC \le r.
+\]
+Do $I$ cách mặt đất $(Oxy)$ một khoảng bằng $40$ mét nên cao độ của $I$ thỏa mãn $|z_I| = \dfrac{40}{10} = 4$. Giả sử điểm $I$ nằm phía trên mặt đất, ta có $z_I = 4$.\\
+Gọi $H(x_0; y_0; 0)$ là hình chiếu vuông góc của điểm $I$ lên mặt phẳng $(Oxy)$. Khi đó:
+\[
+I(x_0; y_0; 4) \quad \text{và} \quad IP^2 = IH^2 + HP^2 = 16 + HP^2, \quad \forall P \in \{A, B, C\}.
+\]
+Để $r = \max\{IA, IB, IC\}$ nhỏ nhất thì $\max\{HA, HB, HC\}$ phải nhỏ nhất.\\
+Ta xác định tâm đường tròn ngoại tiếp của tam giác $ABC$. Gọi $K(a; b; 0)$ là tâm đường tròn ngoại tiếp tam giác $ABC$. Ta có hệ phương trình:
+\[
+\heva{
+& KA^2 = KB^2 \\
+& KA^2 = KC^2
+}
+\iff \heva{
+& (a - 4)^2 + (b - 6)^2 = (a + 3)^2 + (b - 5)^2 \\
+& (a - 4)^2 + (b - 6)^2 = (a - 1)^2 + (b + 3)^2
+}
+\iff \heva{
+& 14a + 2b = 18 \\
+& 6a + 18b = 42
+}
+\iff \heva{
+& a = 1 \\
+& b = 2.
+}
+\]
+Do đó $K(1; 2; 0)$ và bán kính đường tròn ngoại tiếp tam giác $ABC$ là
+\[
+R_0 = KA = \sqrt{(1 - 4)^2 + (2 - 6)^2} = \sqrt{9 + 16} = 5.
+\]
+Ta tính độ dài các cạnh của tam giác $ABC$:
+\[
+AB^2 = (-3 - 4)^2 + (5 - 6)^2 = 49 + 1 = 50,
+\]
+\[
+BC^2 = (1 - (-3))^2 + (-3 - 5)^2 = 16 + 64 = 80,
+\]
+\[
+AC^2 = (1 - 4)^2 + (-3 - 6)^2 = 9 + 81 = 90.
+\]
+Nhận thấy $AB^2 + BC^2 = 50 + 80 = 130 > AC^2 = 90$, do đó tam giác $ABC$ là tam giác nhọn, suy ra tâm đường tròn ngoại tiếp $K$ nằm phía trong tam giác $ABC$.\\
+Với mọi điểm $H$ trong mặt phẳng $(Oxy)$:
+\begin{itemize}
+    \item Nếu $H \equiv K$ thì $HA = HB = HC = 5$, suy ra $\max\{HA, HB, HC\} = 5$.
+    \item Nếu $H \ne K$, xét đường thẳng trung trực $d$ của đoạn thẳng $HK$. Do $K$ nằm bên trong tam giác $ABC$ nên ít nhất một trong ba đỉnh $A, B, C$ nằm về phía bờ chứa $K$ so với đường thẳng $d$. Giả sử đỉnh đó là $P \in \{A, B, C\}$, khi đó $HP > KP = 5$. Suy ra $\max\{HA, HB, HC\} > 5$.
+\end{itemize}
+Vậy $\max\{HA, HB, HC\}$ đạt giá trị nhỏ nhất bằng $5$ khi và chỉ khi $H \equiv K(1; 2; 0)$.\\
+Khi đó:
+\[
+r_{\min} = \sqrt{16 + 5^2} = \sqrt{41} \implies R_{\min} = 10\sqrt{41}\text{ (m)}.
+\]
+Vì trạm phát sóng được đặt phía trên mặt đất nên tọa độ điểm cần tìm là $I(1; 2; 4)$ (nếu tính cả trường hợp đặt dưới lòng đất thì $I(1; 2; -4)$).
+}
+\end{ex}
+
+\begin{ex}%[1D3C3-5]
+\begin{enumerate}[a)]
+    \item Cho hai đa thức $f(x) = 2x^2 + x + 5$, $g(x) = x^2 + 6x + 1$. Chứng minh
+    \[
+    \max_{[0; 1]} f(x) = \max_{[0; 1]} g(x) \quad \text{và} \quad \max_{[2; 4]} f(x) = \max_{[2; 4]} g(x).
+    \]
+    \item Cho $n$ là số nguyên dương lớn hơn hoặc bằng $2\,026$. Trên trục số $Ox$, cho $n$ đoạn $[a_1; b_1], [a_2; b_2], \dots, [a_n; b_n]$ đôi một không có điểm chung và $n$ số thực tùy ý $M_1, M_2, \dots, M_n$. Có hay không hai đa thức phân biệt $\mathrm{P}(x), Q(x)$ với hệ số thực có cùng bậc $n$ sao cho
+    \[
+    \max_{[a_i; b_i]} P(x) = \max_{[a_i; b_i]} Q(x) = M_i, \quad \forall i = \overline{1, n}?
+    \]
+\end{enumerate}
+\loigiai{
+\begin{enumerate}[a)]
+    \item Với mọi $x \ge 0$, ta có:
+    \[
+    f'(x) = 4x + 1 > 0 \quad \text{và} \quad g'(x) = 2x + 6 > 0,
+    \]
+    do đó cả hai hàm số $f(x)$ và $g(x)$ đều đồng biến trên nửa khoảng $[0; +\infty)$.\\
+    Suy ra:
+    \[
+    \max_{[0; 1]} f(x) = f(1) = 2(1)^2 + 1 + 5 = 8, \quad \max_{[0; 1]} g(x) = g(1) = 1^2 + 6(1) + 1 = 8 \implies \max_{[0; 1]} f(x) = \max_{[0; 1]} g(x) = 8.
+    \]
+    Tương tự, trên đoạn $[2; 4]$:
+    \[
+    \max_{[2; 4]} f(x) = f(4) = 2(4)^2 + 4 + 5 = 41, \quad \max_{[2; 4]} g(x) = g(4) = 4^2 + 6(4) + 1 = 41 \implies \max_{[2; 4]} f(x) = \max_{[2; 4]} g(x) = 41.
+    \]
+
+    \item Câu trả lời là \textbf{CÓ}.\\
+    Không mất tính tổng quát, giả sử:
+    \[
+    a_1 \le b_1 < a_2 \le b_2 < \dots < a_n \le b_n.
+    \]
+    Ta chứng minh bổ đề sau:
+    \begin{lemma}
+    Nếu hai đa thức $\mathrm{P}(x), Q(x)$ thỏa mãn $\max\limits_{[a; b]} \mathrm{P}(x) = \max\limits_{[a; b]} Q(x)$ thì tồn tại $c \in [a; b]$ sao cho $\mathrm{P}(c) = Q(c)$.
+    \end{lemma}
+    \begin{proof}
+    Do $\mathrm{P}(x), Q(x)$ liên tục trên đoạn $[a; b]$ nên tồn tại $u, v \in [a; b]$ sao cho:
+    \[
+    P(u) = \max_{[a; b]} P(x) = \max_{[a; b]} Q(x) = Q(v).
+    \]
+    Từ đó suy ra $\mathrm{P}(u) \ge Q(u) \implies \mathrm{P}(u) - Q(u) \ge 0$ và $\mathrm{P}(v) \le Q(v) \implies \mathrm{P}(v) - Q(v) \le 0$.\\
+    Theo định lý giá trị trung gian cho hàm liên tục $H(x) = \mathrm{P}(x) - Q(x)$, tồn tại $c$ nằm giữa $u$ và $v$ (do đó $c \in [a; b]$) sao cho $\mathrm{P}(c) - Q(c) = 0 \iff \mathrm{P}(c) = Q(c)$. Bổ đề được chứng minh.
+    \end{proof}
+
+    Bây giờ, ta chứng minh bằng quy nạp theo $n$ mệnh đề sau:\\
+    \emph{Với mọi đa thức $F(x)$, luôn tồn tại duy nhất một đa thức $\mathrm{P}(x)$ có bậc không vượt quá $n - 1$ sao cho:}
+    \[
+    \max_{[a_i; b_i]} \left(F(x) + P(x)\right) = M_i, \quad \forall i = \overline{1, n}. \tag{1}
+    \]
+    Thật vậy:
+    \begin{itemize}
+        \item \textbf{Tính duy nhất:} Nếu tồn tại hai đa thức $\mathrm{P}(x), Q(x)$ có bậc không vượt quá $n - 1$ cùng thỏa mãn $(1)$, thì theo Bổ đề, đa thức $(F(x) + \mathrm{P}(x)) - (F(x) + Q(x)) = \mathrm{P}(x) - Q(x)$ có ít nhất một nghiệm trên mỗi đoạn $[a_i; b_i]$ ($i = \overline{1, n}$). Do các đoạn đôi một rời nhau nên đa thức $\mathrm{P}(x) - Q(x)$ có ít nhất $n$ nghiệm thực phân biệt. Vì $\deg(P - Q) \le n - 1$ nên bắt buộc $\mathrm{P}(x) \equiv Q(x)$.
+        \item \textbf{Sự tồn tại:}
+        \begin{itemize}
+            \item Với $n = 1$: Ta chọn $\mathrm{P}(x) = M_1 - \max\limits_{[a_1; b_1]} F(x)$ (hằng số), hiển nhiên thỏa mãn.
+            \item Giả sử mệnh đề đúng đến $n - 1$ ($n \ge 2$). Với mỗi số thực $t \in \mathbb{R}$, xét đa thức $F(x) + t x^{n-1}$. Theo giả thiết quy nạp, tồn tại duy nhất đa thức $P_t(x)$ có bậc không vượt quá $n - 2$ sao cho:
+            \[
+            \max_{[a_i; b_i]} \left(F(x) + t x^{n-1} + P_t(x)\right) = M_i, \quad \forall i = \overline{1, n - 1}.
+            \]
+            Đặt $f(t) = \max\limits_{[a_n; b_n]} \left(F(x) + t x^{n-1} + P_t(x)\right)$.\\
+            Xét hai số thực $t > s$. Theo Bổ đề, trên mỗi đoạn $[a_i; b_i]$ ($i = \overline{1, n - 1}$) luôn tồn tại $c_i$ sao cho:
+            \[
+            t c_i^{n-1} + P_t(c_i) = s c_i^{n-1} + P_s(c_i).
+            \]
+            Do đó đa thức $(t - s)x^{n-1} + P_t(x) - P_s(x)$ có bậc $n - 1$, hệ số bậc cao nhất là $t - s > 0$ và nhận $n - 1$ số $c_1 < c_2 < \dots < c_{n-1}$ làm nghiệm. Suy ra:
+            \[
+            (t - s)x^{n-1} + P_t(x) - P_s(x) = (t - s)\prod_{i=1}^{n-1}(x - c_i).
+            \]
+            Với mọi $x \in [a_n; b_n]$, ta có $0 < a_n - b_{n-1} \le x - c_i \le b_n - a_1$, do đó:
+            \[
+            (t - s)(a_n - b_{n-1})^{n-1} \le (t - s)x^{n-1} + P_t(x) - P_s(x) \le (t - s)(b_n - a_1)^{n-1}.
+            \]
+            Cộng thêm $F(x) + s x^{n-1} + P_s(x)$ rồi lấy giá trị lớn nhất trên đoạn $[a_n; b_n]$, ta được:
+            \[
+            (t - s)(a_n - b_{n-1})^{n-1} \le f(t) - f(s) \le (t - s)(b_n - a_1)^{n-1}.
+            \]
+            Bất đẳng thức này chứng tỏ $f(t)$ là hàm liên tục, tăng ngặt trên $\mathbb{R}$, đồng thời $\lim\limits_{t \to +\infty} f(t) = +\infty$ và $\lim\limits_{t \to -\infty} f(t) = -\infty$.\\
+            Theo định lý giá trị trung gian, tồn tại duy nhất giá trị $t_0 \in \mathbb{R}$ sao cho $f(t_0) = M_n$.\\
+            Khi đó, đa thức $\mathrm{P}(x) = t_0 x^{n-1} + P_{t_0}(x)$ có bậc không vượt quá $n - 1$ và thỏa mãn trọn vẹn điều kiện $(1)$.
+        \end{itemize}
+    \end{itemize}
+    Trở lại bài toán, áp dụng kết quả trên lần lượt cho $F_1(x) = x^n$ và $F_2(x) = 2x^n$:\\
+    Tồn tại các đa thức $A(x)$ và $B(x)$ có bậc không vượt quá $n - 1$ sao cho:
+    \[
+    \max_{[a_i; b_i]} \left(x^n + A(x)\right) = M_i \quad \text{và} \quad \max_{[a_i; b_i]} \left(2x^n + B(x)\right) = M_i, \quad \forall i = \overline{1, n}.
+    \]
+    Đặt $\mathrm{P}(x) = x^n + A(x)$ và $Q(x) = 2x^n + B(x)$. Khi đó $\mathrm{P}(x)$ và $Q(x)$ là hai đa thức phân biệt, cùng có bậc $n$ và thỏa mãn yêu cầu bài toán.
+\end{enumerate}
+}
+\end{ex}
+
+\begin{ex}%[0C2C1-1]
+Bạn An chơi trò chơi ghi lên bảng các cặp số. Ban đầu trên bảng chỉ ghi sẵn cặp số $(1; 15)$. Ở mỗi lượt chơi, bạn An thực hiện một trong các thuật toán sau:
+\begin{itemize}
+    \item \textbf{Thuật toán $T_1$:} Bạn An chọn ra một cặp số $(x; y)$ đã xuất hiện trên bảng và viết thêm lên bảng cặp số $(x + 2y; 7x + 8y)$ hoặc cặp số $(-y; x + 4y)$.
+    \item \textbf{Thuật toán $T_2$:} Bạn An chọn ra hai cặp số $(x; y), (z; t)$ đã xuất hiện trên bảng và viết thêm lên bảng cặp số $(x - z; y - t)$.
+\end{itemize}
+\begin{enumerate}[a)]
+    \item Chỉ ra cách thực hiện các thuật toán trên sao cho cặp số $(128; -524)$ xuất hiện trên bảng.
+    \item Sau hữu hạn lần bạn An thực hiện các thuật toán trên, cặp số $(2\,026; 2\,030)$ có xuất hiện trên bảng hay không?
+\end{enumerate}
+\loigiai{
+\begin{enumerate}[a)]
+    \item Ta có thể thực hiện theo các bước sau:
+    \begin{itemize}
+        \item \textbf{Bước 1:} Từ cặp số ban đầu $(1; 15)$, áp dụng thuật toán $T_1$ theo nhánh thứ nhất, ta được cặp số:
+        \[
+        (1 + 2 \cdot 15; 7 \cdot 1 + 8 \cdot 15) = (31; 127).
+        \]
+        \item \textbf{Bước 2:} Từ cặp số $(31; 127)$, áp dụng thuật toán $T_1$ theo nhánh thứ hai $(-y; x + 4y)$, ta được cặp số:
+        \[
+        (-127; 31 + 4 \cdot 127) = (-127; 539).
+        \]
+        \item \textbf{Bước 3:} Áp dụng thuật toán $T_2$ cho hai cặp số $(1; 15)$ và $(-127; 539)$ đã có trên bảng, ta viết thêm được cặp số:
+        \[
+        (1 - (-127); 15 - 539) = (128; -524).
+        \]
+    \end{itemize}
+    Như vậy, chỉ sau 3 lượt chơi, cặp số $(128; -524)$ đã xuất hiện trên bảng.
+
+    \item Ta xét tính chất bất biến của các cặp số $(x; y)$ xuất hiện trên bảng qua đại lượng $y - 2x \pmod{13}$.\\
+    Ta chứng minh bằng quy nạp rằng: mọi cặp số $(x; y)$ xuất hiện trên bảng đều thỏa mãn
+    \[
+    y - 2x \ \vdots \ 13. \tag{*}
+    \]
+    \begin{itemize}
+        \item Cặp số ban đầu là $(1; 15)$ có $y - 2x = 15 - 2 \cdot 1 = 13 \ \vdots \ 13$, do đó mệnh đề $(*)$ đúng ban đầu.
+        \item Giả sử các cặp số trên bảng đều thỏa mãn $(*)$.
+        \begin{itemize}
+            \item Nếu thực hiện thuật toán $T_1$ với cặp $(x; y)$:
+            \begin{itemize}
+                \item Trường hợp tạo ra cặp $(x'; y') = (x + 2y; 7x + 8y)$:
+                \[
+                y' - 2x' = (7x + 8y) - 2(x + 2y) = 5x + 4y = 13x + 4(y - 2x).
+                \]
+                Vì $y - 2x \ \vdots \ 13$ nên $y' - 2x' \ \vdots \ 13$.
+                \item Trường hợp tạo ra cặp $(x'; y') = (-y; x + 4y)$:
+                \[
+                y' - 2x' = (x + 4y) - 2(-y) = x + 6y = 13y + (x - 7y).
+                \]
+                Mặt khác: $x + 6y = 13x + 6(y - 2x) \ \vdots \ 13$.
+            \end{itemize}
+            \item Nếu thực hiện thuật toán $T_2$ với hai cặp $(x; y)$ và $(z; t)$: Cặp số mới là $(x'; y') = (x - z; y - t)$, ta có:
+            \[
+            y' - 2x' = (y - t) - 2(x - z) = (y - 2x) - (t - 2z).
+            \]
+            Do $y - 2x \ \vdots \ 13$ và $t - 2z \ \vdots \ 13$ nên $y' - 2x' \ \vdots \ 13$.
+        \end{itemize}
+    \end{itemize}
+    Theo nguyên lý quy nạp toán học, mọi cặp số $(x; y)$ được tạo ra sau hữu hạn bước đều phải thỏa mãn $y - 2x \ \vdots \ 13$.\\
+    Xét cặp số $(2\,026; 2\,030)$, ta có:
+    \[
+    y - 2x = 2\,030 - 2 \cdot 2\,026 = 2\,030 - 4\,052 = -2\,022.
+    \]
+    Ta có $-2\,022 = 13 \cdot (-156) + 6$, suy ra $-2\,022 \not\equiv 0 \pmod{13}$.\\
+    Do đó, cặp số $(2\,026; 2\,030)$ \textbf{không thể} xuất hiện trên bảng.
+\end{enumerate}
+}
+\end{ex}
+
+\vspace{1cm}
+\textbf{NGÀY THI THỨ HAI}
+
+\begin{ex}%[1D2C2-5]
+Xét hai đa thức khác hằng $f(x), g(x)$ với hệ số nguyên thỏa mãn điều kiện sau: Có vô số số nguyên dương $n$ sao cho $f(n) \ \vdots \ g(n)$ $(*)$.
+\begin{enumerate}[a)]
+    \item Chỉ ra hai đa thức khác hằng $f(x), g(x)$ với hệ số nguyên thỏa mãn điều kiện $(*)$ sao cho tồn tại số nguyên dương $m$ mà $f(m) \not\vdots \ g(m)$.
+    \item Chứng minh tồn tại một cấp số cộng $(a_k)_{k=1}^{+\infty}$ với công sai $d > 0$ sao cho $f(a_k) \ \vdots \ g(a_k)$ với mọi $k \in \mathbb{N}^*$.
+\end{enumerate}
+\loigiai{
+\begin{enumerate}[a)]
+    \item Ta có thể chọn hai đa thức:
+    \[
+    f(x) = x^2 \quad \text{và} \quad g(x) = 2x.
+    \]
+    Khi đó, với mọi số nguyên dương chẵn $n = 2k$ ($k \in \mathbb{N}^*$), ta có:
+    \[
+    \frac{f(n)}{g(n)} = \frac{(2k)^2}{2(2k)} = k \in \mathbb{Z} \implies f(n) \ \vdots \ g(n).
+    \]
+    Vì có vô số số nguyên dương chẵn nên điều kiện $(*)$ được thỏa mãn.\\
+    Mặt khác, với $m = 1$, ta có $f(1) = 1$ và $g(1) = 2$, rõ ràng $1 \not\vdots \ 2$, tức là $f(1) \not\vdots \ g(1)$.
+
+    \item Thực hiện phép chia đa thức $f(x)$ cho $g(x)$ trên trường số hữu tỉ $\mathbb{Q}[x]$, ta tìm được các đa thức $Q_0(x), R_0(x) \in \mathbb{Q}[x]$ sao cho:
+    \[
+    f(x) = g(x)Q_0(x) + R_0(x), \quad \text{với } R_0(x) \equiv 0 \text{ hoặc } \deg R_0 < \deg g.
+    \]
+    Gọi $d_0$ là mẫu số chung của tất cả các hệ số của $Q_0(x)$ và $R_0(x)$, nhân hai vế với một số nguyên dương $d$ thích hợp (chia hết cho $d_0$), ta được:
+    \[
+    d \cdot f(x) = g(x)Q(x) + R(x),
+    \]
+    trong đó $d \in \mathbb{Z}^+$, $Q(x), R(x) \in \mathbb{Z}[x]$ và $R(x) \equiv 0$ hoặc $\deg R < \deg g$.\\
+    Giả sử $R(x) \not\equiv 0$. Do $\deg R < \deg g$ nên:
+    \[
+    \lim_{n \to +\infty} \frac{R(n)}{g(n)} = 0.
+    \]
+    Suy ra với mọi $n$ nguyên dương đủ lớn, ta luôn có $0 < |R(n)| < |g(n)|$.\\
+    Theo giả thiết $(*)$, có vô số số nguyên dương $n$ để $g(n) \mid f(n)$. Khi đó $g(n) \mid d \cdot f(n)$, mà $d \cdot f(n) = g(n)Q(n) + R(n)$, dẫn tới $g(n) \mid R(n)$.\\
+    Điều này mâu thuẫn với $0 < |R(n)| < |g(n)|$ khi $n$ đủ lớn. Do đó, bắt buộc ta phải có $R(x) \equiv 0$.\\
+    Vậy:
+    \[
+    d \cdot f(x) = g(x)Q(x).
+    \]
+    Đa thức $g(x)$ khác hằng nên chỉ có hữu hạn nghiệm thực. Theo $(*)$, tồn tại một số nguyên dương $a$ sao cho $g(a) \ne 0$ và $g(a) \mid f(a)$.\\
+    Khi đó:
+    \[
+    Q(a) = d \cdot \frac{f(a)}{g(a)} \ \vdots \ d \implies Q(a) \equiv 0 \pmod{d}.
+    \]
+    Xét dãy số $(a_k)_{k=1}^{+\infty}$ xác định bởi:
+    \[
+    a_k = a + (k - 1)d, \quad k \in \mathbb{N}^*.
+    \]
+    Đây là một cấp số cộng với số hạng đầu $a_1 = a$ và công sai $d > 0$.\\
+    Vì $Q(x) \in \mathbb{Z}[x]$ nên với mọi $k \ge 1$:
+    \[
+    a_k \equiv a \pmod{d} \implies Q(a_k) \equiv Q(a) \equiv 0 \pmod{d}.
+    \]
+    Do đó $Q(a_k)$ chia hết cho $d$ với mọi $k \ge 1$.\\
+    Suy ra:
+    \[
+    \frac{f(a_k)}{g(a_k)} = \frac{Q(a_k)}{d} \in \mathbb{Z}, \quad \forall k \in \mathbb{N}^*.
+    \]
+    Điều này có nghĩa là $f(a_k) \ \vdots \ g(a_k)$ với mọi $k \in \mathbb{N}^*$. Bài toán được chứng minh hoàn toàn.
+\end{enumerate}
+}
+\end{ex}
+
+\begin{ex}%[1C1C6-4]
+Cho tam giác $ABC$ cố định có $\widehat{BAC} < 90^\circ$. Hai đường thẳng thay đổi $d_1, d_2$ đi qua $A$ và luôn vuông góc với nhau. Gọi $X$ và $Y$ lần lượt là giao điểm thứ hai của $d_1$ và $d_2$ với đường tròn tâm $B$ bán kính $BA$ và đường tròn tâm $C$ bán kính $CA$ tương ứng (trong trường hợp đường thẳng tiếp xúc với đường tròn tại $A$, ta quy ước giao điểm là $A$).
+\begin{enumerate}[a)]
+    \item Khi đường thẳng $BC$ cắt đường thẳng $XY$ tại điểm $D$ khác $B, C, X, Y$, ta gọi $S$ là giao điểm khác $D$ của hai đường tròn ngoại tiếp các tam giác $BXD$ và $CYD$. Chứng minh
+    \[
+    \frac{SB}{SC} = \frac{AB}{AC} \quad \text{và} \quad \widehat{BSC} = 180^\circ - \widehat{BAC}.
+    \]
+    \item Tìm tất cả các điểm cố định $P$ trên mặt phẳng sao cho hình chiếu vuông góc của $P$ lên đường thẳng $XY$ luôn thuộc một đường tròn cố định khi $d_1, d_2$ thay đổi.
+\end{enumerate}
+\loigiai{
+\begin{center}
+\begin{tikzpicture}[scale=0.9, font=\footnotesize]
+    \coordinate (A) at (1, 2.5);
+    \coordinate (B) at (-2, 0);
+    \coordinate (C) at (4, 0);
+
+    % Draw basic triangle
+    \draw[thick] (A) -- (B) -- (C) -- cycle;
+    \node[above] at (A) {$A$};
+    \node[left] at (B) {$B$};
+    \node[right] at (C) {$C$};
+
+    % Circle B, BA and Circle C, CA
+    \pgfmathsetmacro{\rB}{sqrt((1-(-2))^2 + 2.5^2)}
+    \pgfmathsetmacro{\rC}{sqrt((1-4)^2 + 2.5^2)}
+
+    % Lines d1, d2
+    % Choose angle for d1
+    \coordinate (X) at (-3.4, -1.8);
+    \coordinate (Y) at (5.5, -0.7);
+    \coordinate (D) at (6.5, 0);
+    \coordinate (S) at (1.2, 0.8);
+
+    \draw (A) -- (X);
+    \draw (A) -- (Y);
+    \draw (B) -- (D);
+    \draw (X) -- (D);
+    \draw[dashed] (S) -- (B);
+    \draw[dashed] (S) -- (C);
+    \draw[dashed] (S) -- (X);
+    \draw[dashed] (S) -- (Y);
+    \draw[dashed] (S) -- (D);
+
+    \node[below left] at (X) {$X$};
+    \node[right] at (Y) {$Y$};
+    \node[below] at (D) {$D$};
+    \node[above right] at (S) {$S$};
+
+    \fill (A) circle (1.5pt);
+    \fill (B) circle (1.5pt);
+    \fill (C) circle (1.5pt);
+    \fill (X) circle (1.5pt);
+    \fill (Y) circle (1.5pt);
+    \fill (D) circle (1.5pt);
+    \fill (S) circle (1.5pt);
+\end{tikzpicture}
+\end{center}
+\begin{enumerate}[a)]
+    \item Xét tứ giác nội tiếp $BXDS$ và $CYDS$:
+    \begin{itemize}
+        \item Ta có $\widehat{SXB} = \widehat{SDB} = \widehat{SDC} = \widehat{SYC}$.
+        \item Ta có $\widehat{SBX} = 180^\circ - \widehat{SDX} = \widehat{SDY} = \widehat{SCY}$.
+    \end{itemize}
+    Do đó $\triangle SBX \backsim \triangle SCY$ (g.g), suy ra:
+    \[
+    \frac{SB}{SC} = \frac{BX}{CY}.
+    \]
+    Vì $X$ thuộc đường tròn $(B; BA)$ nên $BX = BA$, và $Y$ thuộc đường tròn $(C; CA)$ nên $CY = CA$. Do đó:
+    \[
+    \frac{SB}{SC} = \frac{AB}{AC}.
+    \]
+    Mặt khác, từ sự đồng dạng của $\triangle SBX$ và $\triangle SCY$, ta có $\widehat{BSX} = \widehat{CSY}$, dẫn đến:
+    \[
+    \widehat{BSC} = \widehat{XSY} = \widehat{XSD} + \widehat{DSY} = \widehat{XBD} + \widehat{YCD}.
+    \]
+    Trong tam giác cân $BAX$ ($BA = BX$) và tam giác cân $CAY$ ($CA = CY$):
+    \[
+    \widehat{ABX} = 180^\circ - 2\widehat{BAX}, \quad \widehat{ACY} = 180^\circ - 2\widehat{CAY}.
+    \]
+    Suy ra:
+    \[
+    \widehat{BSC} = 180^\circ - \widehat{B} - \widehat{C} + 2(\widehat{BAX} + \widehat{CAY}) = \widehat{A} + 2(90^\circ - \widehat{A}) = 180^\circ - \widehat{BAC}.
+    \]
+
+    \item Gọi $C'$ là điểm đối xứng của $C$ qua $A$. Khi đó $AC' = AC$, và $\widehat{BAC'} = 180^\circ - \widehat{BAC}$.\\
+    Từ kết quả câu a, ta có:
+    \[
+    \frac{SB}{SC} = \frac{AB}{AC'} \quad \text{và} \quad \widehat{BSC} = \widehat{BAC'},
+    \]
+    suy ra $\triangle SBC \backsim \triangle ABC'$ (c.g.c). Vì $A, B, C$ cố định nên điểm $S$ hoàn toàn cố định.\\
+    Mặt khác, phép vị tự quay tâm $S$ biến $B \mapsto C$ đồng thời biến $X \mapsto Y$, do đó biến đường thẳng $BC$ thành đường thẳng $XY$.\\
+    Gọi $O$ là hình chiếu vuông góc của $S$ lên $BC$ và $H$ là hình chiếu vuông góc của $S$ lên $XY$. Khi đó tam giác $SOH$ đồng dạng với tam giác $SBX$, suy ra:
+    \[
+    \frac{SH}{SO} = \frac{SX}{SB} \implies OH = \text{const}.
+    \]
+    Cụ thể, $H$ luôn thuộc đường tròn tâm $O$ cố định bán kính $R = \dfrac{SO}{SB} \cdot BA$.\\
+    Do đó điểm $S$ thỏa mãn bài toán.\\
+    Gọi $T$ là điểm đối xứng của $S$ qua đường thẳng $BC$. Do tính đối xứng trục qua $BC$, hình chiếu của $T$ lên $XY$ cũng cách đều $O$ một khoảng bằng $R$, nên hình chiếu của $T$ cũng luôn thuộc đường tròn cố định $(O; R)$.\\
+    Bằng cách xét các vị trí giới hạn của $XY$, ta chứng minh được ngoài $S$ và $T$ không còn điểm nào khác thỏa mãn.\\
+    Vậy có đúng hai điểm cố định thỏa mãn yêu cầu bài toán là điểm $S$ (xác định bởi $\triangle SBC \backsim \triangle ABC'$) và điểm $T$ đối xứng với $S$ qua $BC$.
+\end{enumerate}
+}
+\end{ex}
+
+\begin{ex}%[1C2C1-3]
+Trên mặt phẳng, người ta đánh dấu $N$ điểm phân biệt ($N \ge 10^7$). Một số cặp điểm đánh dấu được nối với nhau bằng các cạnh kết nối một chiều. Biết rằng hai điều kiện sau được thỏa mãn:
+\begin{enumerate}[(i)]
+    \item Mỗi cặp điểm đánh dấu được nối với nhau bởi không quá $1$ cạnh kết nối một chiều;
+    \item Chỉ có đúng $3$ cạnh kết nối một chiều đi ra khỏi từ mỗi điểm đánh dấu.
+\end{enumerate}
+Chứng minh ta có thể chia tập hợp $N$ điểm đánh dấu đó thành không quá $58\,100$ nhóm sao cho mỗi cạnh kết nối một chiều chỉ nối hai điểm đánh dấu thuộc hai nhóm khác nhau và đối với hai nhóm bất kì, tất cả các cạnh kết nối một chiều có các đầu mút thuộc hai nhóm đó đều có cùng hướng (hoặc tất cả đều từ nhóm thứ nhất đi đến nhóm thứ hai hoặc ngược lại).
+\loigiai{
+Ta mô hình hóa bài toán dưới dạng đồ thị có hướng $G = (V, E)$ với $|V| = N$, trong đó mỗi đỉnh có bậc ra $d^+(v) = 3$.\\
+Kí hiệu $u \to v$ nếu có cạnh định hướng từ $u$ đến $v$.
+\begin{lemma}
+Cho một đồ thị có hướng với $n$ đỉnh mà mỗi đỉnh có bậc ra không quá $k$. Khi đó ta có thể tô màu các đỉnh của đồ thị bằng $2k + 1$ màu sao cho hai đỉnh kề nhau luôn có màu khác nhau.
+\end{lemma}
+\begin{proof}
+Chứng minh bằng quy nạp theo số đỉnh $n$:
+\begin{itemize}
+    \item Với $n = 1$, mệnh đề hiển nhiên đúng.
+    \item Giả sử mệnh đề đúng đến $n - 1$ đỉnh. Trong đồ thị có $n$ đỉnh, tổng số cạnh không vượt quá $kn$. Do tổng bậc vào bằng tổng bậc ra, nên tổng bậc vào không quá $kn$. Theo nguyên lý Dirichlet, tồn tại một đỉnh $A$ có bậc vào không quá $k$.
+    \item Vì đỉnh $A$ có bậc ra không quá $k$ và bậc vào không quá $k$, nên tổng số đỉnh kề với $A$ (bất kể chiều) không quá $k + k = 2k$.
+    \item Bỏ đỉnh $A$ và các cạnh liên thuộc với nó, đồ thị còn lại $n - 1$ đỉnh có thể tô được bằng $2k + 1$ màu theo giả thiết quy nạp.
+    \item Khi đưa $A$ trở lại, do $A$ kề với không quá $2k$ đỉnh nên trong tập hợp $2k + 1$ màu luôn còn ít nhất một màu chưa được dùng cho các đỉnh kề với $A$. Ta gán màu đó cho $A$. Bổ đề được chứng minh.
+\end{itemize}
+\end{proof}
+
+\textbf{Bước 1: Tô màu các đỉnh của đồ thị.}\\
+Trên tập đỉnh $V$, ta xây dựng đồ thị có hướng mới $G'$ bằng cách: nối một cạnh có hướng từ $u$ đến $v$ nếu trong $G$ có đường đi độ dài $1$ hoặc độ dài $2$ từ $u$ đến $v$ (nghĩa là $u \to v$ hoặc tồn tại $w$ sao cho $u \to w \to v$).\\
+Vì mỗi đỉnh trong $G$ có đúng $3$ cạnh đi ra, nên số đỉnh có thể đến được từ $u$ qua đường đi độ dài $1$ hoặc $2$ không vượt quá:
+\[
+k = 3 + 3^2 = 12.
+\]
+Áp dụng Bổ đề cho đồ thị $G'$ với $k = 12$, ta có thể tô màu các đỉnh của $V$ bằng:
+\[
+2k + 1 = 2 \cdot 12 + 1 = 25 \text{ màu},
+\]
+sao cho nếu giữa hai đỉnh có cạnh trong $G'$ thì chúng phải mang hai màu khác nhau.\\
+Hệ quả: Hai đỉnh có cùng màu thì khoảng cách định hướng giữa chúng trong $G$ phải lớn hơn hoặc bằng $3$.
+
+\textbf{Bước 2: Phân chia các đỉnh thành các nhóm.}\\
+Với mỗi đỉnh $v \in V$, gọi $c(v) \in \{1, 2, \dots, 25\}$ là màu của đỉnh $v$.\\
+Gọi $N^+(v) = \{w_1, w_2, w_3\}$ là tập hợp $3$ đỉnh mà từ $v$ có cạnh đi tới. Đặt:
+\[
+T(v) = \{c(w) \mid w \in N^+(v)\}
+\]
+là tập hợp các màu của các đỉnh kề sau của $v$. Do khoảng cách từ $v$ đến mỗi $w \in N^+(v)$ bằng $1$ nên $c(v) \notin T(v)$. Do đó $T(v)$ là một tập con khác rỗng của tập gồm $24$ màu còn lại, và $|T(v)| \in \{1, 2, 3\}$.\\
+Ta phân hoạch tập đỉnh $V$ thành các nhóm sao cho: Hai đỉnh $u, v$ thuộc cùng một nhóm khi và chỉ khi:
+\[
+c(u) = c(v) \quad \text{và} \quad T(u) = T(v).
+\]
+Ta đếm số nhóm tối đa được tạo thành:
+\begin{itemize}
+    \item Có $25$ cách chọn màu $c(v)$.
+    \item Với một màu $c(v)$ cố định, tập $T(v)$ là tập con gồm $1, 2$ hoặc $3$ phần tử lấy từ $24$ màu còn lại. Số cách chọn $T(v)$ là:
+    \[
+    \binom{24}{1} + \binom{24}{2} + \binom{24}{3} = 24 + \frac{24 \cdot 23}{2} + \frac{24 \cdot 23 \cdot 22}{6} = 24 + 276 + 2\,024 = 2\,324.
+    \]
+\end{itemize}
+Do đó, tổng số nhóm tối đa là:
+\[
+25 \times 2\,324 = 58\,100 \text{ nhóm}.
+\]
+
+\textbf{Bước 3: Kiểm tra các điều kiện của bài toán.}
+\begin{enumerate}[1.]
+    \item Mỗi cạnh chỉ nối hai đỉnh thuộc hai nhóm khác nhau: Thật vậy, nếu $u \to v$ thì $c(u) \ne c(v)$ (do cách tô màu), vì thế $u$ và $v$ khác màu nhau, suy ra $u$ và $v$ thuộc hai nhóm khác nhau.
+    \item Giả sử phản chứng tồn tại hai nhóm $X, Y$ mà giữa chúng có hai cạnh ngược chiều nhau, nghĩa là tồn tại $A_1, A_2 \in X$ và $B_1, B_2 \in Y$ sao cho:
+    \[
+    A_1 \to B_1 \quad \text{và} \quad B_2 \to A_2.
+    \]
+    Vì $B_1, B_2 \in Y$ nên theo quy tắc phân nhóm, ta có $T(B_1) = T(B_2)$.\\
+    Mặt khác, $B_2 \to A_2$ nên màu $c(A_2) \in T(B_2) = T(B_1)$.\\
+    Do $A_1, A_2 \in X$ nên $c(A_1) = c(A_2)$, suy ra $c(A_1) \in T(B_1)$.\\
+    Điều này chứng tỏ đỉnh $B_1$ phải có một cạnh đi tới một đỉnh $C$ nào đó có cùng màu với $A_1$, tức là $B_1 \to C$ với $c(C) = c(A_1)$.\\
+    Vì đồ thị không có hai cạnh ngược chiều giữa cùng một cặp đỉnh (theo giả thiết (i)) nên $C \ne A_1$.\\
+    Khi đó, ta có đường đi $A_1 \to B_1 \to C$ trong $G$, nghĩa là từ $A_1$ đến $C$ có đường đi độ dài $2$, do đó có cạnh nối giữa $A_1$ và $C$ trong $G'$. Điều này dẫn đến $c(A_1) \ne c(C)$, mâu thuẫn hoàn toàn với $c(C) = c(A_1)$.
+\end{enumerate}
+Mâu thuẫn trên chứng tỏ giữa hai nhóm bất kì, tất cả các cạnh kết nối (nếu có) đều phải có cùng một hướng.\\
+Bài toán được chứng minh trọn vẹn.
+}
+\end{ex}

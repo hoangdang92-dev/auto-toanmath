@@ -1,0 +1,54 @@
+{
+  "total_exams": 4,
+  "clean_exams": 0,
+  "clean_rate_pct": 0.0,
+  "total_questions": 7,
+  "total_todo_hinh": 0,
+  "total_auto_fixes": 18,
+  "total_refined_figures": 0,
+  "levels": {
+    "N": 0,
+    "H": 0,
+    "V": 0,
+    "C": 7,
+    "?": 0
+  },
+  "question_types": {
+    "Khác": 7
+  },
+  "grades": {
+    "Toán 11": 1
+  },
+  "exam_types": {
+    "HSG": 1
+  },
+  "tags": {
+    "#co-hinh": 1,
+    "#toan-thuc-te": 1
+  },
+  "chapters": {
+    "0C2": 1,
+    "0D8": 1,
+    "1C1": 1,
+    "1C2": 1,
+    "1D2": 1,
+    "1D3": 1,
+    "2H2": 1
+  },
+  "top_id6": {
+    "0D8C2-1": 1,
+    "2H2C2-6": 1,
+    "1D3C3-5": 1,
+    "0C2C1-1": 1,
+    "1D2C2-5": 1,
+    "1C1C6-4": 1,
+    "1C2C1-3": 1
+  },
+  "models": {
+    "gemini-flash-latest": 3,
+    "gemini-flash-lite-latest": 1
+  },
+  "by_month": {
+    "2027-01": 4
+  }
+}
