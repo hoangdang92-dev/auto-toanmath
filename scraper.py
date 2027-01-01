@@ -16,6 +16,7 @@ from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
 from analytics import atomic_write_text, save_stats_and_analytics_md
+from export_feed import build_and_save_feeds
 from pdf_figures import refine_todo_figures
 from sources import get_enabled_sources, normalize_drive_url
 from tex_tools import (
@@ -394,11 +395,12 @@ def get_available_models(session, api_key: str) -> list[str]:
     if GEMINI_MODEL_OVERRIDE:
         preferred.append(GEMINI_MODEL_OVERRIDE)
     preferred.extend([
-        "gemini-2.5-flash",
-        "gemini-2.5-pro",
         "gemini-flash-latest",
+        "gemini-flash-lite-latest",
+        "gemini-3.5-flash-lite",
+        "gemini-3.6-flash",
+        "gemini-3.8-flash",
         "gemini-pro-latest",
-        "gemini-2.0-flash",
     ])
 
     ordered = []
@@ -979,6 +981,7 @@ def main():
             save_processed(processed)
             update_index_markdown(processed)
             save_stats_and_analytics_md(processed)
+            build_and_save_feeds(processed)
 
             completed_exams.append({
                 "title": post.title,
