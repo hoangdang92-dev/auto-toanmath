@@ -4,7 +4,28 @@ on:
   schedule:
     # Chạy tự động lúc 13:00 UTC = 20:00 giờ Việt Nam mỗi ngày
     - cron: '0 13 * * *'
-  workflow_dispatch: # Cho phép bấm chạy thủ công bất cứ lúc nào
+  workflow_dispatch:
+    inputs:
+      open_pr:
+        description: 'Mở Pull Request để duyệt thay vì push thẳng main'
+        required: false
+        type: boolean
+        default: true
+      max_files:
+        description: 'Số đề tối đa mỗi lượt chạy'
+        required: false
+        type: string
+        default: '3'
+      refine_figures:
+        description: 'Bật lượt 2 render PDF vẽ lại hình TODO_HINH bằng TikZ'
+        required: false
+        type: boolean
+        default: true
+      dry_run:
+        description: 'Chỉ quét thử (không gọi Gemini, không commit)'
+        required: false
+        type: boolean
+        default: false
 
 concurrency:
   group: toanmath-auto-scrape
@@ -12,11 +33,12 @@ concurrency:
 
 permissions:
   contents: write
+  pull-requests: write
 
 jobs:
   scrape-and-convert:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 40
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -30,26 +52,138 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
+      - name: Restore partial chunk cache
+        uses: actions/cache/restore@v4
+        with:
+          path: .cache_parts
+          key: partial-chunks-${{ github.run_id }}
+          restore-keys: |
+            partial-chunks-
+
       - name: Run scraper
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
           GEMINI_MODEL: ${{ secrets.GEMINI_MODEL }}
           EMAIL_SENDER: ${{ secrets.EMAIL_SENDER }}
           EMAIL_PASSWORD: ${{ secrets.EMAIL_PASSWORD }}
           EMAIL_RECEIVER: ${{ secrets.EMAIL_RECEIVER }}
+          EXAM_SOURCES: ${{ vars.EXAM_SOURCES }}
+          MAX_FILES_PER_RUN: ${{ inputs.max_files || '3' }}
+          REFINE_FIGURES: ${{ inputs.refine_figures == false && '0' || '1' }}
+          DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
         run: python scraper.py
 
-      - name: Commit and push new .tex exams and links
+      - name: Save partial chunk cache (if any)
+        if: always() && hashFiles('.cache_parts/**') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: .cache_parts
+          key: partial-chunks-${{ github.run_id }}
+
+      - name: Build Student & Teacher PDFs for GitHub Release (when ex_test.sty is present)
+        if: ${{ !inputs.dry_run }}
+        id: build_pdfs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ ! -f run_report.json ]; then
+            echo "has_pdfs=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          COUNT=$(jq -r '.count // 0' run_report.json)
+          if [ "$COUNT" -eq 0 ]; then
+            echo "has_pdfs=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          STY_DIR=""
+          if [ -f ex_test.sty ]; then
+            STY_DIR="$PWD"
+          elif [ -f styles/ex_test.sty ]; then
+            STY_DIR="$PWD/styles"
+          fi
+          if [ -z "$STY_DIR" ]; then
+            echo "Không tìm thấy ex_test.sty trong repo -> bỏ qua bước biên dịch PDF Release."
+            echo "Để bật tự xuất 2 bản PDF (Đề & Lời giải) lên GitHub Releases, hãy đặt ex_test.sty vào thư mục gốc hoặc styles/ex_test.sty."
+            echo "has_pdfs=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq texlive-latex-base texlive-latex-extra texlive-lang-other texlive-pictures
+          mkdir -p build_pdfs
+          export TEXINPUTS="${STY_DIR}:${PWD}:"
+
+          jq -r '.new_tex_files[]' run_report.json | while read -r texfile; do
+            [ -f "$texfile" ] || continue
+            base=$(basename "$texfile" .tex)
+            echo "Biên dịch PDF cho: $texfile"
+            pdflatex -interaction=nonstopmode -halt-on-error -output-directory=build_pdfs -jobname="${base}_de" "\def\EXAMFILE{${texfile}}\def\MODE{DE}\input{main_template.tex}" || echo "WARN: Lỗi biên dịch ${base}_de.pdf"
+            pdflatex -interaction=nonstopmode -halt-on-error -output-directory=build_pdfs -jobname="${base}_loigiai" "\def\EXAMFILE{${texfile}}\def\MODE{LG}\input{main_template.tex}" || echo "WARN: Lỗi biên dịch ${base}_loigiai.pdf"
+          done
+
+          PDF_COUNT=$(find build_pdfs -maxdepth 1 -name '*.pdf' | wc -l)
+          if [ "$PDF_COUNT" -gt 0 ]; then
+            DATE_TAG="exams-$(jq -r '.date' run_report.json)"
+            if gh release view "$DATE_TAG" >/dev/null 2>&1; then
+              gh release upload "$DATE_TAG" build_pdfs/*.pdf --clobber
+            else
+              gh release create "$DATE_TAG" build_pdfs/*.pdf --title "Đề thi PDF ngày $(jq -r '.date' run_report.json)" --notes "Gồm 2 phiên bản cho mỗi đề: *_de.pdf (học sinh) và *_loigiai.pdf (giáo viên)."
+            fi
+            echo "has_pdfs=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_pdfs=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Commit changes (direct push or Pull Request)
+        if: ${{ !inputs.dry_run }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OPEN_PR: ${{ inputs.open_pr == false && 'false' || 'true' }}
+          BASE_BRANCH: ${{ github.ref_name }}
+          RUN_ID: ${{ github.run_id }}
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
           mkdir -p downloads
           [ -f processed.json ] || echo '{}' > processed.json
-          git add downloads/ processed.json
+          [ -f stats.json ] || echo '{}' > stats.json
+          git add downloads/ processed.json stats.json
+
           if git diff --staged --quiet; then
-            echo "Không có đề mới để commit."
+            echo "Không có thay đổi mới để commit."
             exit 0
           fi
-          git commit -m "Auto: Cập nhật đề thi LaTeX (.tex) và link gốc"
-          git pull --rebase origin "${GITHUB_REF_NAME}"
-          git push
+
+          PR_TITLE="Auto: Cập nhật đề thi LaTeX (.tex) và link gốc"
+          LABELS=""
+          BODY_FILE=""
+          if [ -f run_report.json ]; then
+            PR_TITLE=$(jq -r '.pr_title // "Auto: Cập nhật đề thi LaTeX"' run_report.json)
+            LABELS=$(jq -r '.labels | join(",")' run_report.json)
+            BODY_FILE=$(mktemp)
+            jq -r '.pr_body_md // ""' run_report.json > "$BODY_FILE"
+          fi
+
+          if [ "$OPEN_PR" = "true" ]; then
+            BRANCH="auto/exams-$(date -u +%Y%m%d)-${RUN_ID}"
+            git checkout -b "$BRANCH"
+            git commit -m "$PR_TITLE"
+            git push -u origin "$BRANCH"
+
+            for lbl in ready todo-hinh needs-fix; do
+              gh label create "$lbl" --force >/dev/null 2>&1 || true
+            done
+
+            if [ -n "$LABELS" ]; then
+              gh pr create --base "$BASE_BRANCH" --head "$BRANCH" --title "$PR_TITLE" --body-file "${BODY_FILE:-/dev/null}" --label "$LABELS"
+            else
+              gh pr create --base "$BASE_BRANCH" --head "$BRANCH" --title "$PR_TITLE" --body-file "${BODY_FILE:-/dev/null}"
+            fi
+          else
+            git commit -m "$PR_TITLE"
+            git pull --rebase origin "$BASE_BRANCH"
+            git push
+          fi
