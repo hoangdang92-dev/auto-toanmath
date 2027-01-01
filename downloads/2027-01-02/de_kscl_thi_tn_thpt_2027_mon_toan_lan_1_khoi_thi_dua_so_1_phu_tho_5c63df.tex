@@ -1,0 +1,594 @@
+% ====================================================================
+% Tiêu đề    : Đề KSCL thi TN THPT 2027 môn Toán lần 1 khối thi đua số 1 – Phú Thọ
+% Nguồn      : toanmath
+% Link gốc   : https://toanmath.com/2026/12/de-kscl-thi-tn-thpt-2027-mon-toan-lan-1-khoi-thi-dua-so-1-phu-tho.html
+% PDF nguồn  : https://toanmath.com/toanmath-pdf/de-kscl-thi-tn-thpt-2027-mon-toan-lan-1-khoi-thi-dua-so-1-phu-tho.pdf
+% Khối/Loại  : Toán 12 / THPT / KSCL
+% Thẻ        : #co-bbt #co-hinh #toan-thuc-te
+% Ngày tạo   : 2027-01-02 (Asia/Ho_Chi_Minh)
+% Model AI   : gemini-flash-latest
+% Số câu     : 22 | Hình TODO còn lại: 0 | TikZ lượt 2: 0
+% Auto-fix   : 0 chỗ (0 tốn token) | Cảnh báo: 0
+% Ma trận    : N:12 H:1 V:9 C:0 | Chương: 0D0:2, 0D2:2, 0D8:1, 1D1:1, 1D2:1, 1D5:1, 1D6:1, 1D9:1, 1H4:1, 1H8:1, 2D1:6, 2H2:4
+% ====================================================================
+
+\textbf{PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. Thí sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi thí sinh chỉ chọn một phương án.}
+
+\begin{ex}%[1D1N4-2]
+Tập xác định của hàm số $y = \cot x$ là
+\choice
+{$\mathbb{R} \setminus \left\{\dfrac{\pi}{2} + k\pi, k \in \mathbb{Z}\right\}$}
+{\True $\mathbb{R} \setminus \{k\pi, k \in \mathbb{Z}\}$}
+{$\mathbb{R} \setminus \{k2\pi, k \in \mathbb{Z}\}$}
+{$\mathbb{R} \setminus \left\{\dfrac{\pi}{2} + k2\pi, k \in \mathbb{Z}\right\}$}
+\loigiai{
+Hàm số $y = \cot x$ xác định khi $\sin x \neq 0 \Leftrightarrow x \neq k\pi$ ($k \in \mathbb{Z}$).\\
+Vậy tập xác định của hàm số là $\mathbb{R} \setminus \{k\pi, k \in \mathbb{Z}\}$.
+}
+\end{ex}
+
+\begin{ex}%[1D5N2-3]
+Khảo sát thời gian xem điện thoại trong một ngày của một số học sinh khối 11 thu được mẫu số liệu ghép nhóm sau:
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|}
+\hline
+Thời gian (phút) & $[0; 20)$ & $[20; 40)$ & $[40; 60)$ & $[60; 80)$ & $[80; 100)$ \\
+\hline
+Số học sinh & $5$ & $9$ & $12$ & $10$ & $6$ \\
+\hline
+\end{tabular}
+\end{center}
+Tứ phân vị thứ nhất của mẫu số liệu trên thuộc nhóm nào sau đây?
+\choice
+{\True $[20; 40)$}
+{$[60; 80)$}
+{$[40; 60)$}
+{$[0; 20)$}
+\loigiai{
+Cỡ mẫu là $n = 5 + 9 + 12 + 10 + 6 = 42$, suy ra $\dfrac{n}{4} = 10{,}5$.\\
+Ta có $5 < 10{,}5 < 5 + 9 = 14$ nên tứ phân vị thứ nhất thuộc nhóm $[20; 40)$.
+}
+\end{ex}
+
+\begin{ex}%[2D1N3-1]
+Cho hàm số $y = f(x)$ liên tục và có bảng biến thiên trên đoạn $[-1; 3]$ như sau:
+\begin{center}
+\begin{tikzpicture}
+\tkzTabInit[nocadre=false,lgt=1.2,espcl=2.5]{$x$/0.8,$f'(x)$/0.8,$f(x)$/1.8}{$-1$,$0$,$2$,$3$}
+\tkzTabLine{,+,$0$,-,$0$,+,}
+\tkzTabVar{-/$0$,+/$5$,-/$1$,+/$4$}
+\end{tikzpicture}
+\end{center}
+Giá trị nhỏ nhất của hàm số đã cho trên đoạn $[-1; 3]$ bằng
+\choice
+{$5$}
+{\True $0$}
+{$1$}
+{$4$}
+\loigiai{
+Từ bảng biến thiên, ta có $\min\limits_{[-1; 3]} f(x) = f(-1) = 0$.
+}
+\end{ex}
+
+\begin{ex}%[1D2N3-2]
+Cho cấp số nhân $(u_n)$ với $u_3 = 2$; $u_4 = 6$. Công bội của cấp số nhân đã cho là
+\choice
+{\True $3$}
+{$\dfrac{1}{3}$}
+{$-4$}
+{$4$}
+\loigiai{
+Công bội của cấp số nhân là $q = \dfrac{u_4}{u_3} = \dfrac{6}{2} = 3$.
+}
+\end{ex}
+
+\begin{ex}%[2D1N1-2]
+Cho hàm số $y = ax^3 + bx^2 + cx + d$ ($a \neq 0$) có đồ thị như hình vẽ:
+\begin{center}
+\begin{tikzpicture}[>=stealth,scale=0.8]
+\draw[->] (-2.5,0) -- (2.5,0) node[below] {$x$};
+\draw[->] (0,-3) -- (0,3) node[right] {$y$};
+\draw (0,0) node[below left] {$O$};
+\draw[dashed] (-1,0) node[below] {$-1$} -- (-1,-2) -- (0,-2) node[right] {$-2$};
+\draw[dashed] (1,0) node[below] {$1$} -- (1,2) -- (0,2) node[left] {$2$};
+\draw[thick,smooth,samples=100,domain=-1.7:1.7] plot(\x,{-(\x)^3 + 3*\x});
+\end{tikzpicture}
+\end{center}
+Hàm số đã cho nghịch biến trên khoảng nào dưới đây?
+\choice
+{\True $(1; +\infty)$}
+{$(-1; 1)$}
+{$(-\infty; 1)$}
+{$(-\infty; 0)$}
+\loigiai{
+Từ đồ thị, hàm số nghịch biến trên các khoảng $(-\infty; -1)$ và $(1; +\infty)$.\\
+Do đó hàm số nghịch biến trên khoảng $(1; +\infty)$.
+}
+\end{ex}
+
+\begin{ex}%[2H2N2-2]
+Trong không gian $Oxyz$, cho hai điểm $A(1; -1; 2)$, $B(-1; 5; -4)$. Trung điểm $M$ của đoạn $AB$ có tọa độ là
+\choice
+{$(-2; 6; -6)$}
+{$(0; 4; -2)$}
+{$(-1; 3; -3)$}
+{\True $(0; 2; -1)$}
+\loigiai{
+Tọa độ trung điểm $M$ của đoạn $AB$ là
+\[
+M\left(\dfrac{1 + (-1)}{2}; \dfrac{-1 + 5}{2}; \dfrac{2 + (-4)}{2}\right) = (0; 2; -1).
+\]
+}
+\end{ex}
+
+\begin{ex}%[1H4N3-2]
+Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang, đáy lớn $AB$. Gọi $M$, $N$ lần lượt là trung điểm của $AD$, $SA$. Mặt phẳng nào dưới đây song song với đường thẳng $MN$?
+\begin{center}
+\begin{tikzpicture}[scale=0.8]
+\coordinate (A) at (0,0);
+\coordinate (B) at (6,0);
+\coordinate (D) at (1,-1.5);
+\coordinate (C) at (4,-1.5);
+\coordinate (S) at (2.5,3.5);
+\coordinate (M) at ($(A)!0.5!(D)$);
+\coordinate (N) at ($(S)!0.5!(A)$);
+
+\draw[thick] (S) -- (A) -- (D) -- (C) -- (B) -- (S);
+\draw[thick] (S) -- (D);
+\draw[thick] (S) -- (C);
+\draw[thick] (M) -- (N);
+\draw[dashed] (A) -- (B);
+\draw[dashed] (A) -- (C);
+\draw[dashed] (B) -- (D);
+
+\node[above] at (S) {$S$};
+\node[left] at (A) {$A$};
+\node[right] at (B) {$B$};
+\node[below] at (C) {$C$};
+\node[below left] at (D) {$D$};
+\node[left] at (M) {$M$};
+\node[above left] at (N) {$N$};
+\end{tikzpicture}
+\end{center}
+\choice
+{$(SAD)$}
+{$(SAC)$}
+{$(SBC)$}
+{\True $(SBD)$}
+\loigiai{
+Vì $M$, $N$ lần lượt là trung điểm của $AD$, $SA$ nên $MN$ là đường trung bình của tam giác $SAD$, suy ra $MN \parallel SD$.\\
+Mà $SD \subset (SBD)$ và $MN \not\subset (SBD)$ nên $MN \parallel (SBD)$.
+}
+\end{ex}
+
+\begin{ex}%[2H2N1-2]
+Cho hình hộp $ABCD.A'B'C'D'$.
+\begin{center}
+\begin{tikzpicture}[scale=0.7]
+\coordinate (B) at (0,3);
+\coordinate (A) at (1.5,4.5);
+\coordinate (D) at (5.5,4.5);
+\coordinate (C) at (4,3);
+\coordinate (B') at (1,0);
+\coordinate (A') at (2.5,1.5);
+\coordinate (D') at (6.5,1.5);
+\coordinate (C') at (5,0);
+
+\draw[thick] (B) -- (A) -- (D) -- (C) -- cycle;
+\draw[thick] (B') -- (C') -- (D');
+\draw[dashed] (B') -- (A') -- (D');
+\draw[thick] (B) -- (B');
+\draw[dashed] (A) -- (A');
+\draw[thick] (C) -- (C');
+\draw[thick] (D) -- (D');
+
+\node[above] at (A) {$A$};
+\node[left] at (B) {$B$};
+\node[below right] at (C) {$C$};
+\node[above] at (D) {$D$};
+\node[above right] at (A') {$A'$};
+\node[below left] at (B') {$B'$};
+\node[below] at (C') {$C'$};
+\node[right] at (D') {$D'$};
+\end{tikzpicture}
+\end{center}
+Tổng $\vec{B'A'} + \vec{B'C'} + \vec{B'B}$ bằng
+\choice
+{$\vec{B'D'}$}
+{\True $\vec{B'D}$}
+{$\vec{DB'}$}
+{$\vec{BD'}$}
+\loigiai{
+Áp dụng quy tắc hình hộp cho hình hộp $ABCD.A'B'C'D'$ với đỉnh $B'$, ta có
+\[
+\vec{B'A'} + \vec{B'C'} + \vec{B'B} = \vec{B'D}.
+\]
+}
+\end{ex}
+
+\begin{ex}%[1D6N4-3]
+Tập nghiệm của bất phương trình $\log_{\frac{1}{2}}(x - 3) \le 1$ là
+\choice
+{$\left(\dfrac{7}{2}; +\infty\right)$}
+{\True $\left[\dfrac{7}{2}; +\infty\right)$}
+{$(-\infty; \log_2 7)$}
+{$\left(-\infty; \dfrac{7}{2}\right)$}
+\loigiai{
+Điều kiện: $x - 3 > 0 \Leftrightarrow x > 3$.\\
+Vì $0 < \dfrac{1}{2} < 1$ nên
+\[
+\log_{\frac{1}{2}}(x - 3) \le 1 \Leftrightarrow x - 3 \ge \left(\dfrac{1}{2}\right)^1 \Leftrightarrow x \ge \dfrac{7}{2} \text{ (thỏa mãn điều kiện)}.
+\]
+Vậy tập nghiệm của bất phương trình là $\left[\dfrac{7}{2}; +\infty\right)$.
+}
+\end{ex}
+
+\begin{ex}%[2D1N4-1]
+Tiệm cận đứng của đồ thị hàm số $y = \dfrac{2x + 1}{x + 1}$ có phương trình là
+\choice
+{$y = 2$}
+{\True $x = -1$}
+{$x = 1$}
+{$y = -1$}
+\loigiai{
+Ta có $\lim\limits_{x \to -1^+} \dfrac{2x + 1}{x + 1} = -\infty$ nên đồ thị hàm số có tiệm cận đứng là đường thẳng $x = -1$.
+}
+\end{ex}
+
+\begin{ex}%[1D9N1-3]
+Cho $A$ và $B$ là hai biến cố độc lập với nhau, $\mathrm{P}(A) = 0{,}4$; $\mathrm{P}(B) = 0{,}3$. Khi đó $\mathrm{P}(AB)$ bằng
+\choice
+{$0{,}58$}
+{$0{,}7$}
+{\True $0{,}12$}
+{$0{,}1$}
+\loigiai{
+Vì $A$ và $B$ là hai biến cố độc lập nên
+\[
+\mathrm{P}(AB) = \mathrm{P}(A) \cdot \mathrm{P}(B) = 0{,}4 \cdot 0{,}3 = 0{,}12.
+\]
+}
+\end{ex}
+
+\begin{ex}%[0D2N2-1]
+Cặp số nào sau đây là một nghiệm của hệ bất phương trình $\heva{x + y + 3 > 0 \\ -x + 2y - 3 < 0}$?
+\choice
+{\True $(1; 0)$}
+{$(-5; 0)$}
+{$(0; -5)$}
+{$(-2; -3)$}
+\loigiai{
+Thay $x = 1, y = 0$ vào hệ, ta được
+\[
+\heva{1 + 0 + 3 = 4 > 0 \\ -1 + 2 \cdot 0 - 3 = -4 < 0} \quad \text{(đúng)}.
+\]
+Các cặp số $(-5; 0)$, $(0; -5)$, $(-2; -3)$ đều cho $x + y + 3 < 0$ nên không thỏa mãn.\\
+Vậy $(1; 0)$ là một nghiệm của hệ bất phương trình đã cho.
+}
+\end{ex}
+
+\textbf{PHẦN II. Câu trắc nghiệm đúng sai. Thí sinh trả lời từ câu 1 đến câu 4. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai.}
+
+\begin{ex}%[0D0V2-7]
+Một tủ bảo mật thông minh trong phòng thí nghiệm được cài đặt mật mã bằng bảng phím gồm 9 nút mang các số tự nhiên khác nhau từ $1$ đến $9$. Để mở tủ cần bấm liên tiếp 3 nút khác nhau sao cho 3 số theo thứ tự đã bấm tạo thành một dãy số tăng và có tổng bằng $15$. Nếu bấm sai 3 lần liên tiếp tủ sẽ tự động khóa lại. Bác An chỉ nhớ chi tiết 3 nút tạo thành một dãy số tăng. Bác An bắt đầu bấm ngẫu nhiên từng dãy số tăng (không lặp lại các dãy đã thử). Khi đó:
+\choiceTF
+{\True Xác suất để bác An mở được tủ ở lần thứ nhất là $\dfrac{2}{21}$}
+{Có $504$ dãy số tăng gồm 3 số phân biệt chọn từ tập $\{1; 2; \ldots; 9\}$}
+{\True Nếu bấm liên tiếp 3 nút ghi số $1; 6; 8$ thì tủ bảo mật được mở}
+{\True Xác suất để bác An mở được tủ là $\dfrac{6246}{23821}$}
+\loigiai{
+\begin{itemchoice}
+\itemch Đúng. Mỗi cách chọn 3 số khác nhau từ 9 số cho đúng một dãy số tăng nên số dãy số tăng gồm 3 số là $\mathrm{C}_9^3 = 84$.\\
+Các bộ 3 số tăng có tổng bằng 15 là: $(1; 5; 9)$, $(1; 6; 8)$, $(2; 4; 9)$, $(2; 5; 8)$, $(2; 6; 7)$, $(3; 4; 8)$, $(3; 5; 7)$, $(4; 5; 6)$. Có tất cả 8 dãy thỏa mãn.\\
+Xác suất mở được tủ ở lần thứ nhất là $\dfrac{8}{84} = \dfrac{2}{21}$.
+\itemch Sai. Số dãy số tăng gồm 3 số phân biệt chọn từ tập $\{1; 2; \ldots; 9\}$ là $\mathrm{C}_9^3 = 84$.
+\itemch Đúng. Ta có $1 < 6 < 8$ và $1 + 6 + 8 = 15$ nên dãy $1; 6; 8$ là một mã mở được tủ.
+\itemch Đúng. Bác An được thử tối đa 3 lần. Số cách chọn ngẫu nhiên thứ tự 3 dãy tăng để thử là $84 \cdot 83 \cdot 82$.\\
+Số dãy sai là $84 - 8 = 76$. Số cách thử sai cả 3 lần là $76 \cdot 75 \cdot 74$.\\
+Xác suất để bác An không mở được tủ là $\dfrac{76 \cdot 75 \cdot 74}{84 \cdot 83 \cdot 82} = \dfrac{17575}{23821}$.\\
+Vậy xác suất để mở được tủ là $1 - \dfrac{17575}{23821} = \dfrac{6246}{23821}$.
+\end{itemchoice}
+}
+\end{ex}
+
+\begin{ex}%[2D1H2-2]
+Cho hàm số $f(x) = ax^3 + bx^2 + cx + d$ ($a \neq 0$) có bảng biến thiên như sau:
+\begin{center}
+\begin{tikzpicture}
+\tkzTabInit[nocadre=false,lgt=1.2,espcl=2.5]{$x$/0.8,$f'(x)$/0.8,$f(x)$/1.8}{$-\infty$,$-2$,$2$,$+\infty$}
+\tkzTabLine{,+,$0$,-,$0$,+,}
+\tkzTabVar{-/$-\infty$,+/$1$,-/$-3$,+/$+\infty$}
+\end{tikzpicture}
+\end{center}
+\choiceTF
+{\True Hàm số nghịch biến trên khoảng $(-2; 2)$}
+{Điểm cực tiểu của đồ thị hàm số là $x = 2$}
+{\True Đồ thị hàm số có tâm đối xứng là $I(0; -1)$}
+{$12a + c - d = 4b$}
+\loigiai{
+\begin{itemchoice}
+\itemch Đúng. Từ bảng biến thiên, $f'(x) < 0$ trên $(-2; 2)$ nên hàm số nghịch biến trên khoảng $(-2; 2)$.
+\itemch Sai. Điểm cực tiểu của đồ thị hàm số là $(2; -3)$, còn $x = 2$ là điểm cực tiểu của hàm số.
+\itemch Đúng. Hai điểm cực trị của đồ thị hàm số là $(-2; 1)$ và $(2; -3)$. Tâm đối xứng của đồ thị hàm số bậc ba là trung điểm của đoạn nối hai điểm cực trị, có tọa độ $\left(\dfrac{-2 + 2}{2}; \dfrac{1 + (-3)}{2}\right) = (0; -1)$.
+\itemch Sai. Ta có $f'(x) = 3ax^2 + 2bx + c$.\\
+Vì $f'(-2) = 0$ nên $12a - 4b + c = 0 \Leftrightarrow 12a + c = 4b$.\\
+Mặt khác, đồ thị đi qua tâm đối xứng $I(0; -1)$ nên $f(0) = d = -1$.\\
+Suy ra $12a + c - d = 4b - (-1) = 4b + 1 \neq 4b$.
+\end{itemchoice}
+}
+\end{ex}
+
+\begin{ex}%[2D1V2-7]
+Một bệnh nhân được truyền một loại thuốc kháng sinh vào tĩnh mạch. Sau khi kết thúc truyền, nồng độ thuốc kháng sinh trong huyết tương (tính bằng $\mu$g/mL) sau $t$ giờ (h) ($t \ge 0$) được xác định bởi công thức $C(t) = 10te^{-0{,}25t}$.
+\choiceTF
+{Trong $5$ giờ đầu tiên sau khi kết thúc truyền, nồng độ thuốc trong huyết tương luôn tăng}
+{\True Tốc độ thay đổi nồng độ thuốc trong huyết tương tại thời điểm $t = 8$ giờ là $-10\mathrm{e}^{-2}\ \mu\text{g/mL/h}$}
+{\True Nồng độ thuốc kháng sinh trong huyết tương đạt cực đại bằng $14{,}72\ \mu\text{g/mL}$ (làm tròn kết quả đến hàng phần trăm)}
+{\True Biết rằng loại thuốc kháng sinh này có tác dụng diệt khuẩn tối ưu khi nồng độ trong huyết tương từ $10\ \mu\text{g/mL}$ trở lên. Tổng thời gian thuốc duy trì tác dụng diệt khuẩn tối ưu là một khoảng thời gian dài hơn $7{,}1$ giờ}
+\loigiai{
+Ta có $C'(t) = 10\mathrm{e}^{-0{,}25t} - 2{,}5t\mathrm{e}^{-0{,}25t} = 2{,}5\mathrm{e}^{-0{,}25t}(4 - t)$.\\
+$C'(t) = 0 \Leftrightarrow t = 4$.\\
+$C'(t) > 0$ khi $0 \le t < 4$ và $C'(t) < 0$ khi $t > 4$.
+\begin{itemchoice}
+\itemch Sai. Nồng độ thuốc chỉ tăng trong $4$ giờ đầu, sau đó giảm khi $t > 4$.
+\itemch Đúng. Tốc độ thay đổi nồng độ thuốc tại $t = 8$ là
+\[
+C'(8) = 2{,}5\mathrm{e}^{-0{,}25 \cdot 8}(4 - 8) = -10\mathrm{e}^{-2}\ \mu\text{g/mL/h}.
+\]
+\itemch Đúng. Nồng độ thuốc đạt cực đại tại $t = 4$ và
+\[
+C(4) = 10 \cdot 4 \cdot \mathrm{e}^{-0{,}25 \cdot 4} = 40\mathrm{e}^{-1} \approx 14{,}72\ \mu\text{g/mL}.
+\]
+\itemch Đúng. Xét phương trình $C(t) \ge 10 \Leftrightarrow 10t\mathrm{e}^{-0{,}25t} \ge 10 \Leftrightarrow t\mathrm{e}^{-0{,}25t} \ge 1$.\\
+Phương trình $t\mathrm{e}^{-0{,}25t} = 1$ có hai nghiệm $t_1 \approx 1{,}4296$ và $t_2 \approx 8{,}6132$.\\
+Vậy khoảng thời gian thuốc duy trì tác dụng diệt khuẩn tối ưu là $t_2 - t_1 \approx 8{,}6132 - 1{,}4296 = 7{,}1836\text{ giờ} > 7{,}1\text{ giờ}$.
+\end{itemchoice}
+}
+\end{ex}
+
+\begin{ex}%[2H2V2-2]
+Trong không gian $Oxyz$, cho hình hộp $ABCD.A'B'C'D'$ có $A(0; 0; 0)$, $B(3; 0; 0)$, $D(0; 3; 0)$, $D'(0; 3; -3)$. Xét tính đúng, sai của các mệnh đề sau:
+\choiceTF
+{Chu vi tam giác $AA'D'$ bằng $6 + 3\sqrt{3}$}
+{\True $|\vec{AC'} - 2\vec{AD'}| = 3\sqrt{3}$}
+{\True Đỉnh $A'$ có tọa độ $A'(0; 0; -3)$}
+{Gọi điểm $M(x; y; z)$ thuộc mặt phẳng $(Oyz)$ sao cho $MA^2 - MD^2 + MB^2$ đạt giá trị nhỏ nhất. Khi đó $x + 2y + z = 6$}
+\loigiai{
+\begin{itemchoice}
+\itemch Sai. Ta có $\vec{DD'} = (0; 0; -3) \Rightarrow \vec{AA'} = \vec{DD'} = (0; 0; -3) \Rightarrow A'(0; 0; -3)$.\\
+$AA' = 3$, $A'D' = AD = 3$, $AD' = \sqrt{0^2 + 3^2 + (-3)^2} = 3\sqrt{2}$.\\
+Chu vi tam giác $AA'D'$ là $AA' + A'D' + AD' = 3 + 3 + 3\sqrt{2} = 6 + 3\sqrt{2} \neq 6 + 3\sqrt{3}$.
+\itemch Đúng. $\vec{AB} = (3; 0; 0)$, $\vec{AD'} = (0; 3; -3)$.\\
+Vì $ABCD.A'B'C'D'$ là hình hộp nên $\vec{AC'} = \vec{AB} + \vec{AD} + \vec{AA'} = \vec{AB} + \vec{AD'} = (3; 3; -3)$.\\
+Suy ra $\vec{AC'} - 2\vec{AD'} = (3; 3; -3) - (0; 6; -6) = (3; -3; 3)$.\\
+Do đó $|\vec{AC'} - 2\vec{AD'}| = \sqrt{3^2 + (-3)^2 + 3^2} = 3\sqrt{3}$.
+\itemch Đúng. $\vec{AA'} = \vec{DD'} = (0; 0; -3)$ mà $A(0; 0; 0)$ nên $A'(0; 0; -3)$.
+\itemch Sai. Vì $M \in (Oyz)$ nên $M(0; y; z)$.\\
+$MA^2 = y^2 + z^2$, $MD^2 = (y - 3)^2 + z^2$, $MB^2 = 3^2 + y^2 + z^2 = 9 + y^2 + z^2$.\\
+Biểu thức $T = MA^2 - MD^2 + MB^2 = y^2 + z^2 + 6y = (y + 3)^2 + z^2 - 9 \ge -9$.\\
+Đẳng thức xảy ra khi $y = -3, z = 0 \Rightarrow M(0; -3; 0)$.\\
+Khi đó $x + 2y + z = 0 + 2(-3) + 0 = -6 \neq 6$.
+\end{itemchoice}
+}
+\end{ex}
+
+\textbf{PHẦN III. Câu trắc nghiệm trả lời ngắn. Thí sinh trả lời từ câu 1 đến câu 6.}
+
+\begin{ex}%[0D8V1-3]
+Cho một bảng ô vuông kích thước $12 \times 12$ được tạo bởi $144$ hình vuông nhỏ có cạnh bằng $1\text{ cm}$. Đếm số hình chữ nhật có diện tích bằng $24\text{ cm}^2$ được tạo bởi các hình vuông nhỏ liền kề trong bảng ô vuông đã cho.
+\shortans{248}
+\loigiai{
+Hình chữ nhật có diện tích $24\text{ cm}^2$ với kích thước các cạnh là số nguyên không vượt quá 12 có các kích thước $(a \times b)$ là $2 \times 12$, $3 \times 8$, $4 \times 6$.\\
+Một hình chữ nhật kích thước $a \times b$ có thể đặt theo hai hướng:
+\begin{itemize}
+    \item Chiều ngang $a$, chiều dọc $b$: có $(13 - a)(13 - b)$ hình.
+    \item Chiều ngang $b$, chiều dọc $a$: có $(13 - b)(13 - a)$ hình.
+\end{itemize}
+Tổng số hình chữ nhật cho mỗi cặp kích thước là $2(13 - a)(13 - b)$.
+\begin{itemize}
+    \item Kích thước $\{2; 12\}$: có $2(13 - 2)(13 - 12) = 2 \cdot 11 \cdot 1 = 22$ hình.
+    \item Kích thước $\{3; 8\}$: có $2(13 - 3)(13 - 8) = 2 \cdot 10 \cdot 5 = 100$ hình.
+    \item Kích thước $\{4; 6\}$: có $2(13 - 4)(13 - 6) = 2 \cdot 9 \cdot 7 = 126$ hình.
+\end{itemize}
+Vậy có tất cả $22 + 100 + 126 = 248$ hình chữ nhật.
+}
+\end{ex}
+
+\begin{ex}%[2D1V3-6]
+Trong một nhà máy, người ta cần sản xuất $20\,000$ sản phẩm. Nhà máy sở hữu $50$ máy gia công CNC, mỗi máy có thể hoàn thành $40$ sản phẩm trong một giờ. Chi phí khởi động và thiết lập ban đầu cho mỗi máy là $400$ nghìn đồng (chỉ tính một lần cho mỗi máy được kích hoạt). Khi hệ thống máy hoạt động, toàn bộ xưởng cần một đội kỹ sư giám sát vận hành với tổng mức lương $500$ nghìn đồng/giờ. Để tổng chi phí sản xuất (bao gồm chi phí thiết lập máy và tiền lương giám sát) là thấp nhất, nhà máy nên kích hoạt bao nhiêu máy gia công chạy đồng thời?
+\shortans{25}
+\loigiai{
+Gọi $x$ là số máy được kích hoạt ($x \in \mathbb{N}^*, 1 \le x \le 50$).\\
+Chi phí thiết lập $x$ máy là $400x$ (nghìn đồng).\\
+Thời gian để $x$ máy sản xuất xong $20\,000$ sản phẩm là $\dfrac{20\,000}{40x} = \dfrac{500}{x}$ (giờ).\\
+Tiền lương trả cho đội ngũ kỹ sư giám sát là $500 \cdot \dfrac{500}{x} = \dfrac{250\,000}{x}$ (nghìn đồng).\\
+Tổng chi phí là $T(x) = 400x + \dfrac{250\,000}{x}$ (nghìn đồng).\\
+Áp dụng bất đẳng thức Cauchy cho hai số dương $400x$ và $\dfrac{250\,000}{x}$:
+\[
+T(x) \ge 2\sqrt{400x \cdot \dfrac{250\,000}{x}} = 2\sqrt{100\,000\,000} = 20\,000.
+\]
+Dấu bằng xảy ra khi $400x = \dfrac{250\,000}{x} \Leftrightarrow x^2 = 625 \Leftrightarrow x = 25$ (thỏa mãn).\\
+Vậy nhà máy nên kích hoạt $25$ máy.
+}
+\end{ex}
+
+\begin{ex}%[0D0V2-6]
+Một đa giác đều có $24$ đỉnh. Người ta chọn ngẫu nhiên $12$ đỉnh để sơn màu xanh, $12$ đỉnh còn lại sơn màu đỏ. Gọi $X$ là tập hợp tất cả các đa giác đều có các đỉnh là đỉnh của đa giác đều ban đầu (kể cả đa giác đều 24 đỉnh đó). Chọn ngẫu nhiên một đa giác từ $X$. Gọi $p$ là xác suất để đa giác được chọn có tất cả các đỉnh cùng màu. Tính $1000p$ (kết quả làm tròn đến hàng đơn vị).
+\shortans{98}
+\loigiai{
+Một đa giác đều có các đỉnh thuộc 24 đỉnh của đa giác đều ban đầu phải có số đỉnh $k$ là ước của $24$ và $k \ge 3$, suy ra $k \in \{3; 4; 6; 8; 12; 24\}$.\\
+Với mỗi giá trị $k$, số đa giác đều có $k$ đỉnh là $\dfrac{24}{k}$.\\
+Tổng số đa giác đều trong tập $X$ là
+\[
+|X| = \dfrac{24}{3} + \dfrac{24}{4} + \dfrac{24}{6} + \dfrac{24}{8} + \dfrac{24}{12} + \dfrac{24}{24} = 8 + 6 + 4 + 3 + 2 + 1 = 24.
+\]
+Số cách chọn 12 đỉnh để sơn màu xanh trong số 24 đỉnh là $\mathrm{C}_{24}^{12}$.\\
+Số phần tử của không gian mẫu cho phép thử là $n(\Omega) = 24 \cdot \mathrm{C}_{24}^{12}$.\\
+Xét biến cố đa giác đều chọn được có các đỉnh cùng màu:
+\begin{itemize}
+    \item Đa giác đều 24 đỉnh không thể có tất cả các đỉnh cùng màu vì có 12 đỉnh xanh và 12 đỉnh đỏ.
+    \item Với mỗi đa giác đều có $k$ đỉnh ($k \in \{3; 4; 6; 8; 12\}$):
+    \begin{itemize}
+        \item Số cách sơn để $k$ đỉnh này toàn màu xanh là $\mathrm{C}_{24 - k}^{12 - k}$.
+        \item Số cách sơn để $k$ đỉnh này toàn màu đỏ là $\mathrm{C}_{24 - k}^{12}$. Vì $\mathrm{C}_{24 - k}^{12 - k} = \mathrm{C}_{24 - k}^{12}$ nên số cách sơn để đa giác này đơn sắc là $2\mathrm{C}_{24 - k}^{12 - k}$.
+    \end{itemize}
+\end{itemize}
+Tổng số kết quả thuận lợi là
+\[
+N = 2 \left(8 \cdot \mathrm{C}_{21}^9 + 6 \cdot \mathrm{C}_{20}^8 + 4 \cdot \mathrm{C}_{18}^6 + 3 \cdot \mathrm{C}_{16}^4 + 2 \cdot \mathrm{C}_{12}^0\right) = 6\,373\,956.
+\]
+Xác suất cần tìm là
+\[
+p = \dfrac{6\,373\,956}{24 \cdot \mathrm{C}_{24}^{12}} = \dfrac{531\,163}{5\,408\,312} \approx 0{,}098212.
+\]
+Do đó $1000p \approx 98$.
+}
+\end{ex}
+
+\begin{ex}%[2H2V2-6]
+Trong một buổi diễn tập cứu hộ trên biển, hai thiết bị bay không người lái (drone) được điều khiển trong không gian. Chọn hệ trục tọa độ $Oxyz$ với gốc $O$ tại trạm điều khiển trên mặt biển, đơn vị trên mỗi trục là mét (m). Tại thời điểm ban đầu, drone thứ nhất xuất phát từ vị trí $A(50; 0; 15)$, bay theo hướng của vectơ $\vec{u}_1 = (0; 1; 0)$ với tốc độ không đổi là $6\text{ m/s}$. Cùng lúc đó, drone thứ hai xuất phát từ vị trí $B(0; 80; 25)$, bay theo hướng của vectơ $\vec{u}_2 = (4; -3; 0)$ với tốc độ không đổi là $10\text{ m/s}$. Giả sử hai drone giữ nguyên hướng và tốc độ bay như trên. Khoảng cách ngắn nhất giữa hai drone là bao nhiêu mét (làm tròn đến hàng phần chục)?
+\shortans{10,4}
+\loigiai{
+Vectơ chỉ phương của drone thứ nhất có độ dài $|\vec{u}_1| = 1$, do đó vận tốc của drone thứ nhất là $\vec{v}_1 = 6\vec{u}_1 = (0; 6; 0)$.\\
+Vị trí của drone thứ nhất tại thời điểm $t$ ($t \ge 0$) là
+\[
+M(t) = A + t\vec{v}_1 = (50; 6t; 15).
+\]
+Vectơ $\vec{u}_2$ có độ dài $|\vec{u}_2| = \sqrt{4^2 + (-3)^2 + 0^2} = 5$, do đó vận tốc của drone thứ hai là $\vec{v}_2 = 10 \cdot \dfrac{\vec{u}_2}{|\vec{u}_2|} = (8; -6; 0)$.\\
+Vị trí của drone thứ hai tại thời điểm $t$ là
+\[
+N(t) = B + t\vec{v}_2 = (8t; 80 - 6t; 25).
+\]
+Vectơ $\vec{MN} = (8t - 50; 80 - 12t; 10)$.\\
+Bình phương khoảng cách giữa hai drone là
+\[
+f(t) = MN^2 = (8t - 50)^2 + (80 - 12t)^2 + 10^2 = 208t^2 - 2720t + 9000.
+\]
+Tam thức bậc hai $f(t)$ đạt giá trị nhỏ nhất tại $t = \dfrac{2720}{2 \cdot 208} = \dfrac{85}{13} > 0$.\\
+Giá trị nhỏ nhất của $f(t)$ là
+\[
+f\left(\dfrac{85}{13}\right) = \dfrac{1400}{13}.
+\]
+Khoảng cách ngắn nhất giữa hai drone là
+\[
+d_{\min} = \sqrt{\dfrac{1400}{13}} \approx 10{,}4\text{ m}.
+\]
+}
+\end{ex}
+
+\begin{ex}%[1H8V5-4]
+Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình vuông cạnh bằng $2$, cạnh bên $SA$ vuông góc với mặt đáy $(ABCD)$ và $SC = 2\sqrt{5}$. Gọi $M$, $N$ lần lượt là trung điểm của $SA$ và $BC$. Khoảng cách giữa hai đường thẳng $BD$ và $MN$ bằng bao nhiêu (không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần trăm)?
+\shortans{0,45}
+\loigiai{
+\begin{center}
+\begin{tikzpicture}[scale=0.9]
+\coordinate (A) at (0,0);
+\coordinate (B) at (-1.5,-1.8);
+\coordinate (D) at (4,0);
+\coordinate (C) at ($(B)+(D)-(A)$);
+\coordinate (S) at (0,4);
+\coordinate (M) at ($(S)!0.5!(A)$);
+\coordinate (N) at ($(B)!0.5!(C)$);
+\coordinate (P) at ($(C)!0.5!(D)$);
+\coordinate (O) at ($(A)!0.5!(C)$);
+\coordinate (K) at ($(A)!0.75!(C)$);
+\coordinate (H) at ($(M)!0.6!(K)$);
+
+\draw[thick] (S) -- (B) -- (C) -- (D) -- (S);
+\draw[thick] (S) -- (C);
+\draw[thick] (M) -- (N);
+\draw[dashed] (S) -- (A) -- (B) -- (D) -- cycle;
+\draw[dashed] (A) -- (D);
+\draw[dashed] (A) -- (C);
+\draw[dashed] (N) -- (P) -- (M) -- cycle;
+\draw[dashed] (M) -- (K) -- (A) -- (H);
+
+\node[above] at (S) {$S$};
+\node[left] at (A) {$A$};
+\node[below left] at (B) {$B$};
+\node[below] at (C) {$C$};
+\node[right] at (D) {$D$};
+\node[left] at (M) {$M$};
+\node[below] at (N) {$N$};
+\node[right] at (P) {$P$};
+\node[below] at (O) {$O$};
+\node[below right] at (K) {$K$};
+\node[above right] at (H) {$H$};
+\end{tikzpicture}
+\end{center}
+Gọi $P$ là trung điểm của $CD$. Khi đó $NP$ là đường trung bình của tam giác $BCD$ nên $NP \parallel BD$.\\
+Suy ra $BD \parallel (MNP)$, do đó
+\[
+\mathrm{d}(BD, MN) = \mathrm{d}(BD, (MNP)) = \mathrm{d}(O, (MNP)), \text{ với } O = AC \cap BD.
+\]
+Gọi $K = AC \cap NP$. Tam giác $BCO$ có $N$ là trung điểm $BC$ và $NK \parallel BO$ nên $K$ là trung điểm $OC$.\\
+Suy ra $OK = \dfrac{1}{4}AC$ và $AK = \dfrac{3}{4}AC \Rightarrow \dfrac{OK}{AK} = \dfrac{1}{3}$.\\
+Đường thẳng $AO$ cắt mặt phẳng $(MNP)$ tại $K$ nên
+\[
+\mathrm{d}(O, (MNP)) = \dfrac{OK}{AK} \cdot \mathrm{d}(A, (MNP)) = \dfrac{1}{3}\mathrm{d}(A, (MNP)).
+\]
+Ta có $AC = \sqrt{2^2 + 2^2} = 2\sqrt{2} \Rightarrow AK = \dfrac{3}{4} \cdot 2\sqrt{2} = \dfrac{3\sqrt{2}}{2}$.\\
+Tam giác $SAC$ vuông tại $A$ nên $SA = \sqrt{SC^2 - AC^2} = \sqrt{(2\sqrt{5})^2 - (2\sqrt{2})^2} = \sqrt{20 - 8} = 2\sqrt{3}$.\\
+Do $M$ là trung điểm của $SA$ nên $AM = \sqrt{3}$.\\
+Vì $BD \perp AC$ và $BD \perp SA$ nên $BD \perp (SAC) \Rightarrow NP \perp (SAC)$.\\
+Mà $NP \subset (MNP) \Rightarrow (MNP) \perp (SAC)$ theo giao tuyến $MK$.\\
+Hạ $AH \perp MK$ tại $H \Rightarrow AH \perp (MNP) \Rightarrow \mathrm{d}(A, (MNP)) = AH$.\\
+Tam giác $AMK$ vuông tại $A$ có đường cao $AH$:
+\[
+\dfrac{1}{AH^2} = \dfrac{1}{AM^2} + \dfrac{1}{AK^2} = \dfrac{1}{3} + \dfrac{1}{\left(\dfrac{3\sqrt{2}}{2}\right)^2} = \dfrac{1}{3} + \dfrac{2}{9} = \dfrac{5}{9} \Rightarrow AH = \dfrac{3\sqrt{5}}{5}.
+\]
+Vậy khoảng cách cần tìm là
+\[
+\mathrm{d}(BD, MN) = \dfrac{1}{3}AH = \dfrac{\sqrt{5}}{5} \approx 0{,}45.
+\]
+}
+\end{ex}
+
+\begin{ex}%[0D2V2-3]
+Một xưởng mộc mỹ nghệ thủ công có quỹ thời gian máy chạy tối đa là $200\text{ giờ/tuần}$ và nguồn cung cấp gỗ tối đa là $156\text{ dm}^3/\text{tuần}$ để sản xuất hai mẫu tượng gỗ: mẫu Rồng (loại I) và mẫu Phượng (loại II). Mỗi tượng loại I cần $5$ giờ máy chạy và $4\text{ dm}^3$ gỗ; mỗi tượng loại II cần $4$ giờ máy chạy và $3\text{ dm}^3$ gỗ. Ngoài ra, để đảm bảo uy tín với đối tác, mỗi tuần xưởng phải hoàn thành ít nhất $12$ tượng loại II. Lãi thu được từ mỗi tượng loại I là $400$ nghìn đồng và mỗi tượng loại II là $310$ nghìn đồng (tất cả sản phẩm làm ra đều được tiêu thụ hết). Tính tổng số tiền lãi lớn nhất (đơn vị: triệu đồng) mà xưởng mộc có thể đạt được trong một tuần (làm tròn đến hàng phần mười).
+\shortans{15,8}
+\loigiai{
+Gọi $x, y$ lần lượt là số tượng loại I và loại II mà xưởng mộc sản xuất trong một tuần ($x, y \in \mathbb{N}$).\\
+Theo đề bài, các điều kiện ràng buộc là
+\[
+\heva{x \ge 0 \\ y \ge 12 \\ 5x + 4y \le 200 \\ 4x + 3y \le 156.}
+\]
+Số tiền lãi thu được là $F(x; y) = 400x + 310y$ (nghìn đồng).\\
+Miền nghiệm của hệ bất phương trình là miền tứ giác $ABCD$ với:
+\begin{itemize}
+    \item $A(0; 12)$ là giao điểm của $x = 0$ và $y = 12$.
+    \item $B(0; 50)$ là giao điểm của $x = 0$ và $5x + 4y = 200$.
+    \item $C(24; 20)$ là giao điểm của $5x + 4y = 200$ và $4x + 3y = 156$.
+    \item $D(30; 12)$ là giao điểm của $4x + 3y = 156$ và $y = 12$.
+\end{itemize}
+\begin{center}
+\begin{tikzpicture}[scale=0.08]
+\draw[->] (-5,0) -- (45,0) node[right] {$x$};
+\draw[->] (0,-5) -- (0,60) node[above] {$y$};
+\draw (0,0) node[below left] {$O$};
+
+\fill[gray!20] (0,12) -- (30,12) -- (24,20) -- (0,50) -- cycle;
+\draw[thick] (0,12) -- (30,12) -- (24,20) -- (0,50) -- cycle;
+
+\draw[dashed] (24,0) node[below] {$24$} -- (24,20) -- (0,20) node[left] {$20$};
+\draw[dashed] (30,0) node[below] {$30$} -- (30,12);
+\draw (0,12) node[left] {$12$};
+\draw (0,50) node[left] {$50$};
+
+\node[above right] at (0,12) {$A$};
+\node[above right] at (0,50) {$B$};
+\node[above right] at (24,20) {$C$};
+\node[above right] at (30,12) {$D$};
+\end{tikzpicture}
+\end{center}
+Giá trị của $F(x; y)$ tại các đỉnh:
+\begin{itemize}
+    \item Tại $A(0; 12)$: $F(0; 12) = 400 \cdot 0 + 310 \cdot 12 = 3\,720$ nghìn đồng.
+    \item Tại $B(0; 50)$: $F(0; 50) = 400 \cdot 0 + 310 \cdot 50 = 15\,500$ nghìn đồng.
+    \item Tại $C(24; 20)$: $F(24; 20) = 400 \cdot 24 + 310 \cdot 20 = 15\,800$ nghìn đồng.
+    \item Tại $D(30; 12)$: $F(30; 12) = 400 \cdot 30 + 310 \cdot 12 = 15\,720$ nghìn đồng.
+\end{itemize}
+Do đó $F(x; y)$ đạt giá trị lớn nhất bằng $15\,800$ nghìn đồng khi $x = 24, y = 20$ (thỏa mãn $x, y \in \mathbb{N}$).\\
+Đổi sang đơn vị triệu đồng: $15\,800\text{ nghìn đồng} = 15{,}8\text{ triệu đồng}$.
+}
+\end{ex}
