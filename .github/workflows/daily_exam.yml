@@ -10,7 +10,7 @@ on:
         description: 'Mở Pull Request để duyệt thay vì push thẳng main'
         required: false
         type: boolean
-        default: true
+        default: false
       max_files:
         description: 'Số đề tối đa mỗi lượt chạy'
         required: false
@@ -141,7 +141,7 @@ jobs:
         if: ${{ !inputs.dry_run }}
         env:
           GH_TOKEN: ${{ github.token }}
-          OPEN_PR: ${{ inputs.open_pr == false && 'false' || 'true' }}
+          OPEN_PR: ${{ inputs.open_pr == true && 'true' || 'false' }}
           BASE_BRANCH: ${{ github.ref_name }}
           RUN_ID: ${{ github.run_id }}
         run: |
