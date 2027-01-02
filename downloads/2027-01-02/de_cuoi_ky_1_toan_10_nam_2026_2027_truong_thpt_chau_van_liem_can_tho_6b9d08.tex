@@ -1,0 +1,474 @@
+% ====================================================================
+% Tiêu đề    : Đề cuối kỳ 1 Toán 10 năm 2026 – 2027 trường THPT Châu Văn Liêm – Cần Thơ
+% Nguồn      : toanmath
+% Link gốc   : https://toanmath.com/2027/01/de-cuoi-ky-1-toan-10-nam-2026-2027-truong-thpt-chau-van-liem-can-tho.html
+% PDF nguồn  : https://toanmath.com/toanmath-pdf/de-cuoi-ky-1-toan-10-nam-2026-2027-truong-thpt-chau-van-liem-can-tho.pdf
+% Khối/Loại  : Toán 10 / Cuối kì 1
+% Thẻ        : #co-hinh #toan-thuc-te #tu-luan
+% Ngày tạo   : 2027-01-02 (Asia/Ho_Chi_Minh)
+% Model AI   : gemini-flash-latest
+% Số câu     : 19 | Hình TODO còn lại: 0 | TikZ lượt 2: 0
+% Auto-fix   : 0 chỗ (0 tốn token) | Cảnh báo: 0
+% Ma trận    : N:11 H:7 V:1 C:0 | Chương: 0D3:8, 0D6:3, 0D7:1, 0H5:4, 0H9:3
+% ====================================================================
+
+\textbf{PHẦN I. TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN.}
+
+\begin{ex}%[0H9N1-3]
+Trong mặt phẳng toạ độ $Oxy$, cho điểm $M$ như hình vẽ. Toạ độ của vectơ $\vec{OM}$ là
+\begin{center}
+\begin{tikzpicture}[>=stealth, scale=0.7]
+  \draw[->] (-3,0) -- (1.5,0) node[below] {$x$};
+  \draw[->] (0,-0.8) -- (0,4) node[left] {$y$};
+  \draw (0,0) node[below right] {$O$};
+  \coordinate (M) at (-2,3);
+  \draw[dashed] (-2,0) node[below] {$-2$} -- (M) -- (0,3) node[right] {$3$};
+  \draw[->, thick] (0,0) -- (M) node[above left] {$M$};
+\end{tikzpicture}
+\end{center}
+\choice
+{$(3;-2)$}
+{$(-2;-3)$}
+{\True $(-2;3)$}
+{$(2;3)$}
+\loigiai{
+Từ hình vẽ ta có toạ độ của điểm $M$ là $(-2;3)$, suy ra $\vec{OM} = (-2;3)$.
+}
+\end{ex}
+
+\begin{ex}%[0H5N1-3]
+Cho hình thoi $ABCD$ tâm $O$ (tham khảo hình vẽ). Khẳng định nào sau đây đúng?
+\begin{center}
+\begin{tikzpicture}[scale=0.8]
+  \coordinate (A) at (-2.5,0);
+  \coordinate (C) at (2.5,0);
+  \coordinate (B) at (0,1.5);
+  \coordinate (D) at (0,-1.5);
+  \coordinate (O) at (0,0);
+  \draw (A) -- (B) -- (C) -- (D) -- cycle;
+  \draw (A) -- (C);
+  \draw (B) -- (D);
+  \node[left] at (A) {$A$};
+  \node[above] at (B) {$B$};
+  \node[right] at (C) {$C$};
+  \node[below] at (D) {$D$};
+  \node[below right] at (O) {$O$};
+\end{tikzpicture}
+\end{center}
+\choice
+{\True $\vec{AB} = \vec{DC}$}
+{$\vec{OA} = \vec{OC}$}
+{$\vec{AB} = \vec{BC}$}
+{$\vec{AD} = \vec{CB}$}
+\loigiai{
+Vì $ABCD$ là hình thoi nên $ABCD$ cũng là hình bình hành, suy ra $\vec{AB} = \vec{DC}$.\\
+Hai vectơ $\vec{OA}$ và $\vec{OC}$ ngược hướng; hai vectơ $\vec{AD}$ và $\vec{CB}$ ngược hướng; hai vectơ $\vec{AB}$ và $\vec{BC}$ không cùng phương nên các phương án còn lại đều sai.
+}
+\end{ex}
+
+\begin{ex}%[0D3N2-3]
+Cho parabol $(P)$ là đồ thị của một hàm số bậc hai như hình vẽ.
+\begin{center}
+\begin{tikzpicture}[>=stealth, scale=0.7]
+  \draw[->] (-1.2,0) -- (3.2,0) node[below] {$x$};
+  \draw[->] (0,-3) -- (0,3) node[left] {$y$};
+  \draw (0,0) node[below left] {$O$};
+  \draw[dashed] (1,0) node[above] {$1$} -- (1,-2) -- (0,-2) node[left] {$-2$};
+  \draw[thick,domain=-0.8:2.8,smooth,samples=100] plot (\x, {(\x - 1)^2 - 2});
+\end{tikzpicture}
+\end{center}
+Toạ độ đỉnh của $(P)$ là
+\choice
+{$(-2;1)$}
+{$(-1;-2)$}
+{\True $(1;-2)$}
+{$(1;2)$}
+\loigiai{
+Từ đồ thị ta thấy đỉnh của parabol $(P)$ có hoành độ bằng $1$ và tung độ bằng $-2$.\\
+Vậy toạ độ đỉnh của $(P)$ là $(1;-2)$.
+}
+\end{ex}
+
+\begin{ex}%[0H9N1-3]
+Trong mặt phẳng toạ độ $Oxy$, toạ độ của vectơ $\vec{u} = \vec{i} - 4\vec{j}$ là
+\choice
+{$(-4;1)$}
+{$(0;4)$}
+{$(-4;0)$}
+{\True $(1;-4)$}
+\loigiai{
+Ta có $\vec{u} = \vec{i} - 4\vec{j} = 1\vec{i} + (-4)\vec{j}$ nên $\vec{u} = (1;-4)$.
+}
+\end{ex}
+
+\begin{ex}%[0D3N1-3]
+Số lượt khách $y$ (nghìn lượt) đến tham quan một khu du lịch sinh thái trong tháng thứ $x$ của năm 2026 được cho bởi hàm số $y = f(x)$ xác định bởi bảng sau:
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|c|}
+\hline
+$x$ & $1$ & $2$ & $3$ & $4$ & $5$ & $6$ \\
+\hline
+$y$ & $48$ & $62$ & $40$ & $35$ & $31$ & $29$ \\
+\hline
+\end{tabular}
+\end{center}
+Tập giá trị của hàm số $y = f(x)$ là
+\choice
+{$[1;6]$}
+{$[29;62]$}
+{\True $\{29;31;35;40;48;62\}$}
+{$\{1;2;3;4;5;6\}$}
+\loigiai{
+Tập giá trị của hàm số là tập hợp tất cả các giá trị của $y$ tương ứng trong bảng: $\{29;31;35;40;48;62\}$.
+}
+\end{ex}
+
+\begin{ex}%[0D6H3-3]
+Thời gian (phút) hoàn thành một bài tập của $9$ học sinh được sắp xếp theo thứ tự không giảm như sau: $12;\ 14;\ 15;\ 15;\ 17;\ 19;\ 20;\ 22;\ 25$. Biết trung vị của mẫu số liệu trên là $17$ phút. Khẳng định nào sau đây đúng?
+\choice
+{\True Có ít nhất một nửa số học sinh hoàn thành bài tập trong thời gian không quá $17$ phút.}
+{$17$ phút là thời gian hoàn thành bài tập có nhiều học sinh nhất.}
+{Thời gian hoàn thành bài tập trung bình của $9$ học sinh là $17$ phút.}
+{Mọi học sinh đều hoàn thành bài tập trong thời gian không quá $17$ phút.}
+\loigiai{
+Mẫu số liệu có $5$ giá trị không vượt quá $17$ là $12;\ 14;\ 15;\ 15;\ 17$.\\
+Vì $5 > \dfrac{9}{2} = 4{,}5$ nên có ít nhất một nửa số học sinh hoàn thành bài tập trong thời gian không quá $17$ phút. Do đó phương án A đúng.\\
+Thời gian có nhiều học sinh hoàn thành nhất là $15$ phút (xuất hiện $2$ lần), do đó B sai.\\
+Số trung bình là $\bar{x} = \dfrac{12+14+15+15+17+19+20+22+25}{9} = \dfrac{159}{9} = \dfrac{53}{3} \approx 17{,}67 \neq 17$, do đó C sai.\\
+Có $4$ học sinh hoàn thành bài tập trong thời gian nhiều hơn $17$ phút, do đó D sai.
+}
+\end{ex}
+
+\begin{ex}%[0H5N1-6]
+Trong các đại lượng sau, đại lượng nào được biểu thị bằng vectơ?
+\choice
+{Khối lượng của một bao gạo.}
+{Quãng đường một ô tô đi được trong $2$ giờ.}
+{\True Lực kéo của một người tác dụng lên chiếc xe.}
+{Nhiệt độ của nước trong bình.}
+\loigiai{
+Lực là đại lượng vật lý có cả phương, hướng và độ lớn nên được biểu thị bằng một vectơ. Các đại lượng khối lượng, quãng đường, nhiệt độ là các đại lượng vô hướng.
+}
+\end{ex}
+
+\begin{ex}%[0D3N1-1]
+Trong các tương ứng sau, tương ứng nào không xác định $y$ là hàm số của $x$?
+\choice
+{Mỗi thời điểm $x$ (giờ) trong ngày 01/12/2026 ứng với nhiệt độ $y$ ($^\circ$C) đo được tại một trạm khí tượng.}
+{Mỗi độ dài cạnh $x$ (cm) của một hình vuông ứng với diện tích $y$ ($\text{cm}^2$) của hình vuông đó.}
+{Mỗi số tự nhiên $x$ ứng với số tự nhiên liền sau $y$ của nó.}
+{\True Mỗi số thực dương $x$ ứng với các số thực $y$ thoả mãn $y^2 = x$.}
+\loigiai{
+Với mỗi số thực dương $x$, có hai số thực $y$ thoả mãn $y^2 = x$ là $y = \sqrt{x}$ và $y = -\sqrt{x}$. Vì mỗi giá trị của $x$ tương ứng với nhiều hơn một giá trị của $y$ nên quy tắc này không xác định $y$ là hàm số của $x$.
+}
+\end{ex}
+
+\begin{ex}%[0D6N1-1]
+Kết quả đo chiều dài một sân bóng được ghi là $\bar{a} = 105{,}3 \pm 0{,}2$ (m). Khẳng định nào sau đây đúng?
+\choice
+{Độ chính xác của phép đo là $0{,}1\text{ m}$.}
+{\True Sai số tuyệt đối của số gần đúng $105{,}3$ không vượt quá $0{,}2\text{ m}$.}
+{Độ chính xác của phép đo là $105{,}3\text{ m}$.}
+{Chiều dài đúng của sân bóng lớn hơn $105{,}5\text{ m}$.}
+\loigiai{
+Từ cách viết $\bar{a} = 105{,}3 \pm 0{,}2\text{ m}$, ta có số gần đúng là $a = 105{,}3$ và độ chính xác là $d = 0{,}2\text{ m}$. Khi đó sai số tuyệt đối $\Delta_a = |\bar{a} - a| \le d = 0{,}2\text{ m}$. Chiều dài đúng của sân bóng nằm trong đoạn $[105{,}1; 105{,}5]\text{ m}$.
+}
+\end{ex}
+
+\begin{ex}%[0D3N2-1]
+Parabol $y = ax^2 + bx + c$ ($a \neq 0$) có trục đối xứng là đường thẳng
+\choice
+{$x = \dfrac{b}{2a}$}
+{\True $x = -\dfrac{b}{2a}$}
+{$y = -\dfrac{b}{2a}$}
+{$x = -\dfrac{\Delta}{4a}$}
+\loigiai{
+Trục đối xứng của parabol $y = ax^2 + bx + c$ ($a \neq 0$) là đường thẳng $x = -\dfrac{b}{2a}$.
+}
+\end{ex}
+
+\begin{ex}%[0D3N2-3]
+Hình nào sau đây là đồ thị của một hàm số bậc hai có bề lõm quay xuống dưới và đỉnh nằm trên trục tung?
+\choice
+{\begin{tikzpicture}[>=stealth, scale=0.45, baseline=(current bounding box.center)]
+  \draw[->] (-2,0) -- (2.5,0) node[below] {$x$};
+  \draw[->] (0,-2) -- (0,2.5) node[left] {$y$};
+  \draw (0,0) node[below right] {$O$};
+  \draw[thick] (-1.8,-1.8) -- (1.8,1.8);
+\end{tikzpicture}}
+{\True \begin{tikzpicture}[>=stealth, scale=0.45, baseline=(current bounding box.center)]
+  \draw[->] (-2,0) -- (2,0) node[below] {$x$};
+  \draw[->] (0,-1) -- (0,2.5) node[left] {$y$};
+  \draw (0,0) node[below left] {$O$};
+  \draw[thick,domain=-1.6:1.6,smooth] plot (\x, {1.8 - \x*\x});
+\end{tikzpicture}}
+{\begin{tikzpicture}[>=stealth, scale=0.45, baseline=(current bounding box.center)]
+  \draw[->] (-2.5,0) -- (1.5,0) node[below] {$x$};
+  \draw[->] (0,-2) -- (0,1.5) node[left] {$y$};
+  \draw (0,0) node[below left] {$O$};
+  \draw[thick,domain=-2.1:0.1,smooth] plot (\x, {-(\x+1)*(\x+1)});
+\end{tikzpicture}}
+{\begin{tikzpicture}[>=stealth, scale=0.45, baseline=(current bounding box.center)]
+  \draw[->] (-2,0) -- (2,0) node[below] {$x$};
+  \draw[->] (0,-2) -- (0,2) node[left] {$y$};
+  \draw (0,0) node[above left] {$O$};
+  \draw[thick,domain=-1.6:1.6,smooth] plot (\x, {\x*\x - 1.2});
+\end{tikzpicture}}
+\loigiai{
+Hình thứ nhất là một đường thẳng.\\
+Hình thứ hai là một parabol có bề lõm quay xuống dưới và có đỉnh nằm trên trục tung $Oy$.\\
+Hình thứ ba là một parabol có bề lõm quay xuống dưới nhưng đỉnh không nằm trên trục tung.\\
+Hình thứ tư là một parabol có bề lõm quay lên trên.
+}
+\end{ex}
+
+\begin{ex}%[0D3N1-1]
+Diện tích $S$ của một hình tròn có bán kính $r$ được tính bởi công thức $S = \pi r^2$. Khẳng định nào sau đây đúng?
+\choice
+{\True $S$ là hàm số của $r$}
+{Với mọi giá trị $r > 0$ có hai giá trị của $S$}
+{$\pi$ là biến số, $S$ là hằng số}
+{$S$ không phụ thuộc vào $r$}
+\loigiai{
+Với mỗi giá trị $r > 0$, công thức $S = \pi r^2$ cho ta xác định được duy nhất một giá trị tương ứng của $S$, do đó $S$ là hàm số của bán kính $r$.
+}
+\end{ex}
+
+\textbf{PHẦN II. TRẮC NGHIỆM ĐÚNG SAI.}
+
+\begin{ex}%[0H5H2-4]
+Cho hình chữ nhật $ABCD$ có $AB = 12$, $AD = 5$; $O$ là giao điểm của hai đường chéo (tham khảo hình vẽ).
+\begin{center}
+\begin{tikzpicture}[scale=0.6]
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (6,0);
+  \coordinate (C) at (6,2.5);
+  \coordinate (D) at (0,2.5);
+  \coordinate (O) at (3,1.25);
+  \draw (A) -- (B) -- (C) -- (D) -- cycle;
+  \draw (A) -- (C);
+  \draw (B) -- (D);
+  \node[below left] at (A) {$A$};
+  \node[below right] at (B) {$B$};
+  \node[above right] at (C) {$C$};
+  \node[above left] at (D) {$D$};
+  \node[below] at (O) {$O$};
+  \node[below] at (3,0) {$12$};
+  \node[left] at (0,1.25) {$5$};
+\end{tikzpicture}
+\end{center}
+\choiceTF
+{\True Hai vectơ $\vec{DA}$ và $\vec{CB}$ cùng hướng}
+{\True Độ dài của vectơ $\vec{AB}$ bằng $12$}
+{\True $\vec{AC} = -2\vec{OA}$}
+{$|\vec{AC} + \vec{BD}| = 26$}
+\loigiai{
+\begin{itemchoice}
+\itemch Đúng. Vì tứ giác $ABCD$ là hình chữ nhật nên $\vec{DA} = \vec{CB}$, suy ra hai vectơ $\vec{DA}$ và $\vec{CB}$ cùng hướng.
+\itemch Đúng. Độ dài của vectơ $\vec{AB}$ là $|\vec{AB}| = AB = 12$.
+\itemch Đúng. Điểm $O$ là trung điểm của đoạn thẳng $AC$ nên $\vec{AC} = 2\vec{AO} = -2\vec{OA}$.
+\itemch Sai. Theo quy tắc hình bình hành, ta có $\vec{AC} = \vec{AB} + \vec{AD}$ và $\vec{BD} = \vec{AD} - \vec{AB}$.\\
+Cộng hai đẳng thức này lại, ta được $\vec{AC} + \vec{BD} = 2\vec{AD}$.\\
+Do đó $|\vec{AC} + \vec{BD}| = |2\vec{AD}| = 2AD = 2 \cdot 5 = 10 \neq 26$.
+\end{itemchoice}
+}
+\end{ex}
+
+\begin{ex}%[0D3H2-6]
+Mặt cắt ngang của một nhà kính trồng rau có mái vòm dạng parabol. Chọn hệ trục toạ độ $Oxy$ như hình vẽ (đơn vị trên mỗi trục là mét), trục $Ox$ nằm trên mặt đất, $O$ và $E(8;0)$ là hai chân vòm. Mái vòm là phần đồ thị của hàm số $y = -0{,}25x^2 + 2x$ với $0 \le x \le 8$, có đỉnh $I(4;4)$.
+\begin{center}
+\begin{tikzpicture}[>=stealth, scale=0.6]
+  \draw[->] (-0.8,0) -- (9,0) node[below] {$x$};
+  \draw[->] (0,-0.8) -- (0,5) node[left] {$y$};
+  \draw (0,0) node[below left] {$O$};
+  \coordinate (I) at (4,4);
+  \draw[dashed] (4,0) node[below] {$4$} -- (I) -- (0,4) node[left] {$4$};
+  \draw[thick,domain=0:8,smooth,samples=100] plot (\x, {-0.25*\x*\x + 2*\x});
+  \node[above] at (I) {$I$};
+  \node[below] at (8,0) {$8$};
+  \node[above right] at (8,0) {$E$};
+\end{tikzpicture}
+\end{center}
+\choiceTF
+{\True Đồ thị hàm số có trục đối xứng là đường thẳng $x = 4$}
+{Toạ độ giao điểm của parabol với trục tung là $(8;0)$}
+{Hàm số đồng biến trên khoảng $(0;8)$}
+{\True Ở độ cao $3\text{ m}$ so với mặt đất, bề rộng của mái vòm (khoảng cách giữa hai điểm trên mái vòm có cùng độ cao $3\text{ m}$) là $4\text{ m}$}
+\loigiai{
+\begin{itemchoice}
+\itemch Đúng. Parabol có đỉnh $I(4;4)$ nên trục đối xứng của đồ thị là đường thẳng $x = 4$.
+\itemch Sai. Với $x = 0$ ta có $y = 0$, do đó toạ độ giao điểm của parabol với trục tung là gốc toạ độ $O(0;0)$. Điểm $(8;0)$ là giao điểm của parabol với trục hoành.
+\itemch Sai. Hàm số có hệ số $a = -0{,}25 < 0$ và hoành độ đỉnh là $x = 4$, do đó hàm số đồng biến trên khoảng $(0;4)$ và nghịch biến trên khoảng $(4;8)$.
+\itemch Đúng. Độ cao $3\text{ m}$ ứng với $y = 3$. Ta giải phương trình:
+$$-0{,}25x^2 + 2x = 3 \iff x^2 - 8x + 12 = 0 \iff \hoac{& x = 2 \\ & x = 6.}$$
+Cả hai giá trị đều thoả mãn $0 \le x \le 8$. Bề rộng của mái vòm ở độ cao này là $6 - 2 = 4\text{ m}$.
+\end{itemchoice}
+}
+\end{ex}
+
+\begin{ex}%[0D6H4-2]
+Số giờ tự học trong một tuần của $10$ học sinh nhóm $A$ được ghi lại như sau:
+$$6;\ 7;\ 7;\ 8;\ 8;\ 8;\ 9;\ 9;\ 10;\ 18$$
+Mẫu số liệu về số giờ tự học trong một tuần của các học sinh nhóm $B$ có khoảng tứ phân vị bằng $3$ giờ.
+\choiceTF
+{\True Mẫu số liệu nhóm $A$ có mốt bằng $8$; điều đó cho biết trong nhóm $A$, số học sinh tự học $8$ giờ trong một tuần nhiều hơn số học sinh tự học ở mỗi mức thời gian khác}
+{\True Mẫu số liệu nhóm $A$ có khoảng biến thiên bằng $12$ giờ và khoảng tứ phân vị bằng $2$ giờ. Khi đó, khoảng tứ phân vị phản ánh mức độ phân tán của mẫu số liệu nhóm $A$ tốt hơn khoảng biến thiên}
+{Biết khoảng tứ phân vị của nhóm $A$ là $2$ giờ. Khi đó, số giờ tự học của nhóm $B$ đồng đều hơn nhóm $A$}
+{Độ lệch chuẩn của mẫu số liệu nhóm $A$ (làm tròn đến hàng phần mười) bằng $10{,}2$ giờ}
+\loigiai{
+\begin{itemchoice}
+\itemch Đúng. Giá trị $8$ xuất hiện $3$ lần, nhiều hơn tần số của các giá trị khác, do đó mốt bằng $8$. Điều này nghĩa là số học sinh tự học $8$ giờ trong một tuần nhiều hơn số học sinh tự học ở mỗi mức thời gian khác.
+\itemch Đúng. Khoảng biến thiên là $R = 18 - 6 = 12$ giờ.\\
+Nửa dãy số liệu bên trái là $6;\ 7;\ 7;\ 8;\ 8$ nên $Q_1 = 7$.\\
+Nửa dãy số liệu bên phải là $8;\ 9;\ 9;\ 10;\ 18$ nên $Q_3 = 9$.\\
+Khoảng tứ phân vị là $\Delta_Q = Q_3 - Q_1 = 9 - 7 = 2$ giờ.\\
+Vì $Q_3 + 1{,}5\Delta_Q = 9 + 1{,}5 \cdot 2 = 12 < 18$ nên giá trị $18$ là giá trị bất thường. Khoảng biến thiên bị ảnh hưởng lớn bởi giá trị ngoại lai này, trong khi khoảng tứ phân vị không bị ảnh hưởng, nên khoảng tứ phân vị phản ánh độ phân tán tốt hơn.
+\itemch Sai. Khoảng tứ phân vị của nhóm $B$ bằng $3$ giờ, lớn hơn khoảng tứ phân vị của nhóm $A$ ($2$ giờ). Khoảng tứ phân vị càng nhỏ thì mức độ phân tán càng thấp, tức là số giờ tự học của nhóm $A$ đồng đều hơn nhóm $B$.
+\itemch Sai. Số trung bình của nhóm $A$ là
+$$\bar{x} = \dfrac{6 + 2 \cdot 7 + 3 \cdot 8 + 2 \cdot 9 + 10 + 18}{10} = 9.$$
+Phương sai của mẫu số liệu nhóm $A$ là
+$$s^2 = \dfrac{(6-9)^2 + 2(7-9)^2 + 3(8-9)^2 + 2(9-9)^2 + (10-9)^2 + (18-9)^2}{10} = \dfrac{9 + 8 + 3 + 0 + 1 + 81}{10} = 10{,}2.$$
+Độ lệch chuẩn là $s = \sqrt{10{,}2} \approx 3{,}2$ giờ, chứ không phải $10{,}2$ giờ (đây là phương sai).
+\end{itemchoice}
+}
+\end{ex}
+
+\begin{ex}%[0H9H1-3]
+Trong mặt phẳng toạ độ $Oxy$, cho tam giác $ABC$ có $A(2;3)$, $B(0;-1)$, $C(8;3)$.
+\choiceTF
+{Vectơ $\vec{OC}$ có toạ độ là $(-8;-3)$}
+{$\vec{OB} = -\vec{i}$}
+{\True Gọi $M$ là trung điểm của đoạn thẳng $BC$ và $G$ là trọng tâm của tam giác $ABC$. Khi đó, hoành độ của điểm $G$ là $x_G = \dfrac{x_A + 2x_M}{3}$}
+{Diện tích của tam giác $ABC$ bằng $24$}
+\loigiai{
+\begin{itemchoice}
+\itemch Sai. Toạ độ điểm $C(8;3)$ nên $\vec{OC} = (8;3) \neq (-8;-3)$.
+\itemch Sai. Điểm $B(0;-1)$ nên $\vec{OB} = 0\vec{i} - 1\vec{j} = -\vec{j} \neq -\vec{i}$.
+\itemch Đúng. Vì $M$ là trung điểm của $BC$ nên $x_B + x_C = 2x_M$.\\
+Do $G$ là trọng tâm tam giác $ABC$ nên $x_G = \dfrac{x_A + x_B + x_C}{3} = \dfrac{x_A + 2x_M}{3}$.
+\itemch Sai. Ta có $\vec{AC} = (6;0) \Rightarrow AC = 6$.\\
+Hai điểm $A(2;3)$ và $C(8;3)$ cùng có tung độ bằng $3$ nên đường thẳng $AC$ song song với trục $Ox$.\\
+Chân đường cao $H$ kẻ từ $B(0;-1)$ xuống $AC$ có toạ độ là $H(0;3)$, suy ra độ dài đường cao là $BH = |3 - (-1)| = 4$.\\
+Diện tích tam giác $ABC$ là $S = \dfrac{1}{2} AC \cdot BH = \dfrac{1}{2} \cdot 6 \cdot 4 = 12 \neq 24$.
+\end{itemchoice}
+}
+\end{ex}
+
+\textbf{PHẦN III. TỰ LUẬN.}
+
+\begin{ex}%[0H5H3-5]
+Cho hình thang $ABCD$ có hai đáy là $AB$ và $CD$, $CD = 2AB$. Gọi $M$ là trung điểm của cạnh $CD$ (tham khảo hình vẽ).
+\begin{center}
+\begin{tikzpicture}[scale=0.8]
+  \coordinate (D) at (0,0);
+  \coordinate (C) at (6,0);
+  \coordinate (M) at (3,0);
+  \coordinate (A) at (1.5,2);
+  \coordinate (B) at (4.5,2);
+  \draw (A) -- (B) -- (C) -- (D) -- cycle;
+  \node[left] at (D) {$D$};
+  \node[right] at (C) {$C$};
+  \node[below] at (M) {$M$};
+  \node[above left] at (A) {$A$};
+  \node[above right] at (B) {$B$};
+  \draw[fill=black] (M) circle (1.2pt);
+\end{tikzpicture}
+\end{center}
+\begin{enumerate}[a)]
+  \item Thiết lập đẳng thức biểu thị vectơ $\vec{AM}$ theo hai vectơ $\vec{AB}$ và $\vec{AD}$ (có giải thích).
+  \item Gọi $G$ là trọng tâm của tam giác $BCD$. Giải thích vì sao $G$ cũng là trọng tâm của tam giác $ACM$.
+\end{enumerate}
+\loigiai{
+\begin{enumerate}[a)]
+  \item Vì $M$ là trung điểm của cạnh $CD$ nên $DM = \dfrac{1}{2} CD$.\\
+  Mặt khác, theo giả thiết $CD = 2AB$ nên $DM = AB$.\\
+  Do $ABCD$ là hình thang có hai đáy $AB$ và $CD$ nên hai vectơ $\vec{DM}$ và $\vec{AB}$ cùng hướng và có cùng độ dài, suy ra $\vec{DM} = \vec{AB}$.\\
+  Áp dụng quy tắc ba điểm, ta có:
+  $$\vec{AM} = \vec{AD} + \vec{DM} = \vec{AD} + \vec{AB} = \vec{AB} + \vec{AD}.$$
+  \item Vì $G$ là trọng tâm của tam giác $BCD$ nên:
+  $$\vec{GB} + \vec{GC} + \vec{GD} = \vec{0}.$$
+  Xét tổng các vectơ:
+  \begin{align*}
+  \vec{GA} + \vec{GC} + \vec{GM} &= (\vec{GB} + \vec{BA}) + \vec{GC} + (\vec{GD} + \vec{DM}) \\
+  &= (\vec{GB} + \vec{GC} + \vec{GD}) + (\vec{BA} + \vec{DM}).
+  \end{align*}
+  Theo câu a, $\vec{DM} = \vec{AB}$, suy ra $\vec{BA} + \vec{DM} = \vec{BA} + \vec{AB} = \vec{0}$.\\
+  Do đó:
+  $$\vec{GA} + \vec{GC} + \vec{GM} = \vec{0} + \vec{0} = \vec{0}.$$
+  Vậy $G$ cũng là trọng tâm của tam giác $ACM$.
+\end{enumerate}
+}
+\end{ex}
+
+\begin{ex}%[0D7H2-1]
+\hfill
+\begin{enumerate}[a)]
+  \item Giải bất phương trình: $3x^2 - 5x + 2 < 0$.
+  \item Giải phương trình: $\sqrt{x^2 + 3x - 2} = \sqrt{x^2 + x + 4}$.
+\end{enumerate}
+\loigiai{
+\begin{enumerate}[a)]
+  \item Xét tam thức bậc hai $f(x) = 3x^2 - 5x + 2$.\\
+  Ta có $\Delta = (-5)^2 - 4 \cdot 3 \cdot 2 = 25 - 24 = 1 > 0$.\\
+  Tam thức $f(x)$ có hai nghiệm phân biệt là $x_1 = \dfrac{2}{3}$ và $x_2 = 1$.\\
+  Vì hệ số $a = 3 > 0$ nên $f(x) < 0$ khi và chỉ khi $\dfrac{2}{3} < x < 1$.\\
+  Vậy tập nghiệm của bất phương trình là $S = \left(\dfrac{2}{3}; 1\right)$.
+  \item Bình phương hai vế của phương trình đã cho, ta được:
+  $$x^2 + 3x - 2 = x^2 + x + 4 \iff 2x = 6 \iff x = 3.$$
+  Thử lại vào phương trình ban đầu:
+  \begin{itemize}
+    \item Vế trái: $\sqrt{3^2 + 3 \cdot 3 - 2} = \sqrt{16} = 4$.
+    \item Vế phải: $\sqrt{3^2 + 3 + 4} = \sqrt{16} = 4$.
+  \end{itemize}
+  Cả hai vế đều có nghĩa và bằng nhau nên giá trị $x = 3$ thoả mãn.\\
+  Vậy tập nghiệm của phương trình là $S = \{3\}$.
+\end{enumerate}
+}
+\end{ex}
+
+\begin{ex}%[0D3V1-7]
+Một công ty ở khu công nghiệp trả tiền công cho công nhân theo số giờ làm việc trong tuần; mỗi khoảng thời gian được tính theo đơn giá tương ứng như sau (số giờ làm việc có thể không là số nguyên):
+\begin{center}
+\begin{tabular}{|l|l|}
+\hline
+\multicolumn{1}{|c|}{\textbf{Thời gian làm việc trong tuần}} & \multicolumn{1}{c|}{\textbf{Đơn giá tiền công}} \\
+\hline
+Trong $40$ giờ đầu tiên & $30$ nghìn đồng/giờ \\
+\hline
+Sau $40$ giờ đầu tiên, đến hết giờ thứ $44$ & $45$ nghìn đồng/giờ \\
+\hline
+Sau $44$ giờ & $60$ nghìn đồng/giờ \\
+\hline
+\end{tabular}
+\end{center}
+Gọi $T$ (nghìn đồng) là tiền công một công nhân nhận được khi làm việc $x$ giờ trong tuần ($x > 0$). Viết công thức của $T$ theo $x$. Tiền công bình quân mỗi giờ làm việc trong tuần của công nhân được xác định bởi hàm số $M(x) = \dfrac{T(x)}{x}$ (nghìn đồng/giờ). Tìm số giờ làm việc $x$ trong tuần để tiền công bình quân mỗi giờ của một công nhân đạt $39$ nghìn đồng/giờ.
+\loigiai{
+Ta lập công thức của hàm số $T(x)$ theo các trường hợp của $x$:
+\begin{itemize}
+  \item Nếu $0 < x \le 40$ thì:
+  $$T(x) = 30x.$$
+  \item Nếu $40 < x \le 44$ thì:
+  $$T(x) = 30 \cdot 40 + 45(x - 40) = 1\,200 + 45x - 1\,800 = 45x - 600.$$
+  \item Nếu $x > 44$ thì:
+  $$T(x) = 30 \cdot 40 + 45 \cdot 4 + 60(x - 44) = 1\,200 + 180 + 60x - 2\,640 = 60x - 1\,260.$$
+\end{itemize}
+Vậy công thức biểu thị số tiền công $T(x)$ là:
+$$T(x) = \heva{
+  & 30x & \text{khi } 0 < x \le 40 \\
+  & 45x - 600 & \text{khi } 40 < x \le 44 \\
+  & 60x - 1\,260 & \text{khi } x > 44.
+}$$
+Tiền công bình quân mỗi giờ đạt $39$ nghìn đồng/giờ khi $M(x) = \dfrac{T(x)}{x} = 39 \iff T(x) = 39x$.
+\begin{itemize}
+  \item \textbf{Trường hợp 1:} $0 < x \le 40$.\\
+  Ta có phương trình $30x = 39x \iff 9x = 0 \iff x = 0$ (loại vì không thuộc khoảng $(0; 40]$).
+  \item \textbf{Trường hợp 2:} $40 < x \le 44$.\\
+  Ta có phương trình:
+  $$45x - 600 = 39x \iff 6x = 600 \iff x = 100 \text{ (loại vì không thuộc } (40; 44]).$$
+  \item \textbf{Trường hợp 3:} $x > 44$.\\
+  Ta có phương trình:
+  $$60x - 1\,260 = 39x \iff 21x = 1\,260 \iff x = 60 \text{ (thoả mãn vì } 60 > 44).$$
+\end{itemize}
+Vậy số giờ làm việc trong tuần để tiền công bình quân mỗi giờ đạt $39$ nghìn đồng/giờ là $60$ giờ.
+}
+\end{ex}

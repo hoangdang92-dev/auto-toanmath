@@ -2,10 +2,188 @@
   "app": "DangMath",
   "source": "auto-toanmath",
   "version": 1,
-  "updatedAt": "2027-01-02T04:13:31+07:00",
-  "totalExams": 7,
-  "totalQuestions": 149,
+  "updatedAt": "2027-01-02T16:56:00+07:00",
+  "totalExams": 10,
+  "totalQuestions": 212,
   "exams": [
+    {
+      "uid": "83419ee8afa7",
+      "title": "Đề thi thử TN THPT 2027 lần 1 môn Toán trường THPT Bãi Cháy – Quảng Ninh",
+      "grade": "Toán 12 / THPT",
+      "examType": "Thi thử TN THPT",
+      "tags": [
+        "#co-bbt",
+        "#co-hinh",
+        "#toan-thuc-te"
+      ],
+      "date": "2027-01-02",
+      "link": "https://toanmath.com/2026/12/de-thi-thu-tn-thpt-2027-lan-1-mon-toan-truong-thpt-bai-chay-quang-ninh.html",
+      "pdfUrl": "https://toanmath.com/toanmath-pdf/de-thi-thu-tn-thpt-2027-lan-1-mon-toan-truong-thpt-bai-chay-quang-ninh.pdf",
+      "texPath": "downloads/2027-01-02/de_thi_thu_tn_thpt_2027_lan_1_mon_toan_truong_thpt_bai_chay_quang_ninh_629308.tex",
+      "warningsCount": 0,
+      "questionCount": 22,
+      "matrix": {
+        "total": 22,
+        "levels": {
+          "N": 9,
+          "H": 6,
+          "V": 7,
+          "C": 0,
+          "?": 0
+        },
+        "chapters": {
+          "0D0": 1,
+          "1D1": 1,
+          "1D2": 1,
+          "1H8": 4,
+          "2D1": 8,
+          "2D3": 2,
+          "2H2": 5
+        },
+        "question_types": {
+          "TN 4 PA": 12,
+          "Đúng/Sai": 4,
+          "Trả lời ngắn": 6
+        },
+        "id6_counts": {
+          "2H2N2-3": 2,
+          "2D1V3-6": 2,
+          "1D1N5-3": 1,
+          "2D3H1-3": 1,
+          "1H8N6-1": 1,
+          "2D3N1-2": 1,
+          "2D1N5-3": 1,
+          "2D1H3-1": 1,
+          "2D1H4-1": 1,
+          "1D2N2-4": 1,
+          "1H8N7-1": 1,
+          "2H2N1-2": 1,
+          "2D1H2-1": 1,
+          "2D1H3-6": 1,
+          "2D1V5-4": 1,
+          "2H2H2-4": 1,
+          "1H8V5-3": 1,
+          "0D0V2-9": 1,
+          "2H2V2-4": 1,
+          "1H8V4-3": 1
+        }
+      }
+    },
+    {
+      "uid": "6e76dc6df6be",
+      "title": "Đề cuối kì 1 Toán 10 năm 2026 – 2027 trường THPT Việt Nam – Ba Lan – Hà Nội",
+      "grade": "Toán 10",
+      "examType": "Cuối kì 1",
+      "tags": [
+        "#co-hinh",
+        "#toan-thuc-te"
+      ],
+      "date": "2027-01-02",
+      "link": "https://toanmath.com/2027/01/de-cuoi-ki-1-toan-10-nam-2026-2027-truong-thpt-viet-nam-ba-lan-ha-noi.html",
+      "pdfUrl": "https://toanmath.com/toanmath-pdf/de-cuoi-ki-1-toan-10-nam-2026-2027-truong-thpt-viet-nam-ba-lan-ha-noi.pdf",
+      "texPath": "downloads/2027-01-02/de_cuoi_ki_1_toan_10_nam_2026_2027_truong_thpt_viet_nam_ba_lan_ha_noi_7635fa.tex",
+      "warningsCount": 1,
+      "questionCount": 22,
+      "matrix": {
+        "total": 22,
+        "levels": {
+          "N": 10,
+          "H": 7,
+          "V": 4,
+          "C": 1,
+          "?": 0
+        },
+        "chapters": {
+          "0D6": 3,
+          "0H5": 10,
+          "0H9": 9
+        },
+        "question_types": {
+          "TN 4 PA": 12,
+          "Đúng/Sai": 4,
+          "Trả lời ngắn": 6
+        },
+        "id6_counts": {
+          "0H9N1-3": 2,
+          "0H5V2-6": 2,
+          "0H9N2-1": 1,
+          "0D6N1-3": 1,
+          "0H5N4-2": 1,
+          "0H9H1-5": 1,
+          "0H5N2-2": 1,
+          "0H5N2-4": 1,
+          "0H5N2-1": 1,
+          "0D6N3-5": 1,
+          "0H5H4-1": 1,
+          "0H5N1-3": 1,
+          "0D6H4-2": 1,
+          "0H5H2-2": 1,
+          "0H9H2-1": 1,
+          "0H9H2-4": 1,
+          "0H9V1-3": 1,
+          "0H9C2-6": 1,
+          "0H9V3-5": 1,
+          "0H5H3-5": 1
+        }
+      }
+    },
+    {
+      "uid": "b382dc25a08d",
+      "title": "Đề cuối kỳ 1 Toán 10 năm 2026 – 2027 trường THPT Châu Văn Liêm – Cần Thơ",
+      "grade": "Toán 10",
+      "examType": "Cuối kì 1",
+      "tags": [
+        "#co-hinh",
+        "#toan-thuc-te",
+        "#tu-luan"
+      ],
+      "date": "2027-01-02",
+      "link": "https://toanmath.com/2027/01/de-cuoi-ky-1-toan-10-nam-2026-2027-truong-thpt-chau-van-liem-can-tho.html",
+      "pdfUrl": "https://toanmath.com/toanmath-pdf/de-cuoi-ky-1-toan-10-nam-2026-2027-truong-thpt-chau-van-liem-can-tho.pdf",
+      "texPath": "downloads/2027-01-02/de_cuoi_ky_1_toan_10_nam_2026_2027_truong_thpt_chau_van_liem_can_tho_6b9d08.tex",
+      "warningsCount": 0,
+      "questionCount": 19,
+      "matrix": {
+        "total": 19,
+        "levels": {
+          "N": 11,
+          "H": 7,
+          "V": 1,
+          "C": 0,
+          "?": 0
+        },
+        "chapters": {
+          "0D3": 8,
+          "0D6": 3,
+          "0D7": 1,
+          "0H5": 4,
+          "0H9": 3
+        },
+        "question_types": {
+          "TN 4 PA": 12,
+          "Đúng/Sai": 4,
+          "Tự luận": 3
+        },
+        "id6_counts": {
+          "0H9N1-3": 2,
+          "0D3N2-3": 2,
+          "0D3N1-1": 2,
+          "0H5N1-3": 1,
+          "0D3N1-3": 1,
+          "0D6H3-3": 1,
+          "0H5N1-6": 1,
+          "0D6N1-1": 1,
+          "0D3N2-1": 1,
+          "0H5H2-4": 1,
+          "0D3H2-6": 1,
+          "0D6H4-2": 1,
+          "0H9H1-3": 1,
+          "0H5H3-5": 1,
+          "0D7H2-1": 1,
+          "0D3V1-7": 1
+        }
+      }
+    },
     {
       "uid": "2e56a9491cfe",
       "title": "Đề KSCL thi TN THPT 2027 môn Toán lần 1 khối thi đua số 1 – Phú Thọ",
@@ -23,14 +201,6 @@
       "warningsCount": 0,
       "questionCount": 22,
       "matrix": {
-        "total": 22,
-        "levels": {
-          "N": 12,
-          "H": 1,
-          "V": 9,
-          "C": 0,
-          "?": 0
-        },
         "chapters": {
           "0D0": 2,
           "0D2": 2,
@@ -45,35 +215,43 @@
           "2D1": 6,
           "2H2": 4
         },
+        "id6_counts": {
+          "0D0V2-6": 1,
+          "0D0V2-7": 1,
+          "0D2N2-1": 1,
+          "0D2V2-3": 1,
+          "0D8V1-3": 1,
+          "1D1N4-2": 1,
+          "1D2N3-2": 1,
+          "1D5N2-3": 1,
+          "1D6N4-3": 1,
+          "1D9N1-3": 1,
+          "1H4N3-2": 1,
+          "1H8V5-4": 1,
+          "2D1H2-2": 1,
+          "2D1N1-2": 1,
+          "2D1N3-1": 1,
+          "2D1N4-1": 1,
+          "2D1V2-7": 1,
+          "2D1V3-6": 1,
+          "2H2N1-2": 1,
+          "2H2N2-2": 1,
+          "2H2V2-2": 1,
+          "2H2V2-6": 1
+        },
+        "levels": {
+          "?": 0,
+          "C": 0,
+          "H": 1,
+          "N": 12,
+          "V": 9
+        },
         "question_types": {
           "TN 4 PA": 12,
-          "Đúng/Sai": 4,
-          "Trả lời ngắn": 6
+          "Trả lời ngắn": 6,
+          "Đúng/Sai": 4
         },
-        "id6_counts": {
-          "1D1N4-2": 1,
-          "1D5N2-3": 1,
-          "2D1N3-1": 1,
-          "1D2N3-2": 1,
-          "2D1N1-2": 1,
-          "2H2N2-2": 1,
-          "1H4N3-2": 1,
-          "2H2N1-2": 1,
-          "1D6N4-3": 1,
-          "2D1N4-1": 1,
-          "1D9N1-3": 1,
-          "0D2N2-1": 1,
-          "0D0V2-7": 1,
-          "2D1H2-2": 1,
-          "2D1V2-7": 1,
-          "2H2V2-2": 1,
-          "0D8V1-3": 1,
-          "2D1V3-6": 1,
-          "0D0V2-6": 1,
-          "2H2V2-6": 1,
-          "1H8V5-4": 1,
-          "0D2V2-3": 1
-        }
+        "total": 22
       }
     },
     {
@@ -93,14 +271,6 @@
       "warningsCount": 0,
       "questionCount": 22,
       "matrix": {
-        "total": 22,
-        "levels": {
-          "N": 11,
-          "H": 5,
-          "V": 6,
-          "C": 0,
-          "?": 0
-        },
         "chapters": {
           "0D0": 1,
           "0D2": 1,
@@ -114,34 +284,42 @@
           "2D6": 1,
           "2H2": 4
         },
-        "question_types": {
-          "TN 4 PA": 12,
-          "Đúng/Sai": 4,
-          "Trả lời ngắn": 6
-        },
         "id6_counts": {
-          "2D1V3-6": 2,
-          "1H8N6-1": 1,
+          "0D0V2-6": 1,
+          "0D2V2-3": 1,
           "1D2N2-4": 1,
-          "2D3N1-2": 1,
-          "2D4N1-1": 1,
+          "1D6N4-3": 1,
           "1D7N2-1": 1,
-          "2H2N1-2": 1,
+          "1H8N6-1": 1,
+          "1H8V5-4": 1,
+          "2D1H1-1": 1,
           "2D1H2-1": 1,
           "2D1N1-2": 1,
-          "1D6N4-3": 1,
-          "2H2N2-3": 1,
           "2D1N4-1": 1,
+          "2D1V3-6": 2,
+          "2D3N1-2": 1,
+          "2D4N1-1": 1,
           "2D4N1-3": 1,
-          "2H2H2-4": 1,
-          "2D1H1-1": 1,
           "2D4V1-6": 1,
-          "2H2H2-6": 1,
-          "1H8V5-4": 1,
-          "0D2V2-3": 1,
           "2D6H1-4": 1,
-          "0D0V2-6": 1
-        }
+          "2H2H2-4": 1,
+          "2H2H2-6": 1,
+          "2H2N1-2": 1,
+          "2H2N2-3": 1
+        },
+        "levels": {
+          "?": 0,
+          "C": 0,
+          "H": 5,
+          "N": 11,
+          "V": 6
+        },
+        "question_types": {
+          "TN 4 PA": 12,
+          "Trả lời ngắn": 6,
+          "Đúng/Sai": 4
+        },
+        "total": 22
       }
     },
     {
@@ -161,14 +339,6 @@
       "warningsCount": 0,
       "questionCount": 22,
       "matrix": {
-        "total": 22,
-        "levels": {
-          "N": 8,
-          "H": 8,
-          "V": 6,
-          "C": 0,
-          "?": 0
-        },
         "chapters": {
           "0D0": 2,
           "1D2": 1,
@@ -177,33 +347,41 @@
           "2D1": 12,
           "2H2": 3
         },
-        "question_types": {
-          "TN 4 PA": 12,
-          "Đúng/Sai": 4,
-          "Trả lời ngắn": 6
-        },
         "id6_counts": {
-          "2D1N1-1": 2,
-          "2D1V3-6": 2,
-          "2D1H4-1": 1,
-          "1D5N1-3": 1,
-          "2H2H1-2": 1,
-          "1H8N7-4": 1,
-          "2D1N5-1": 1,
-          "2H2N2-2": 1,
-          "2D1N3-1": 1,
-          "1D2H3-8": 1,
-          "2D1N2-2": 1,
-          "2D1H2-1": 1,
           "0D0H2-3": 1,
-          "2D1H5-1": 1,
+          "0D0V2-8": 1,
+          "1D2H3-8": 1,
+          "1D5N1-3": 1,
+          "1H8N7-4": 1,
+          "1H8V6-2": 1,
           "1H8V7-9": 1,
           "2D1H1-2": 1,
+          "2D1H2-1": 1,
           "2D1H3-2": 1,
-          "0D0V2-8": 1,
-          "2H2V2-6": 1,
-          "1H8V6-2": 1
-        }
+          "2D1H4-1": 1,
+          "2D1H5-1": 1,
+          "2D1N1-1": 2,
+          "2D1N2-2": 1,
+          "2D1N3-1": 1,
+          "2D1N5-1": 1,
+          "2D1V3-6": 2,
+          "2H2H1-2": 1,
+          "2H2N2-2": 1,
+          "2H2V2-6": 1
+        },
+        "levels": {
+          "?": 0,
+          "C": 0,
+          "H": 8,
+          "N": 8,
+          "V": 6
+        },
+        "question_types": {
+          "TN 4 PA": 12,
+          "Trả lời ngắn": 6,
+          "Đúng/Sai": 4
+        },
+        "total": 22
       }
     },
     {
@@ -223,14 +401,6 @@
       "warningsCount": 0,
       "questionCount": 21,
       "matrix": {
-        "total": 21,
-        "levels": {
-          "N": 11,
-          "H": 7,
-          "V": 3,
-          "C": 0,
-          "?": 0
-        },
         "chapters": {
           "1D1": 2,
           "1D2": 2,
@@ -238,34 +408,42 @@
           "1D5": 2,
           "1H4": 5
         },
+        "id6_counts": {
+          "1D1N3-1": 1,
+          "1D1V5-3": 1,
+          "1D2H1-3": 1,
+          "1D2N2-4": 1,
+          "1D3H2-3": 2,
+          "1D3H3-3": 1,
+          "1D3N1-1": 1,
+          "1D3N1-2": 1,
+          "1D3N2-1": 1,
+          "1D3N3-2": 1,
+          "1D3N3-3": 1,
+          "1D3V1-5": 1,
+          "1D3V3-6": 1,
+          "1D5H2-2": 1,
+          "1D5N1-3": 1,
+          "1H4H2-2": 1,
+          "1H4H4-2": 1,
+          "1H4N1-4": 1,
+          "1H4N2-2": 1,
+          "1H4N6-1": 1
+        },
+        "levels": {
+          "?": 0,
+          "C": 0,
+          "H": 7,
+          "N": 11,
+          "V": 3
+        },
         "question_types": {
           "TN 4 PA": 12,
-          "Đúng/Sai": 2,
           "Trả lời ngắn": 4,
-          "Tự luận": 3
+          "Tự luận": 3,
+          "Đúng/Sai": 2
         },
-        "id6_counts": {
-          "1D3H2-3": 2,
-          "1H4N2-2": 1,
-          "1D2N2-4": 1,
-          "1D3N3-2": 1,
-          "1H4N6-1": 1,
-          "1D3N1-2": 1,
-          "1D3N3-3": 1,
-          "1D5N1-3": 1,
-          "1D3N2-1": 1,
-          "1D1N3-1": 1,
-          "1D3N1-1": 1,
-          "1H4N1-4": 1,
-          "1D3H3-3": 1,
-          "1D5H2-2": 1,
-          "1H4H4-2": 1,
-          "1D1V5-3": 1,
-          "1D3V1-5": 1,
-          "1H4H2-2": 1,
-          "1D2H1-3": 1,
-          "1D3V3-6": 1
-        }
+        "total": 21
       }
     },
     {
@@ -285,14 +463,6 @@
       "warningsCount": 0,
       "questionCount": 21,
       "matrix": {
-        "total": 21,
-        "levels": {
-          "N": 12,
-          "H": 7,
-          "V": 2,
-          "C": 0,
-          "?": 0
-        },
         "chapters": {
           "1D1": 5,
           "1D2": 4,
@@ -300,34 +470,42 @@
           "1D5": 3,
           "1H4": 6
         },
+        "id6_counts": {
+          "1D1H2-2": 1,
+          "1D1H3-4": 1,
+          "1D1N2-2": 1,
+          "1D1N3-2": 1,
+          "1D1N4-2": 1,
+          "1D2H2-4": 1,
+          "1D2N1-3": 1,
+          "1D2N3-4": 1,
+          "1D2V3-8": 1,
+          "1D3H3-3": 1,
+          "1D3N1-2": 1,
+          "1D3N2-2": 1,
+          "1D5H1-3": 1,
+          "1D5N1-2": 1,
+          "1D5N1-4": 1,
+          "1H4H3-2": 2,
+          "1H4N1-3": 1,
+          "1H4N2-2": 1,
+          "1H4N4-2": 1,
+          "1H4V1-4": 1
+        },
+        "levels": {
+          "?": 0,
+          "C": 0,
+          "H": 7,
+          "N": 12,
+          "V": 2
+        },
         "question_types": {
           "TN 4 PA": 12,
-          "Đúng/Sai": 2,
           "Trả lời ngắn": 4,
-          "Tự luận": 3
+          "Tự luận": 3,
+          "Đúng/Sai": 2
         },
-        "id6_counts": {
-          "1H4H3-2": 2,
-          "1H4N2-2": 1,
-          "1D5N1-2": 1,
-          "1D3N1-2": 1,
-          "1H4N1-3": 1,
-          "1D3N2-2": 1,
-          "1D2N3-4": 1,
-          "1D1N4-2": 1,
-          "1D1N2-2": 1,
-          "1D5N1-4": 1,
-          "1D2N1-3": 1,
-          "1H4N4-2": 1,
-          "1D1N3-2": 1,
-          "1D2H2-4": 1,
-          "1D1H3-4": 1,
-          "1D5H1-3": 1,
-          "1H4V1-4": 1,
-          "1D3H3-3": 1,
-          "1D1H2-2": 1,
-          "1D2V3-8": 1
-        }
+        "total": 21
       }
     },
     {
@@ -347,22 +525,22 @@
       "warningsCount": 1,
       "questionCount": 22,
       "matrix": {
-        "total": 22,
-        "levels": {
-          "N": 0,
-          "H": 0,
-          "V": 0,
-          "C": 0,
-          "?": 22
-        },
         "chapters": {},
+        "id6_counts": {},
+        "levels": {
+          "?": 22,
+          "C": 0,
+          "H": 0,
+          "N": 0,
+          "V": 0
+        },
         "question_types": {
           "TN 4 PA": 12,
-          "Đúng/Sai": 4,
           "Trả lời ngắn": 3,
-          "Tự luận": 3
+          "Tự luận": 3,
+          "Đúng/Sai": 4
         },
-        "id6_counts": {}
+        "total": 22
       }
     },
     {
@@ -382,14 +560,6 @@
       "warningsCount": 0,
       "questionCount": 19,
       "matrix": {
-        "total": 19,
-        "levels": {
-          "N": 10,
-          "H": 7,
-          "V": 2,
-          "C": 0,
-          "?": 0
-        },
         "chapters": {
           "1D1": 4,
           "1D2": 5,
@@ -397,36 +567,863 @@
           "1D5": 2,
           "1H4": 4
         },
-        "question_types": {
-          "TN 4 PA": 12,
-          "Đúng/Sai": 4,
-          "Tự luận": 3
-        },
         "id6_counts": {
+          "1D1H4-7": 1,
           "1D1N2-4": 1,
           "1D1N3-2": 1,
-          "1D1H4-7": 1,
           "1D1N5-3": 1,
+          "1D2H3-4": 1,
+          "1D2H3-8": 1,
           "1D2N1-4": 1,
           "1D2N2-2": 1,
-          "1D2H3-4": 1,
-          "1D5N1-3": 1,
-          "1H4N3-2": 1,
-          "1H4N5-3": 1,
+          "1D2V3-8": 1,
+          "1D3H2-5": 1,
+          "1D3H3-3": 1,
           "1D3N1-2": 1,
           "1D3N2-7": 1,
           "1D5H2-3": 1,
-          "1D2H3-8": 1,
+          "1D5N1-3": 1,
           "1H4H4-2": 1,
-          "1D3H3-3": 1,
-          "1D2V3-8": 1,
-          "1D3H2-5": 1,
+          "1H4N3-2": 1,
+          "1H4N5-3": 1,
           "1H4V4-6": 1
-        }
+        },
+        "levels": {
+          "?": 0,
+          "C": 0,
+          "H": 7,
+          "N": 10,
+          "V": 2
+        },
+        "question_types": {
+          "TN 4 PA": 12,
+          "Tự luận": 3,
+          "Đúng/Sai": 4
+        },
+        "total": 19
       }
     }
   ],
   "questions": [
+    {
+      "uid": "atm_741048638fd2",
+      "source": "de_thi_thu_tn_thpt_2027_lan_1_mon_toan_truong_thpt_bai_chay_quang_ninh_629308.tex",
+      "tex": "\\begin{ex}%[1D1N5-3]\nTập nghiệm của phương trình $\\sin x = 0$ là:\n\\choice\n{$\\mathcal{S} = \\left\\{\\dfrac{\\pi}{2} + k\\pi \\;\\middle|\\; k \\in \\mathbb{Z}\\right\\}$}\n{\\True $\\mathcal{S} = \\{k\\pi \\mid k \\in \\mathbb{Z}\\}$}\n{$\\mathcal{S} = \\left\\{\\dfrac{\\pi}{2} + k2\\pi \\;\\middle|\\; k \\in \\mathbb{Z}\\right\\}$}\n{$\\mathcal{S} = \\{k2\\pi \\mid k \\in \\mathbb{Z}\\}$}\n\\loigiai{\nTa có $\\sin x = 0 \\Leftrightarrow x = k\\pi$ ($k \\in \\mathbb{Z}$).\n\nVậy tập nghiệm của phương trình là $\\mathcal{S} = \\{k\\pi \\mid k \\in \\mathbb{Z}\\}$.\n}\n\\end{ex}",
+      "id": "1D1N5-3",
+      "chapter": "1D1",
+      "lesson": "1D1?5",
+      "level": "N",
+      "type": "ABCD",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_1589f1abf08e",
+      "source": "de_thi_thu_tn_thpt_2027_lan_1_mon_toan_truong_thpt_bai_chay_quang_ninh_629308.tex",
+      "tex": "\\begin{ex}%[2D3H1-3]\nMẫu số liệu ghép nhóm thống kê mức lương của một công ty (đơn vị: triệu đồng) được cho trong bảng dưới đây:\n\\begin{center}\n\\begin{tabular}{|c|c|c|c|c|c|}\n\\hline\n\\begin{tabular}{c} Nhóm \\\\ (đơn vị: triệu đồng) \\end{tabular} & $[6;8)$ & $[8;10)$ & $[10;12)$ & $[12;14)$ & $[14;16)$ \\\\\n\\hline\nTần số & $6$ & $14$ & $18$ & $10$ & $2$ \\\\\n\\hline\n\\end{tabular}\n\\end{center}\nTìm khoảng tứ phân vị $\\Delta_Q$ của mẫu số liệu ghép nhóm (làm tròn đến hàng phần trăm).\n\\choice\n{$3{,}15$}\n{\\True $3{,}02$}\n{$3{,}34$}\n{$2{,}96$}\n\\loigiai{\nCỡ mẫu $n = 6 + 14 + 18 + 10 + 2 = 50$.\n\nTa có $\\dfrac{n}{4} = 12{,}5$ và $6 < 12{,}5 < 6 + 14 = 20$ nên nhóm chứa tứ phân vị thứ nhất $Q_1$ là $[8;10)$.\n\\[\nQ_1 = 8 + \\dfrac{12{,}5 - 6}{14} \\times 2 = \\dfrac{125}{14}.\n\\]\nTa có $\\dfrac{3n}{4} = 37{,}5$ và $20 < 37{,}5 < 20 + 18 = 38$ nên nhóm chứa tứ phân vị thứ ba $Q_3$ là $[10;12)$.\n\\[\nQ_3 = 10 + \\dfrac{37{,}5 - 20}{18} \\times 2 = \\dfrac{215}{18}.\n\\]\nKhoảng tứ phân vị là\n\\[\n\\Delta_Q = Q_3 - Q_1 = \\dfrac{215}{18} - \\dfrac{125}{14} = \\dfrac{190}{63} \\approx 3{,}02.\n\\]\n}\n\\end{ex}",
+      "id": "2D3H1-3",
+      "chapter": "2D3",
+      "lesson": "2D3?1",
+      "level": "H",
+      "type": "ABCD",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_f90c953c50c5",
+      "source": "de_thi_thu_tn_thpt_2027_lan_1_mon_toan_truong_thpt_bai_chay_quang_ninh_629308.tex",
+      "tex": "\\begin{ex}%[2H2N2-3]\nTrong không gian $Oxyz$, vectơ $\\vec{a} = 7\\vec{i} + 4\\vec{j} + 2\\vec{k}$ có tọa độ là:\n\\choice\n{$(-7; -4; -2)$}\n{$(7; -4; -2)$}\n{\\True $(7; 4; 2)$}\n{$(-7; 4; 2)$}\n\\loigiai{\nVì $\\vec{a} = 7\\vec{i} + 4\\vec{j} + 2\\vec{k}$ nên $\\vec{a} = (7; 4; 2)$.\n}\n\\end{ex}",
+      "id": "2H2N2-3",
+      "chapter": "2H2",
+      "lesson": "2H2?2",
+      "level": "N",
+      "type": "ABCD",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_eb56340fb35a",
+      "source": "de_thi_thu_tn_thpt_2027_lan_1_mon_toan_truong_thpt_bai_chay_quang_ninh_629308.tex",
+      "tex": "\\begin{ex}%[1H8N6-1]\nCho hình chóp $S.ABCD$ có đáy $ABCD$ là hình vuông và cạnh bên $SA$ vuông góc với mặt phẳng đáy $(ABCD)$. Góc tạo bởi đường thẳng $SC$ và mặt phẳng $(ABCD)$ là góc:\n\\begin{center}\n\\begin{tikzpicture}[scale=0.8, line join=round, line cap=round]\n  \\coordinate (A) at (0,0);\n  \\coordinate (B) at (-1.5,-1.5);\n  \\coordinate (C) at (2,-1.5);\n  \\coordinate (D) at (3.5,0);\n  \\coordinate (S) at (0,3);\n\n  \\draw[dashed] (A) -- (D) (A) -- (B) (A) -- (S) (A) -- (C);\n  \\draw (S) -- (B) -- (C) -- (D) -- (S) (S) -- (C);\n\n  \\draw (0,0.3) -- (0.3,0.3) -- (0.3,0);\n  \\draw (-0.2,-0.2) -- (-0.2,0.1) -- (0,0.3);\n\n  \\node[left] at (A) {$A$};\n  \\node[below left] at (B) {$B$};\n  \\node[below right] at (C) {$C$};\n  \\node[right] at (D) {$D$};\n  \\node[above] at (S) {$S$};\n\\end{tikzpicture}\n\\end{center}\n\\choice\n{\\True $\\widehat{SCA}$}\n{$\\widehat{SDA}$}\n{$\\widehat{ASC}$}\n{$\\widehat{SBA}$}\n\\loigiai{\nVì $SA \\perp (ABCD)$ nên $AC$ là hình chiếu vuông góc của $SC$ trên mặt phẳng $(ABCD)$.\n\nDo đó góc giữa đường thẳng $SC$ và mặt phẳng $(ABCD)$ là góc giữa $SC$ và $AC$, tức là góc $\\widehat{SCA}$.\n}\n\\end{ex}",
+      "id": "1H8N6-1",
+      "chapter": "1H8",
+      "lesson": "1H8?6",
+      "level": "N",
+      "type": "ABCD",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_ae0f942a2855",
+      "source": "de_thi_thu_tn_thpt_2027_lan_1_mon_toan_truong_thpt_bai_chay_quang_ninh_629308.tex",
+      "tex": "\\begin{ex}%[2D3N1-2]\nKhi đo mắt cho học sinh khối 12 bị cận thị ở một trường THPT, nhân viên y tế ghi nhận lại độ cận của các em trong bảng sau:\n\\begin{center}\n\\begin{tabular}{|c|c|c|c|c|c|}\n\\hline\nĐộ cận (diopter) & $[0{,}25; 0{,}75)$ & $[0{,}75; 1{,}25)$ & $[1{,}25; 1{,}75)$ & $[1{,}75; 2{,}25)$ & $[2{,}25; 2{,}75)$ \\\\\n\\hline\nSố học sinh & $25$ & $32$ & $14$ & $12$ & $4$ \\\\\n\\hline\n\\end{tabular}\n\\end{center}\nKhoảng biến thiên $R$ của mẫu số liệu ghép nhóm trên là:\n\\choice\n{\\True $2{,}5$}\n{$2{,}75$}\n{$32$}\n{$0{,}5$}\n\\loigiai{\nKhoảng biến thiên của mẫu số liệu ghép nhóm là\n\\[\nR = 2{,}75 - 0{,}25 = 2{,}5.\n\\]\n}\n\\end{ex}",
+      "id": "2D3N1-2",
+      "chapter": "2D3",
+      "lesson": "2D3?1",
+      "level": "N",
+      "type": "ABCD",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_ef8067ce3eee",
+      "source": "de_thi_thu_tn_thpt_2027_lan_1_mon_toan_truong_thpt_bai_chay_quang_ninh_629308.tex",
+      "tex": "\\begin{ex}%[2D1N5-3]\nCho hàm số bậc ba $y = f(x)$ có đồ thị $(C)$ như hình vẽ dưới đây:\n\\begin{center}\n\\begin{tikzpicture}[scale=0.7, line join=round, line cap=round, >=stealth]\n  \\draw[->] (-2.5,0) -- (3,0) node[right] {$x$};\n  \\draw[->] (0,-2) -- (0,4) node[above] {$y$};\n  \\node[below left] at (0,0) {$O$};\n  \\draw[dashed] (-1,0) node[above] {$-1$} -- (-1,-1) -- (0,-1) node[right] {$-1$};\n  \\draw[dashed] (1,0) node[below] {$1$} -- (1,3) -- (0,3) node[left] {$3$};\n  \\draw[thick, red, smooth, domain=-2.1:2.4] plot (\\x, {-(\\x)^3 + 3*(\\x) + 1});\n\\end{tikzpicture}\n\\end{center}\nSố nghiệm của phương trình $-2f(x) + 2 = 0$ là:\n\\choice\n{$4$}\n{$0$}\n{$2$}\n{\\True $3$}\n\\loigiai{\nTa có $-2f(x) + 2 = 0 \\Leftrightarrow f(x) = 1$.\n\nSố nghiệm của phương trình bằng số giao điểm của đồ thị $(C)$ và đường thẳng $y = 1$.\n\nHàm số có giá trị cực tiểu bằng $-1$, giá trị cực đại bằng $3$. Vì $-1 < 1 < 3$ nên đường thẳng $y = 1$ cắt đồ thị $(C)$ tại $3$ điểm phân biệt.\n\nVậy phương trình có $3$ nghiệm.\n}\n\\end{ex}",
+      "id": "2D1N5-3",
+      "chapter": "2D1",
+      "lesson": "2D1?5",
+      "level": "N",
+      "type": "ABCD",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_c25967272267",
+      "source": "de_thi_thu_tn_thpt_2027_lan_1_mon_toan_truong_thpt_bai_chay_quang_ninh_629308.tex",
+      "tex": "\\begin{ex}%[2H2N2-3]\nTrong không gian $Oxyz$, cho hai vectơ $\\vec{u} = (1; -4; 0)$ và $\\vec{v} = (-1; -2; 1)$. Vectơ $\\vec{u} + 3\\vec{v}$ có tọa độ là:\n\\choice\n{$(-2; -6; 3)$}\n{$(-2; -10; -3)$}\n{$(-4; -8; 4)$}\n{\\True $(-2; -10; 3)$}\n\\loigiai{\nTa có $3\\vec{v} = (-3; -6; 3)$.\n\nSuy ra $\\vec{u} + 3\\vec{v} = (1 - 3; -4 - 6; 0 + 3) = (-2; -10; 3)$.\n}\n\\end{ex}",
+      "id": "2H2N2-3",
+      "chapter": "2H2",
+      "lesson": "2H2?2",
+      "level": "N",
+      "type": "ABCD",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_4d11cc0a556a",
+      "source": "de_thi_thu_tn_thpt_2027_lan_1_mon_toan_truong_thpt_bai_chay_quang_ninh_629308.tex",
+      "tex": "\\begin{ex}%[2D1H3-1]\nTổng của giá trị nhỏ nhất và giá trị lớn nhất của hàm số $y = x + \\dfrac{9}{x}$ trên đoạn $[2; 4]$ bằng:\n\\choice\n{$\\dfrac{29}{4}$}\n{$\\dfrac{49}{4}$}\n{$12$}\n{\\True $\\dfrac{25}{2}$}\n\\loigiai{\nHàm số $y = x + \\dfrac{9}{x}$ liên tục trên đoạn $[2; 4]$.\n\nTa có $y' = 1 - \\dfrac{9}{x^2} = \\dfrac{x^2 - 9}{x^2}$.\n\nTrên khoảng $(2; 4)$, $y' = 0 \\Leftrightarrow x = 3$.\n\nTính các giá trị:\n\\[\ny(2) = \\dfrac{13}{2}, \\quad y(3) = 6, \\quad y(4) = \\dfrac{25}{4}.\n\\]\nSuy ra $\\max\\limits_{[2; 4]} y = \\dfrac{13}{2}$, $\\min\\limits_{[2; 4]} y = 6$.\n\nTổng cần tìm bằng $\\dfrac{13}{2} + 6 = \\dfrac{25}{2}$.\n}\n\\end{ex}",
+      "id": "2D1H3-1",
+      "chapter": "2D1",
+      "lesson": "2D1?3",
+      "level": "H",
+      "type": "ABCD",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_0f0c9694a552",
+      "source": "de_thi_thu_tn_thpt_2027_lan_1_mon_toan_truong_thpt_bai_chay_quang_ninh_629308.tex",
+      "tex": "\\begin{ex}%[2D1H4-1]\nCho hàm số $y = \\dfrac{ax^2+bx+c}{mx+n}$ (với $a \\neq 0; m \\neq 0$) có đồ thị như hình vẽ dưới đây.\n\\begin{center}\n\\begin{tikzpicture}[scale=0.7, line join=round, line cap=round, >=stealth]\n  \\draw[->] (-3,0) -- (4,0) node[right] {$x$};\n  \\draw[->] (0,-4) -- (0,3) node[above] {$y$};\n  \\node[above left] at (0,0) {$O$};\n  \\draw[dashed, thick, blue] (1,-4) -- (1,3);\n  \\draw[dashed, thick, blue] (-1,-3) -- (4,2);\n  \\node[above left] at (1,0) {$1$};\n  \\node[above] at (2,0) {$2$};\n  \\node[left] at (0,-2) {$-2$};\n  \\draw[thick, red, smooth, domain=1.3:3.8] plot (\\x, {\\x - 2 + 1/(\\x - 1)});\n  \\draw[thick, red, smooth, domain=-2.5:0.7] plot (\\x, {\\x - 2 + 1/(\\x - 1)});\n\\end{tikzpicture}\n\\end{center}\nPhương trình đường tiệm cận xiên của đồ thị hàm số đã cho là:\n\\choice\n{\\True $y = x - 2$}\n{$y = 2x - 2$}\n{$y = x + 2$}\n{$y = 2x + 2$}\n\\loigiai{\nGọi phương trình đường tiệm cận xiên là $y = px + q$.\n\nTừ hình vẽ, đường tiệm cận xiên đi qua hai điểm $(0; -2)$ và $(2; 0)$ nên ta có hệ phương trình:\n\\[\n\\heva{& q = -2 \\\\ & 2p + q = 0} \\Leftrightarrow \\heva{& p = 1 \\\\ & q = -2.}\n\\]\nVậy phương trình đường tiệm cận xiên là $y = x - 2$.\n}\n\\end{ex}",
+      "id": "2D1H4-1",
+      "chapter": "2D1",
+      "lesson": "2D1?4",
+      "level": "H",
+      "type": "ABCD",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_efac02b73e17",
+      "source": "de_thi_thu_tn_thpt_2027_lan_1_mon_toan_truong_thpt_bai_chay_quang_ninh_629308.tex",
+      "tex": "\\begin{ex}%[1D2N2-4]\nCho cấp số cộng $(u_n)$ có $u_1 = 3$ và công sai $d = -4$. Giá trị của $u_7$ bằng:\n\\choice\n{$21$}\n{$-25$}\n{$27$}\n{\\True $-21$}\n\\loigiai{\nTa có $u_7 = u_1 + 6d = 3 + 6 \\times (-4) = -21$.\n}\n\\end{ex}",
+      "id": "1D2N2-4",
+      "chapter": "1D2",
+      "lesson": "1D2?2",
+      "level": "N",
+      "type": "ABCD",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_8feff0aa288c",
+      "source": "de_thi_thu_tn_thpt_2027_lan_1_mon_toan_truong_thpt_bai_chay_quang_ninh_629308.tex",
+      "tex": "\\begin{ex}%[1H8N7-1]\nMột khối lăng trụ có chiều cao $h = 4a$ và diện tích đáy $B = 3a^2$. Thể tích của khối lăng trụ đó bằng:\n\\choice\n{\\True $12a^3$}\n{$4a^3$}\n{$7a^3$}\n{$6a^3$}\n\\loigiai{\nThể tích của khối lăng trụ là $V = B \\cdot h = 3a^2 \\cdot 4a = 12a^3$.\n}\n\\end{ex}",
+      "id": "1H8N7-1",
+      "chapter": "1H8",
+      "lesson": "1H8?7",
+      "level": "N",
+      "type": "ABCD",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_28236e995240",
+      "source": "de_thi_thu_tn_thpt_2027_lan_1_mon_toan_truong_thpt_bai_chay_quang_ninh_629308.tex",
+      "tex": "\\begin{ex}%[2H2N1-2]\nCho hình hộp $ABCD.A'B'C'D'$. Vectơ $\\vec{v} = \\vec{B'A'} + \\vec{B'C'} + \\vec{B'B}$ bằng vectơ nào dưới đây?\n\\begin{center}\n\\begin{tikzpicture}[scale=0.7, line join=round, line cap=round]\n  \\coordinate (Bp) at (0,0);\n  \\coordinate (Ap) at (1.5,0.7);\n  \\coordinate (Cp) at (3,0);\n  \\coordinate (Dp) at ($(Ap)+(Cp)-(Bp)$);\n  \\coordinate (B) at (1,2.5);\n  \\coordinate (A) at ($(Ap)+(B)-(Bp)$);\n  \\coordinate (C) at ($(Cp)+(B)-(Bp)$);\n  \\coordinate (D) at ($(Dp)+(B)-(Bp)$);\n\n  \\draw[dashed] (Bp) -- (Ap) -- (Dp) (Ap) -- (A);\n  \\draw (Bp) -- (Cp) -- (Dp) -- (D) -- (C) -- (Cp) (B) -- (A) -- (D) (B) -- (C) (Bp) -- (B);\n\n  \\node[left] at (Bp) {$B'$};\n  \\node[above left] at (Ap) {$A'$};\n  \\node[below] at (Cp) {$C'$};\n  \\node[right] at (Dp) {$D'$};\n  \\node[above left] at (A) {$A$};\n  \\node[left] at (B) {$B$};\n  \\node[below] at (C) {$C$};\n  \\node[above right] at (D) {$D$};\n\\end{tikzpicture}\n\\end{center}\n\\choice\n{$\\vec{B'D'}$}\n{$\\vec{DB'}$}\n{$\\vec{BD'}$}\n{\\True $\\vec{B'D}$}\n\\loigiai{\nÁp dụng quy tắc hình hộp cho hình hộp $ABCD.A'B'C'D'$ với ba cạnh xuất phát từ đỉnh $B'$ là $B'A'$, $B'C'$, $B'B$, ta có\n\\[\n\\vec{v} = \\vec{B'A'} + \\vec{B'C'} + \\vec{B'B} = \\vec{B'D}.\n\\]\n}\n\\end{ex}",
+      "id": "2H2N1-2",
+      "chapter": "2H2",
+      "lesson": "2H2?1",
+      "level": "N",
+      "type": "ABCD",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_a4c31970c336",
+      "source": "de_thi_thu_tn_thpt_2027_lan_1_mon_toan_truong_thpt_bai_chay_quang_ninh_629308.tex",
+      "tex": "\\begin{ex}%[2D1H2-1]\nCho hàm số $y = \\log_3(x^2 - 6x + 12)$ có đồ thị $(C)$. Xét tính đúng sai của các mệnh đề sau:\n\\choiceTF\n{\\True Hàm số có tập xác định là $D = \\mathbb{R}$}\n{Có $18$ điểm thuộc $(C)$ nằm dưới đường thẳng $d\\colon y = 4$ và có hoành độ là số nguyên}\n{\\True Đồ thị $(C)$ cắt đường thẳng $\\Delta\\colon y = 2$ tại hai điểm $A$ và $B$, gọi $M$ là điểm cực trị của $(C)$. Diện tích tam giác $MAB$ bằng $\\sqrt{6}$}\n{\\True Hàm số đạt cực tiểu tại $x = 3$}\n\\loigiai{\nTa có $x^2 - 6x + 12 = (x - 3)^2 + 3 > 0$ với mọi $x \\in \\mathbb{R}$ nên hàm số có tập xác định là $D = \\mathbb{R}$.\n\nĐạo hàm: $y' = \\dfrac{2x - 6}{(x^2 - 6x + 12)\\ln 3}$.\n\nTa có $y' = 0 \\Leftrightarrow x = 3$, khi đó $y(3) = \\log_3 3 = 1$.\n\nBảng biến thiên:\n\\begin{center}\n\\begin{tikzpicture}\n  \\tkzTabInit[lgt=1.5,espcl=2.5]{$x$/0.8,$y'$/0.8,$y$/1.5}{$-\\infty$,$3$,$+\\infty$}\n  \\tkzTabLine{,-,$0$,+,}\n  \\tkzTabVar{+/$+\\infty$,-/$1$,+/$+\\infty$}\n\\end{tikzpicture}\n\\end{center}\n\\begin{itemchoice}\n\\itemch Đúng. Hàm số có tập xác định $D = \\mathbb{R}$.\n\\itemch Sai. Điểm thuộc $(C)$ nằm dưới đường thẳng $d\\colon y = 4$ khi và chỉ khi\n\\[\n\\log_3(x^2 - 6x + 12) < 4 \\Leftrightarrow x^2 - 6x + 12 < 81 \\Leftrightarrow (x - 3)^2 < 78 \\Leftrightarrow 3 - \\sqrt{78} < x < 3 + \\sqrt{78}.\n\\]\nVì $8 < \\sqrt{78} < 9$ nên $-5{,}83 < x < 11{,}83$. Do $x \\in \\mathbb{Z}$ nên $x \\in \\{-5; -4; \\ldots; 11\\}$.\n\nSố giá trị nguyên của $x$ là $11 - (-5) + 1 = 17$, tức là có $17$ điểm thỏa mãn.\n\\itemch Đúng. Phương trình hoành độ giao điểm của $(C)$ và $\\Delta$ là\n\\[\n\\log_3(x^2 - 6x + 12) = 2 \\Leftrightarrow x^2 - 6x + 12 = 9 \\Leftrightarrow (x - 3)^2 = 6 \\Leftrightarrow x = 3 \\pm \\sqrt{6}.\n\\]\nSuy ra $AB = |(3 + \\sqrt{6}) - (3 - \\sqrt{6})| = 2\\sqrt{6}$.\n\nĐiểm cực tiểu của đồ thị $(C)$ là $M(3; 1)$, khoảng cách từ $M$ đến đường thẳng $\\Delta\\colon y = 2$ là $d(M, \\Delta) = |2 - 1| = 1$.\n\nDiện tích tam giác $MAB$ là $S_{MAB} = \\dfrac{1}{2} \\cdot AB \\cdot d(M, \\Delta) = \\dfrac{1}{2} \\cdot 2\\sqrt{6} \\cdot 1 = \\sqrt{6}$.\n\\itemch Đúng. Từ bảng biến thiên, hàm số đạt cực tiểu tại $x = 3$.\n\\end{itemchoice}\n}\n\\end{ex}",
+      "id": "2D1H2-1",
+      "chapter": "2D1",
+      "lesson": "2D1?2",
+      "level": "H",
+      "type": "TF",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_32ffb12dbbb7",
+      "source": "de_thi_thu_tn_thpt_2027_lan_1_mon_toan_truong_thpt_bai_chay_quang_ninh_629308.tex",
+      "tex": "\\begin{ex}%[2D1H3-6]\nMột xưởng sản xuất linh kiện điện tử công nghệ cao sản xuất $x$ (nghìn sản phẩm) mỗi tuần. Tổng chi phí vận hành trong một tuần bao gồm các khoản sau: $18$ triệu đồng tiền thuê mặt bằng và quản lý cố định; $0{,}45$ triệu đồng chi phí nguyên vật liệu và nhân công trực tiếp cho mỗi nghìn sản phẩm; $0{,}002x^2$ triệu đồng chi phí khấu hao và bảo trì hệ thống robot tự động. Biết năng lực sản xuất tối đa mỗi tuần của xưởng là $150$ nghìn sản phẩm. Gọi $C(x)$ (triệu đồng) là tổng chi phí sản xuất $x$ nghìn sản phẩm mỗi tuần và $\\bar{c}(x)$ (triệu đồng/nghìn sản phẩm) là chi phí trung bình trên mỗi nghìn sản phẩm. Xét tính đúng sai của các mệnh đề sau:\n\\choiceTF\n{\\True Khi xưởng hoạt động hết công suất tối đa trong một tuần, tổng chi phí sản xuất phải trả là $130{,}5$ triệu đồng}\n{\\True Chi phí trung bình cho mỗi nghìn sản phẩm được xác định bởi công thức $\\bar{c}(x) = 0{,}002x + 0{,}45 + \\dfrac{18}{x}$ với $x \\in (0; 150]$}\n{Chi phí biên tại mức sản lượng $x$ nghìn sản phẩm là $C'(x) = 0{,}04x + 0{,}45$}\n{Để chi phí trung bình trên mỗi nghìn sản phẩm đạt mức thấp nhất, xưởng cần sản xuất $95\\,000$ sản phẩm mỗi tuần}\n\\loigiai{\nTổng chi phí sản xuất $x$ nghìn sản phẩm mỗi tuần là\n\\[\nC(x) = 0{,}002x^2 + 0{,}45x + 18 \\quad (\\text{triệu đồng}), \\text{ với } x \\in (0; 150].\n\\]\n\\begin{itemchoice}\n\\itemch Đúng. Khi xưởng hoạt động hết công suất tối đa thì $x = 150$.\n\\[\nC(150) = 0{,}002 \\cdot 150^2 + 0{,}45 \\cdot 150 + 18 = 130{,}5 \\text{ triệu đồng}.\n\\]\n\\itemch Đúng. Chi phí trung bình cho mỗi nghìn sản phẩm là\n\\[\n\\bar{c}(x) = \\dfrac{C(x)}{x} = 0{,}002x + 0{,}45 + \\dfrac{18}{x} \\quad \\text{với } x \\in (0; 150].\n\\]\n\\itemch Sai. Chi phí biên là đạo hàm của hàm tổng chi phí:\n\\[\nC'(x) = (0{,}002x^2 + 0{,}45x + 18)' = 0{,}004x + 0{,}45 \\neq 0{,}04x + 0{,}45.\n\\]\n\\itemch Sai. Ta có $\\bar{c}'(x) = 0{,}002 - \\dfrac{18}{x^2}$.\nVới $x \\in (0; 150]$, $\\bar{c}'(x) = 0 \\Leftrightarrow x^2 = \\dfrac{18}{0{,}002} = 9000 \\Leftrightarrow x = 30\\sqrt{10} \\approx 94{,}868$ nghìn sản phẩm.\n\nVậy để chi phí trung bình trên mỗi nghìn sản phẩm đạt mức thấp nhất, xưởng cần sản xuất khoảng $94\\,868$ sản phẩm mỗi tuần, không phải $95\\,000$ sản phẩm.\n\\end{itemchoice}\n}\n\\end{ex}",
+      "id": "2D1H3-6",
+      "chapter": "2D1",
+      "lesson": "2D1?3",
+      "level": "H",
+      "type": "TF",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_4aeedb232efe",
+      "source": "de_thi_thu_tn_thpt_2027_lan_1_mon_toan_truong_thpt_bai_chay_quang_ninh_629308.tex",
+      "tex": "\\begin{ex}%[2D1V5-4]\nCho hàm số $y = f(x) = \\dfrac{x^2+3x+6}{x+1}$ có đồ thị $(H)$ và đường tròn $(C)\\colon (x - 1)^2 + (y - 3)^2 = 5$ có tâm $I$. Gọi $\\Delta$ là đường thẳng đi qua hai điểm cực trị của $(H)$. Các mệnh đề sau đúng hay sai?\n\\choiceTF\n{\\True Hàm số $f(x)$ đồng biến trên các khoảng $(-\\infty; -3)$ và $(1; +\\infty)$}\n{\\True Đường thẳng $\\Delta$ cắt $(C)$ tại hai điểm phân biệt $M, N$. Khi điểm $P$ di động trên $(C)$ và khác $M, N$, diện tích tam giác $PMN$ có giá trị lớn nhất bằng $\\dfrac{7\\sqrt{21}}{5}$}\n{\\True Giá trị nhỏ nhất của hàm số $f(x)$ trên đoạn $[0; 3]$ bằng $5$}\n{Khoảng cách từ $I$ đến đường tiệm cận đứng của $(H)$ bằng $1$}\n\\loigiai{\nTập xác định $D = \\mathbb{R} \\setminus \\{-1\\}$.\n\nTa có $f(x) = x + 2 + \\dfrac{4}{x + 1} \\implies f'(x) = 1 - \\dfrac{4}{(x + 1)^2} = \\dfrac{x^2 + 2x - 3}{(x + 1)^2}$.\n\n$f'(x) = 0 \\Leftrightarrow \\hoac{& x = 1 \\\\ & x = -3.}$\n\nBảng biến thiên:\n\\begin{center}\n\\begin{tikzpicture}\n  \\tkzTabInit[lgt=1.5,espcl=2]{$x$/0.8,$f'(x)$/0.8,$f(x)$/1.5}{$-\\infty$,$-3$,$-1$,$1$,$+\\infty$}\n  \\tkzTabLine{,+,$0$,-,d,-,$0$,+,}\n  \\tkzTabVar{-/$-\\infty$,+/$-3$,-D+/$-\\infty$/$+\\infty$,-/$5$,+/$+\\infty$}\n\\end{tikzpicture}\n\\end{center}\n\\begin{itemchoice}\n\\itemch Đúng. Từ bảng biến thiên, hàm số đồng biến trên các khoảng $(-\\infty; -3)$ và $(1; +\\infty)$.\n\\itemch Đúng. Hai điểm cực trị của $(H)$ là $(-3; -3)$ và $(1; 5)$.\n\nĐường thẳng $\\Delta$ đi qua hai điểm này có phương trình: $\\dfrac{y - 5}{-3 - 5} = \\dfrac{x - 1}{-3 - 1} \\Leftrightarrow y = 2x + 3 \\Leftrightarrow 2x - y + 3 = 0$.\n\nĐường tròn $(C)$ có tâm $I(1; 3)$ và bán kính $R = \\sqrt{5}$.\n\nKhoảng cách từ $I$ đến $\\Delta$ là:\n\\[\nd(I, \\Delta) = \\dfrac{|2(1) - 3 + 3|}{\\sqrt{2^2 + (-1)^2}} = \\dfrac{2}{\\sqrt{5}} < R = \\sqrt{5}.\n\\]\nDo đó $\\Delta$ cắt $(C)$ tại hai điểm phân biệt $M, N$.\n\\[\nMN = 2\\sqrt{R^2 - d^2(I, \\Delta)} = 2\\sqrt{5 - \\dfrac{4}{5}} = \\dfrac{2\\sqrt{21}}{\\sqrt{5}}.\n\\]\nVới điểm $P \\in (C)$, khoảng cách từ $P$ đến $\\Delta$ lớn nhất là:\n\\[\nd(P, \\Delta)_{\\max} = R + d(I, \\Delta) = \\sqrt{5} + \\dfrac{2}{\\sqrt{5}} = \\dfrac{7}{\\sqrt{5}}.\n\\]\nDiện tích tam giác $PMN$ lớn nhất bằng:\n\\[\nS_{\\max} = \\dfrac{1}{2} \\cdot MN \\cdot d(P, \\Delta)_{\\max} = \\dfrac{1}{2} \\cdot \\dfrac{2\\sqrt{21}}{\\sqrt{5}} \\cdot \\dfrac{7}{\\sqrt{5}} = \\dfrac{7\\sqrt{21}}{5}.\n\\]\n\\itemch Đúng. Trên đoạn $[0; 3]$, hàm số nghịch biến trên $[0; 1)$ và đồng biến trên $(1; 3]$ nên\n\\[\n\\min_{[0; 3]} f(x) = f(1) = 5.\n\\]\n\\itemch Sai. Đường tiệm cận đứng của $(H)$ là $x = -1$.\n\nKhoảng cách từ $I(1; 3)$ đến đường tiệm cận đứng là $|1 - (-1)| = 2 \\neq 1$.\n\\end{itemchoice}\n}\n\\end{ex}",
+      "id": "2D1V5-4",
+      "chapter": "2D1",
+      "lesson": "2D1?5",
+      "level": "V",
+      "type": "TF",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_f4c4ac0983b1",
+      "source": "de_thi_thu_tn_thpt_2027_lan_1_mon_toan_truong_thpt_bai_chay_quang_ninh_629308.tex",
+      "tex": "\\begin{ex}%[2H2H2-4]\nTrong không gian $Oxyz$, cho ba điểm $A(1; -2; 3), B(-2; 0; 1), C(4; 1; 2)$. Các mệnh đề sau đúng hay sai?\n\\choiceTF\n{\\True Lấy điểm $M$ thuộc trục $Ox$ sao cho biểu thức $T = 2MA^2 - MB^2 + MC^2$ đạt giá trị nhỏ nhất. Khi đó, hoành độ của $M$ bằng $4$}\n{\\True Tích vô hướng của hai vectơ $\\vec{AB}$ và $\\vec{AC}$ bằng $-1$}\n{\\True Côsin của góc giữa hai vectơ $\\vec{AB}, \\vec{AC}$ bằng $-\\dfrac{1}{\\sqrt{323}}$}\n{Góc $\\widehat{BAC}$ là góc nhọn}\n\\loigiai{\n\\begin{itemchoice}\n\\itemch Đúng. Vì $M \\in Ox$ nên $M(m; 0; 0)$. Ta có:\n\\begin{align*}\nMA^2 &= (m - 1)^2 + 2^2 + 3^2 = m^2 - 2m + 14, \\\\\nMB^2 &= (m + 2)^2 + 0^2 + 1^2 = m^2 + 4m + 5, \\\\\nMC^2 &= (m - 4)^2 + 1^2 + 2^2 = m^2 - 8m + 21.\n\\end{align*}\nSuy ra:\n\\[\nT = 2MA^2 - MB^2 + MC^2 = 2m^2 - 16m + 44 = 2(m - 4)^2 + 12 \\ge 12.\n\\]\nDấu bằng xảy ra khi $m = 4$. Vậy hoành độ của $M$ bằng $4$.\n\\itemch Đúng. Ta có $\\vec{AB} = (-3; 2; -2)$ và $\\vec{AC} = (3; 3; -1)$.\n\\[\n\\vec{AB} \\cdot \\vec{AC} = (-3) \\cdot 3 + 2 \\cdot 3 + (-2) \\cdot (-1) = -9 + 6 + 2 = -1.\n\\]\n\\itemch Đúng. Ta có $|\\vec{AB}| = \\sqrt{(-3)^2 + 2^2 + (-2)^2} = \\sqrt{17}$, $|\\vec{AC}| = \\sqrt{3^2 + 3^2 + (-1)^2} = \\sqrt{19}$.\n\\[\n\\cos(\\vec{AB}, \\vec{AC}) = \\dfrac{\\vec{AB} \\cdot \\vec{AC}}{|\\vec{AB}| \\cdot |\\vec{AC}|} = \\dfrac{-1}{\\sqrt{17} \\cdot \\sqrt{19}} = -\\dfrac{1}{\\sqrt{323}}.\n\\]\n\\itemch Sai. Vì $\\cos \\widehat{BAC} = \\cos(\\vec{AB}, \\vec{AC}) = -\\dfrac{1}{\\sqrt{323}} < 0$ nên góc $\\widehat{BAC}$ là góc tù.\n\\end{itemchoice}\n}\n\\end{ex}",
+      "id": "2H2H2-4",
+      "chapter": "2H2",
+      "lesson": "2H2?2",
+      "level": "H",
+      "type": "TF",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_5a63b88fe9b7",
+      "source": "de_thi_thu_tn_thpt_2027_lan_1_mon_toan_truong_thpt_bai_chay_quang_ninh_629308.tex",
+      "tex": "\\begin{ex}%[1H8V5-3]\nCho hình lăng trụ đứng $ABCD.A'B'C'D'$ có đáy $ABCD$ là hình thang cân, $AD$ song song $BC$, $AB = BC = CD = 7\\sqrt{6}$, $AD = 14\\sqrt{6}$. Góc giữa mặt phẳng $(A'CD)$ và $(ABCD)$ bằng $45^\\circ$. Tính khoảng cách từ $B$ đến mặt phẳng $(A'CD)$.\n\\shortans{10,5}\n\\loigiai{\n\\begin{center}\n\\begin{tikzpicture}[scale=0.7, line join=round, line cap=round]\n  \\coordinate (A) at (0,0);\n  \\coordinate (D) at (6,0);\n  \\coordinate (B) at (1.5,-1.8);\n  \\coordinate (C) at (4.5,-1.8);\n  \\coordinate (I) at (3,-3.6);\n\n  \\coordinate (Ap) at (0,4.5);\n  \\coordinate (Dp) at (6,4.5);\n  \\coordinate (Bp) at (1.5,2.7);\n  \\coordinate (Cp) at (4.5,2.7);\n\n  \\draw[dashed] (A) -- (D) (A) -- (C) (A) -- (Ap) (Ap) -- (C) (A) -- (B) (C) -- (D);\n  \\draw (B) -- (C) (B) -- (Bp) (C) -- (Cp) (D) -- (Dp);\n  \\draw (Ap) -- (Bp) -- (Cp) -- (Dp) -- cycle;\n  \\draw (A) -- (I) -- (D);\n  \\draw (Ap) -- (D);\n\n  \\coordinate (H) at ($(Ap)!0.5!(C)$);\n  \\draw[dashed] (A) -- (H);\n  \\draw (H) node[above right] {$H$};\n\n  \\node[left] at (A) {$A$};\n  \\node[right] at (D) {$D$};\n  \\node[below left] at (B) {$B$};\n  \\node[below right] at (C) {$C$};\n  \\node[below] at (I) {$I$};\n  \\node[above left] at (Ap) {$A'$};\n  \\node[above right] at (Dp) {$D'$};\n  \\node[left] at (Bp) {$B'$};\n  \\node[above left] at (Cp) {$C'$};\n\\end{tikzpicture}\n\\end{center}\nGọi $I$ là giao điểm của $AB$ và $CD$.\n\nVì $BC \\parallel AD$ và $BC = \\dfrac{1}{2}AD$ nên $BC$ là đường trung bình của tam giác $IAD$.\n\nSuy ra $B$ là trung điểm của $IA$, $C$ là trung điểm của $ID$.\n\nTa có $IA = 2AB = 14\\sqrt{6}$, $ID = 2CD = 14\\sqrt{6}$, $AD = 14\\sqrt{6}$ nên tam giác $IAD$ đều.\n\nDo $C$ là trung điểm của $ID$ nên $AC \\perp ID$, tức là $AC \\perp CD$.\n\nTrong tam giác vuông $ACD$:\n\\[\nAC = \\sqrt{AD^2 - CD^2} = \\sqrt{(14\\sqrt{6})^2 - (7\\sqrt{6})^2} = \\sqrt{1176 - 294} = 21\\sqrt{2}.\n\\]\nVì $ABCD.A'B'C'D'$ là lăng trụ đứng nên $AA' \\perp (ABCD) \\implies AA' \\perp CD$.\n\nLại có $CD \\perp AC$ nên $CD \\perp (A'AC) \\implies CD \\perp A'C$.\n\nDo đó góc giữa $(A'CD)$ và $(ABCD)$ là $\\widehat{A'CA} = 45^\\circ$.\n\nTam giác $A'AC$ vuông tại $A$ có $\\widehat{A'CA} = 45^\\circ$. Kẻ $AH \\perp A'C$ tại $H$.\n\nDo $CD \\perp (A'AC) \\implies CD \\perp AH$, nên $AH \\perp (A'CD)$.\n\nKhoảng cách từ $A$ đến $(A'CD)$ là\n\\[\nd(A, (A'CD)) = AH = AC \\cdot \\sin 45^\\circ = 21\\sqrt{2} \\cdot \\dfrac{\\sqrt{2}}{2} = 21.\n\\]\nĐường thẳng $AB$ cắt $(A'CD)$ tại $I$ và $B$ là trung điểm của $IA$ nên\n\\[\nd(B, (A'CD)) = \\dfrac{1}{2} d(A, (A'CD)) = \\dfrac{21}{2} = 10{,}5.\n\\]\n}\n\\end{ex}",
+      "id": "1H8V5-3",
+      "chapter": "1H8",
+      "lesson": "1H8?5",
+      "level": "V",
+      "type": "TLN",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_62a4be70a7bc",
+      "source": "de_thi_thu_tn_thpt_2027_lan_1_mon_toan_truong_thpt_bai_chay_quang_ninh_629308.tex",
+      "tex": "\\begin{ex}%[0D0V2-9]\nCó $9$ viên bi được đánh số từ $1$ đến $9$ và $5$ ô tròn $A, B, C, D, E$ được bố trí như hình vẽ.\n\\begin{center}\n\\begin{tikzpicture}[scale=0.8, line join=round, line cap=round]\n  \\coordinate (D) at (-2,0);\n  \\coordinate (B) at (0,0);\n  \\coordinate (A) at (2,0);\n  \\coordinate (C) at (2,-1.5);\n  \\coordinate (E) at (2,-3);\n\n  \\draw[thick] (D) -- (A) -- (E) -- (D);\n  \\draw[thick] (B) -- (C);\n\n  \\foreach \\p/\\n in {D/D, B/B, A/A, C/C, E/E}{\n    \\filldraw[fill=white, thick] (\\p) circle (0.35);\n    \\node at (\\p) {\\textbf{\\n}};\n  }\n\\end{tikzpicture}\n\\end{center}\nChọn ngẫu nhiên $5$ viên bi từ $9$ viên bi đã cho để xếp vào $5$ ô tròn đó sao cho mỗi ô tròn có đúng một viên bi. Biết xác suất để các số ghi trên ba viên bi ở các ô $D, B, A$ và các số ghi trên ba viên bi ở các ô $A, C, E$ đều lập thành một cấp số cộng bằng $\\dfrac{x}{y}$, với $\\dfrac{x}{y}$ là phân số tối giản và $x, y \\in \\mathbb{N}^*$. Tính $x + y$.\n\\shortans{253}\n\\loigiai{\nSố cách chọn $5$ viên bi từ $9$ viên bi và xếp vào $5$ ô là $n(\\Omega) = \\mathrm{A}_9^5 = 15\\,120$.\n\nGọi $a, b, c, d, e$ lần lượt là số ghi trên viên bi ở các ô $A, B, C, D, E$.\n\nĐể $d, b, a$ và $a, c, e$ lập thành cấp số cộng thì $d + a = 2b$ và $a + e = 2c$.\n\nSuy ra $d, e$ cùng tính chẵn lẻ với $a$, do đó cả ba số $a, d, e$ cùng lẻ hoặc cùng chẵn.\n\nKhi đã chọn được bộ ba số phân biệt $a, d, e$ cùng tính chẵn lẻ thì $b = \\dfrac{a + d}{2}$ và $c = \\dfrac{a + e}{2}$ được xác định duy nhất.\n\nĐể các số $a, b, c, d, e$ đôi một phân biệt thì cần $b \\neq e$ và $c \\neq d$ (các điều kiện khác hiển nhiên thỏa mãn vì $d \\neq a \\implies b \\neq a, d$; $e \\neq a \\implies c \\neq a, e$; $d \\neq e \\implies b \\neq c$).\nHai điều kiện $b = e$ và $c = d$ không thể đồng thời xảy ra vì nếu $b = e$ thì $e = \\dfrac{a+d}{2}$ nằm giữa $a$ và $d$, khi đó $d = \\dfrac{a+e}{2}$ không thể xảy ra.\n\n\\textbf{Trường hợp 1:} $a, d, e$ cùng lẻ, thuộc tập $\\{1; 3; 5; 7; 9\\}$.\n- Số cách chọn bộ có thứ tự $(a, d, e)$ là $\\mathrm{A}_5^3 = 60$.\n- Nếu $b = e \\Leftrightarrow \\dfrac{a + d}{2} = e$ thì $a, d$ phân biệt và có trung bình cộng là số lẻ. Các cặp $\\{a, d\\}$ có trung bình cộng lẻ là: $\\{1; 5\\} \\implies e = 3$; $\\{1; 9\\} \\implies e = 5$; $\\{5; 9\\} \\implies e = 7$; $\\{3; 7\\} \\implies e = 5$. Như vậy có $4$ cặp $\\{a, d\\}$, mỗi cặp cho $2$ hoán vị của $(a, d)$, suy ra có $4 \\times 2 = 8$ bộ $(a, d, e)$ mà $b = e$.\n- Tương tự, có $8$ bộ $(a, d, e)$ mà $c = d$.\n- Số cách chọn thỏa mãn trong TH1 là $60 - 8 - 8 = 44$.\n\n\\textbf{Trường hợp 2:} $a, d, e$ cùng chẵn, thuộc tập $\\{2; 4; 6; 8\\}$.\n- Số cách chọn bộ có thứ tự $(a, d, e)$ là $\\mathrm{A}_4^3 = 24$.\n- Nếu $b = e \\Leftrightarrow \\dfrac{a + d}{2} = e$ thì $a, d$ phân biệt và có trung bình cộng là số chẵn. Các cặp $\\{a, d\\}$ thỏa mãn là: $\\{2; 6\\} \\implies e = 4$; $\\{4; 8\\} \\implies e = 6$. Có $2$ cặp, mỗi cặp cho $2$ hoán vị, suy ra có $2 \\times 2 = 4$ bộ $(a, d, e)$ mà $b = e$.\n- Tương tự, có $4$ bộ mà $c = d$.\n- Số cách chọn thỏa mãn trong TH2 là $24 - 4 - 4 = 16$.\n\nVậy số kết quả thuận lợi cho biến cố là $44 + 16 = 60$.\n\nXác suất cần tìm là\n\\[\n\\mathrm{P} = \\dfrac{60}{15\\,120} = \\dfrac{1}{252}.\n\\]\nDo đó $x = 1, y = 252 \\implies x + y = 1 + 252 = 253$.\n}\n\\end{ex}",
+      "id": "0D0V2-9",
+      "chapter": "0D0",
+      "lesson": "0D0?2",
+      "level": "V",
+      "type": "TLN",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_7350c32989bf",
+      "source": "de_thi_thu_tn_thpt_2027_lan_1_mon_toan_truong_thpt_bai_chay_quang_ninh_629308.tex",
+      "tex": "\\begin{ex}%[2D1V3-6]\nTrong một bài thực hành huấn luyện quân sự có một tình huống chiến sĩ (ở vị trí $B$) phải bơi qua sông đến vị trí $D$ (tham khảo hình vẽ), rồi tiếp tục chạy bộ đến mục tiêu $A$ ở ngay phía bờ bên kia sông. Biết rằng lòng sông $BC$ rộng $100\\text{ m}$, bờ sông $CA$ coi là một đường thẳng, vận tốc bơi của chiến sĩ bằng một phần ba vận tốc chạy trên bộ và mục tiêu cách chiến sĩ $1\\text{ km}$ theo đường thẳng. Hãy cho biết chiến sĩ phải bơi bao nhiêu mét để đến được mục tiêu nhanh nhất (làm tròn kết quả đến hàng đơn vị)?\n\\begin{center}\n\\begin{tikzpicture}[scale=0.7, line join=round, line cap=round]\n  \\draw[thick, red] (-5,1.5) -- (5,1.5);\n  \\draw[thick, red] (-5,0) -- (5,0);\n  \\coordinate (C) at (4,1.5);\n  \\coordinate (B) at (4,0);\n  \\coordinate (A) at (-3,1.5);\n  \\coordinate (D) at (2,1.5);\n\n  \\draw[thick] (B) -- (C);\n  \\draw[thick, ->] (B) -- (D);\n  \\draw[thick, ->] (D) -- (A);\n  \\draw[dashed] (B) -- (A);\n\n  \\node[above] at (C) {$C$};\n  \\node[below] at (B) {$B$};\n  \\node[above] at (D) {$D$};\n  \\node[above] at (A) {$A$};\n\\end{tikzpicture}\n\\end{center}\n\\shortans{106}\n\\loigiai{\nĐổi $1\\text{ km} = 1000\\text{ m}$.\n\nTam giác $ABC$ vuông tại $C$ nên\n\\[\nAC = \\sqrt{AB^2 - BC^2} = \\sqrt{1000^2 - 100^2} = 300\\sqrt{11}\\text{ (m)}.\n\\]\nĐặt $CD = x$ (m) với $0 \\le x \\le 300\\sqrt{11}$.\n\nKhi đó quãng đường bơi là $BD = \\sqrt{x^2 + 100^2} = \\sqrt{x^2 + 10\\,000}$ (m).\n\nQuãng đường chạy bộ là $AD = AC - CD = 300\\sqrt{11} - x$ (m).\n\nGọi $v$ (m/s) là vận tốc bơi của chiến sĩ ($v > 0$) thì vận tốc chạy bộ là $3v$ (m/s).\n\nTổng thời gian để chiến sĩ đến mục tiêu là\n\\[\nT(x) = \\dfrac{\\sqrt{x^2 + 10\\,000}}{v} + \\dfrac{300\\sqrt{11} - x}{3v}\\text{ (s)}.\n\\]\nĐể thời gian nhỏ nhất thì hàm số $f(x) = \\sqrt{x^2 + 10\\,000} + \\dfrac{300\\sqrt{11} - x}{3}$ phải đạt giá trị nhỏ nhất trên $[0; 300\\sqrt{11}]$.\n\nTa có:\n\\[\nf'(x) = \\dfrac{x}{\\sqrt{x^2 + 10\\,000}} - \\dfrac{1}{3}.\n\\]\nCho $f'(x) = 0 \\Leftrightarrow 3x = \\sqrt{x^2 + 10\\,000} \\Leftrightarrow 9x^2 = x^2 + 10\\,000 \\Leftrightarrow 8x^2 = 10\\,000 \\Leftrightarrow x = 25\\sqrt{2}$.\n\nBảng biến thiên:\n\\begin{center}\n\\begin{tikzpicture}\n  \\tkzTabInit[lgt=1.5,espcl=2.5]{$x$/0.8,$f'(x)$/0.8,$f(x)$/1.5}{$0$,$25\\sqrt{2}$,$300\\sqrt{11}$}\n  \\tkzTabLine{,-,$0$,+,}\n  \\tkzTabVar{+/$f(0)$,-/$f(25\\sqrt{2})$,+/$f(300\\sqrt{11})$}\n\\end{tikzpicture}\n\\end{center}\nThời gian ngắn nhất khi $x = 25\\sqrt{2}$. Khi đó quãng đường bơi là:\n\\[\nBD = \\sqrt{(25\\sqrt{2})^2 + 10\\,000} = \\sqrt{1250 + 10\\,000} = \\sqrt{11\\,250} = 75\\sqrt{2} \\approx 106\\text{ (m)}.\n\\]\n}\n\\end{ex}",
+      "id": "2D1V3-6",
+      "chapter": "2D1",
+      "lesson": "2D1?3",
+      "level": "V",
+      "type": "TLN",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_f2d96285a9ba",
+      "source": "de_thi_thu_tn_thpt_2027_lan_1_mon_toan_truong_thpt_bai_chay_quang_ninh_629308.tex",
+      "tex": "\\begin{ex}%[2D1V3-6]\nMột công ty sản xuất ghế gỗ để xuất khẩu. Qua phân tích hoạt động sản xuất, công ty xác định rằng nếu chi phí sản xuất mỗi chiếc ghế là $x$ USD thì số lượng ghế xuất khẩu là $Q(x) = -x^2 + 100x - 1600$ (trăm chiếc), với $20 < x < 80$. Toàn bộ số ghế này được đối tác mua với giá cố định $120$ USD/chiếc. Ngoài chi phí sản xuất, công ty phải nộp thuế xuất khẩu $a$ USD/chiếc và không phát sinh chi phí nào khác. Theo chính sách hỗ trợ doanh nghiệp, mức thuế xuất khẩu được lựa chọn sao cho lợi nhuận của công ty bằng hai lần tổng tiền thuế phải nộp. Hỏi mức thuế $a$ bằng bao nhiêu USD/chiếc để lợi nhuận của công ty lớn nhất? (Làm tròn kết quả đến hàng phần chục).\n\\shortans{25,2}\n\\loigiai{\nSố lượng ghế xuất khẩu là $100Q(x)$ (chiếc), với $Q(x) > 0$ khi $20 < x < 80$.\n\nLợi nhuận trên mỗi chiếc ghế là $120 - x - a$ (USD).\n\nTổng lợi nhuận của công ty là $100Q(x)(120 - x - a)$ (USD).\n\nTổng tiền thuế xuất khẩu phải nộp là $100Q(x) \\cdot a$ (USD).\n\nVì lợi nhuận của công ty bằng hai lần tổng tiền thuế phải nộp nên:\n\\[\n120 - x - a = 2a \\Leftrightarrow x = 120 - 3a.\n\\]\nDo $20 < x < 80$ nên $20 < 120 - 3a < 80 \\Leftrightarrow \\dfrac{40}{3} < a < \\dfrac{100}{3}$.\n\nThay $x = 120 - 3a$ vào biểu thức của $Q(x)$:\n\\begin{align*}\nQ &= -(120 - 3a)^2 + 100(120 - 3a) - 1600 \\\\\n  &= -(9a^2 - 720a + 14\\,400) + 12\\,000 - 300a - 1600 \\\\\n  &= -9a^2 + 420a - 4000.\n\\end{align*}\nLợi nhuận của công ty theo $a$ là\n\\[\nP(a) = 2a \\cdot 100Q = 200a(-9a^2 + 420a - 4000) = 200(-9a^3 + 420a^2 - 4000a).\n\\]\nXét hàm số $g(a) = -9a^3 + 420a^2 - 4000a$ trên khoảng $\\left(\\dfrac{40}{3}; \\dfrac{100}{3}\\right)$:\n\\[\ng'(a) = -27a^2 + 840a - 4000.\n\\]\n$g'(a) = 0 \\Leftrightarrow \\hoac{& a = \\dfrac{140 + 20\\sqrt{19}}{9} \\approx 25{,}24 \\\\ & a = \\dfrac{140 - 20\\sqrt{19}}{9} \\approx 5{,}87 \\text{ (loại vì không thuộc khoảng)}}$.\n\nBảng biến thiên:\n\\begin{center}\n\\begin{tikzpicture}\n  \\tkzTabInit[lgt=1.5,espcl=3]{$a$/0.8,$g'(a)$/0.8,$g(a)$/1.5}{$\\dfrac{40}{3}$,$\\dfrac{140+20\\sqrt{19}}{9}$,$\\dfrac{100}{3}$}\n  \\tkzTabLine{,+,$0$,-,}\n  \\tkzTabVar{-/$0$,+/$\\max$,-/$0$}\n\\end{tikzpicture}\n\\end{center}\nLợi nhuận của công ty lớn nhất khi $a = \\dfrac{140 + 20\\sqrt{19}}{9} \\approx 25{,}2$ USD/chiếc.\n}\n\\end{ex}",
+      "id": "2D1V3-6",
+      "chapter": "2D1",
+      "lesson": "2D1?3",
+      "level": "V",
+      "type": "TLN",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_ed1b23b2c910",
+      "source": "de_thi_thu_tn_thpt_2027_lan_1_mon_toan_truong_thpt_bai_chay_quang_ninh_629308.tex",
+      "tex": "\\begin{ex}%[2H2V2-4]\nTrong không gian $Oxyz$, cho hai điểm $A(2; 0; 3), B(2; 3; 0)$. Gọi $M$ là điểm di động trong không gian $Oxyz$. Hãy xác định giá trị nhỏ nhất của biểu thức $T = MA^2 + 2MB^2 + 6MO$.\n\\shortans{27}\n\\loigiai{\nGọi $G$ là điểm thỏa mãn $\\vec{GA} + 2\\vec{GB} = \\vec{0} \\implies \\vec{OG} = \\dfrac{\\vec{OA} + 2\\vec{OB}}{3}$.\n\nTọa độ của điểm $G$ là\n\\[\n\\heva{& x_G = \\dfrac{2 + 2 \\times 2}{3} = 2 \\\\ & y_G = \\dfrac{0 + 2 \\times 3}{3} = 2 \\\\ & z_G = \\dfrac{3 + 2 \\times 0}{3} = 1} \\implies G(2; 2; 1).\n\\]\nTa có $OG = \\sqrt{2^2 + 2^2 + 1^2} = 3$.\n\\[\nGA^2 = (2 - 2)^2 + (0 - 2)^2 + (3 - 1)^2 = 0 + 4 + 4 = 8.\n\\]\n\\[\nGB^2 = (2 - 2)^2 + (3 - 2)^2 + (0 - 1)^2 = 0 + 1 + 1 = 2.\n\\]\nTa có:\n\\begin{align*}\nMA^2 + 2MB^2 &= (\\vec{MG} + \\vec{GA})^2 + 2(\\vec{MG} + \\vec{GB})^2 \\\\\n             &= 3MG^2 + 2\\vec{MG} \\cdot (\\vec{GA} + 2\\vec{GB}) + GA^2 + 2GB^2 \\\\\n             &= 3MG^2 + 8 + 2 \\cdot 2 = 3MG^2 + 12.\n\\end{align*}\nDo đó:\n\\[\nT = 3MG^2 + 12 + 6MO.\n\\]\nMặt khác, theo bất đẳng thức tam giác ta có $MO + MG \\ge OG = 3 \\implies MO \\ge 3 - MG$.\n\nSuy ra:\n\\[\nT \\ge 3MG^2 + 12 + 6(3 - MG) = 3MG^2 - 6MG + 30 = 3(MG - 1)^2 + 27 \\ge 27.\n\\]\nDấu bằng xảy ra khi $M$ thuộc đoạn thẳng $OG$ và $MG = 1$, tức là $\\vec{OM} = \\dfrac{2}{3}\\vec{OG}$, hay $M\\left(\\dfrac{4}{3}; \\dfrac{4}{3}; \\dfrac{2}{3}\\right)$.\n\nVậy giá trị nhỏ nhất của $T$ bằng $27$.\n}\n\\end{ex}",
+      "id": "2H2V2-4",
+      "chapter": "2H2",
+      "lesson": "2H2?2",
+      "level": "V",
+      "type": "TLN",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_b9f0f446a5b3",
+      "source": "de_thi_thu_tn_thpt_2027_lan_1_mon_toan_truong_thpt_bai_chay_quang_ninh_629308.tex",
+      "tex": "\\begin{ex}%[1H8V4-3]\nCho hình chóp $S.ABCD$ có đáy $ABCD$ là hình chữ nhật, $AB = 2, AD = 5, SA = SB, SC = SD$. Hai mặt phẳng $(SAB)$ và $(SCD)$ vuông góc với nhau. Biết tổng diện tích hai tam giác $SAB$ và $SCD$ bằng $7$. Gọi $N, M$ lần lượt là trung điểm của $AB, CD$ và $H$ là hình chiếu vuông góc của $S$ trên mặt phẳng $(ABCD)$. Gọi $\\varphi$ là góc giữa hai mặt phẳng $(SAD)$ và $(SBC)$. Biết rằng $\\cos \\varphi = \\dfrac{a}{b}$, với $\\dfrac{a}{b}$ là phân số tối giản, $a, b \\in \\mathbb{N}^*$. Tính $a + b$.\n\\shortans{288}\n\\loigiai{\n\\begin{center}\n\\begin{tikzpicture}[scale=0.8, line join=round, line cap=round]\n  \\coordinate (A) at (0,0);\n  \\coordinate (D) at (6,0);\n  \\coordinate (B) at (-1.5,-2);\n  \\coordinate (C) at (4.5,-2);\n  \\coordinate (N) at ($(A)!0.5!(B)$);\n  \\coordinate (M) at ($(C)!0.5!(D)$);\n  \\coordinate (H) at ($(N)!0.4!(M)$);\n  \\coordinate (S) at ($(H)+(0,4)$);\n\n  \\coordinate (K) at ($(A)!0.4!(D)$);\n  \\coordinate (L) at ($(B)!0.4!(C)$);\n\n  \\draw[dashed] (A) -- (D) (S) -- (A) (S) -- (H) (N) -- (M) (S) -- (N) (S) -- (K) (K) -- (H);\n  \\draw (S) -- (B) -- (C) -- (D) -- (S) (S) -- (C) (S) -- (M) (S) -- (L) (H) -- (L);\n\n  \\node[above] at (S) {$S$};\n  \\node[above left] at (A) {$A$};\n  \\node[right] at (D) {$D$};\n  \\node[left] at (B) {$B$};\n  \\node[below right] at (C) {$C$};\n  \\node[below left] at (N) {$N$};\n  \\node[below right] at (M) {$M$};\n  \\node[below] at (H) {$H$};\n  \\node[above right] at (K) {$K$};\n  \\node[below left] at (L) {$L$};\n\\end{tikzpicture}\n\\end{center}\nVì tam giác $SAB$ cân tại $S$ và $N$ là trung điểm $AB$ nên $SN \\perp AB$.\n\nTam giác $SCD$ cân tại $S$ và $M$ là trung điểm $CD$ nên $SM \\perp CD$.\n\nVì $ABCD$ là hình chữ nhật nên $MN \\perp AB$ và $MN = AD = 5$.\n\nTa có $AB \\perp SN$ và $AB \\perp MN$ nên $AB \\perp (SNM)$, suy ra $(ABCD) \\perp (SNM)$.\n\nDo $(ABCD) \\cap (SNM) = NM$ nên hình chiếu $H$ của $S$ trên $(ABCD)$ thuộc $NM$ và $SH \\perp NM$.\n\nMặt khác, $(SAB) \\cap (SCD) = d$ với $d$ đi qua $S$ và $d \\parallel AB \\parallel CD$.\n\nVì $SN \\perp AB$ nên $SN \\perp d$; vì $SM \\perp CD$ nên $SM \\perp d$.\n\nDo $(SAB) \\perp (SCD)$ nên góc giữa hai mặt phẳng là $\\widehat{NSM} = 90^\\circ$.\n\nTa có $S_{SAB} + S_{SCD} = \\dfrac{1}{2}AB \\cdot SN + \\dfrac{1}{2}CD \\cdot SM = \\dfrac{1}{2} \\cdot 2 \\cdot (SN + SM) = SN + SM = 7$.\n\nTam giác $SNM$ vuông tại $S$ nên $SN^2 + SM^2 = NM^2 = 5^2 = 25$.\n\nSuy ra $2SN \\cdot SM = (SN + SM)^2 - (SN^2 + SM^2) = 7^2 - 25 = 24 \\implies SN \\cdot SM = 12$.\n\nChiều cao $SH = \\dfrac{SN \\cdot SM}{NM} = \\dfrac{12}{5}$.\n\nQua $H$ kẻ đường thẳng song song với $AB$, cắt $AD$ và $BC$ lần lượt tại $K$ và $L$.\n\nKhi đó $KL \\perp AD, KL \\perp BC$ và $HK = NA = 1, HL = NB = 1$ nên $KL = 2$.\n\nVì $AD \\perp KL$ và $AD \\perp SH$ nên $AD \\perp (SKL)$.\n\nHai mặt phẳng $(SAD)$ và $(SBC)$ có $AD \\parallel BC$ nên giao tuyến $d'$ đi qua $S$ và $d' \\parallel AD$.\n\nSuy ra $d' \\perp (SKL) \\implies d' \\perp SK$ và $d' \\perp SL$.\n\nDo đó góc giữa hai mặt phẳng $(SAD)$ và $(SBC)$ là góc giữa hai đường thẳng $SK$ và $SL$.\n\nTam giác $SHK$ và $SHL$ vuông tại $H$:\n\\[\nSK^2 = SL^2 = SH^2 + HK^2 = \\left(\\dfrac{12}{5}\\right)^2 + 1^2 = \\dfrac{144}{25} + 1 = \\dfrac{169}{25}.\n\\]\nÁp dụng định lý côsin trong tam giác $SKL$:\n\\[\n\\cos \\widehat{KSL} = \\dfrac{SK^2 + SL^2 - KL^2}{2SK \\cdot SL} = \\dfrac{2 \\cdot \\dfrac{169}{25} - 4}{2 \\cdot \\dfrac{169}{25}} = \\dfrac{\\dfrac{338}{25} - 4}{\\dfrac{338}{25}} = \\dfrac{338 - 100}{338} = \\dfrac{238}{338} = \\dfrac{119}{169} > 0.\n\\]\nDo $\\cos \\widehat{KSL} > 0$ nên $\\cos \\varphi = \\dfrac{119}{169}$.\n\nPhân số $\\dfrac{119}{169}$ đã tối giản ($119 = 7 \\times 17$, $169 = 13^2$), nên $a = 119, b = 169$.\n\nVậy $a + b = 119 + 169 = 288$.\n}\n\\end{ex}",
+      "id": "1H8V4-3",
+      "chapter": "1H8",
+      "lesson": "1H8?4",
+      "level": "V",
+      "type": "TLN",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_a38fa7fdd2cc",
+      "source": "de_cuoi_ki_1_toan_10_nam_2026_2027_truong_thpt_viet_nam_ba_lan_ha_noi_7635fa.tex",
+      "tex": "\\begin{ex}%[0H9N2-1]\nTrong mặt phẳng tọa độ $Oxy$, cho $\\vec{a} = (3;1)$, $\\vec{b} = (-2;5)$. Tích vô hướng $\\vec{a} \\cdot \\vec{b}$ bằng\n\\choice\n{$0$}\n{$1$}\n{$11$}\n{\\True $-1$}\n\\loigiai{\nTa có $\\vec{a} \\cdot \\vec{b} = 3 \\cdot (-2) + 1 \\cdot 5 = -6 + 5 = -1$.\n}\n\\end{ex}",
+      "id": "0H9N2-1",
+      "chapter": "0H9",
+      "lesson": "0H9?2",
+      "level": "N",
+      "type": "ABCD",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_f11463acce18",
+      "source": "de_cuoi_ki_1_toan_10_nam_2026_2027_truong_thpt_viet_nam_ba_lan_ha_noi_7635fa.tex",
+      "tex": "\\begin{ex}%[0D6N1-3]\nSử dụng máy tính cầm tay ta được: $\\sqrt{8} \\approx 2{,}828\\,427\\,125$. Số quy tròn của $\\sqrt{8}$ đến hàng phần trăm là\n\\choice\n{$2{,}82$}\n{\\True $2{,}83$}\n{$2{,}81$}\n{$2{,}80$}\n\\loigiai{\nChữ số ngay sau hàng phần trăm của $2{,}828\\,427\\,125$ là $8 > 5$ nên số quy tròn của $\\sqrt{8}$ đến hàng phần trăm là $2{,}83$.\n}\n\\end{ex}",
+      "id": "0D6N1-3",
+      "chapter": "0D6",
+      "lesson": "0D6?1",
+      "level": "N",
+      "type": "ABCD",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_5b78bd7ff684",
+      "source": "de_cuoi_ki_1_toan_10_nam_2026_2027_truong_thpt_viet_nam_ba_lan_ha_noi_7635fa.tex",
+      "tex": "\\begin{ex}%[0H5N4-2]\nCho hai vectơ $\\vec{a}$, $\\vec{b}$ có độ dài bằng $1$ và thỏa mãn điều kiện $\\vec{a} \\cdot \\vec{b} = \\dfrac{1}{2}$. Gọi $\\alpha$ là góc giữa hai vectơ $\\vec{a}$ và $\\vec{b}$. Khẳng định nào sau đây đúng?\n\\choice\n{$\\alpha = 45^\\circ$}\n{\\True $\\alpha = 60^\\circ$}\n{$\\alpha = 120^\\circ$}\n{$\\alpha = 30^\\circ$}\n\\loigiai{\nTa có $\\cos \\alpha = \\dfrac{\\vec{a} \\cdot \\vec{b}}{|\\vec{a}| \\cdot |\\vec{b}|} = \\dfrac{\\frac{1}{2}}{1 \\cdot 1} = \\dfrac{1}{2}$. Suy ra $\\alpha = 60^\\circ$.\n}\n\\end{ex}",
+      "id": "0H5N4-2",
+      "chapter": "0H5",
+      "lesson": "0H5?4",
+      "level": "N",
+      "type": "ABCD",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_3633bab1d13b",
+      "source": "de_cuoi_ki_1_toan_10_nam_2026_2027_truong_thpt_viet_nam_ba_lan_ha_noi_7635fa.tex",
+      "tex": "\\begin{ex}%[0H9H1-5]\nTrong mặt phẳng tọa độ $Oxy$, cho các vectơ $\\vec{a} = (4;-2)$, $\\vec{b} = (1;-1)$, $\\vec{c} = (7;-1)$. Khẳng định nào sau đây đúng?\n\\choice\n{$\\vec{c} = -3\\vec{a} + 5\\vec{b}$}\n{$\\vec{c} = -3\\vec{a} - 5\\vec{b}$}\n{\\True $\\vec{c} = 3\\vec{a} - 5\\vec{b}$}\n{$\\vec{c} = 3\\vec{a} + 5\\vec{b}$}\n\\loigiai{\nGiả sử $\\vec{c} = x\\vec{a} + y\\vec{b}$. Ta có hệ phương trình:\n\\[\n\\heva{4x + y &= 7 \\\\ -2x - y &= -1} \\Leftrightarrow \\heva{x &= 3 \\\\ y &= -5.}\n\\]\nVậy $\\vec{c} = 3\\vec{a} - 5\\vec{b}$.\n}\n\\end{ex}",
+      "id": "0H9H1-5",
+      "chapter": "0H9",
+      "lesson": "0H9?1",
+      "level": "H",
+      "type": "ABCD",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_921cea18fb61",
+      "source": "de_cuoi_ki_1_toan_10_nam_2026_2027_truong_thpt_viet_nam_ba_lan_ha_noi_7635fa.tex",
+      "tex": "\\begin{ex}%[0H5N2-2]\nCho tam giác $ABC$ có $G$ là trọng tâm và $I$ là trung điểm của $BC$. Khẳng định nào sau đây sai?\n\\choice\n{$\\vec{GB} + \\vec{GC} = 2\\vec{GI}$}\n{$\\vec{GA} + \\vec{GB} + \\vec{GC} = \\vec{0}$}\n{\\True $\\vec{GA} = 2\\vec{GI}$}\n{$\\vec{IB} + \\vec{IC} = \\vec{0}$}\n\\loigiai{\nVì $I$ là trung điểm của $BC$ nên $\\vec{GB} + \\vec{GC} = 2\\vec{GI}$ và $\\vec{IB} + \\vec{IC} = \\vec{0}$.\\\\\nVì $G$ là trọng tâm tam giác $ABC$ nên $\\vec{GA} + \\vec{GB} + \\vec{GC} = \\vec{0}$.\\\\\nSuy ra $\\vec{GA} = -(\\vec{GB} + \\vec{GC}) = -2\\vec{GI}$, do đó khẳng định $\\vec{GA} = 2\\vec{GI}$ là sai.\n}\n\\end{ex}",
+      "id": "0H5N2-2",
+      "chapter": "0H5",
+      "lesson": "0H5?2",
+      "level": "N",
+      "type": "ABCD",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_f45764995a5e",
+      "source": "de_cuoi_ki_1_toan_10_nam_2026_2027_truong_thpt_viet_nam_ba_lan_ha_noi_7635fa.tex",
+      "tex": "\\begin{ex}%[0H5N2-4]\nCho tam giác $ABC$ vuông tại $A$ có $AB = 3$, $AC = 4$. Khi đó $|\\vec{CA} + \\vec{AB}|$ bằng\n\\choice\n{$2\\sqrt{13}$}\n{$\\sqrt{13}$}\n{$2$}\n{\\True $5$}\n\\loigiai{\nTa có $|\\vec{CA} + \\vec{AB}| = |\\vec{CB}| = BC = \\sqrt{AB^2 + AC^2} = \\sqrt{3^2 + 4^2} = 5$.\n}\n\\end{ex}",
+      "id": "0H5N2-4",
+      "chapter": "0H5",
+      "lesson": "0H5?2",
+      "level": "N",
+      "type": "ABCD",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_67c0af3ec1a5",
+      "source": "de_cuoi_ki_1_toan_10_nam_2026_2027_truong_thpt_viet_nam_ba_lan_ha_noi_7635fa.tex",
+      "tex": "\\begin{ex}%[0H5N2-1]\nCho hình bình hành $ABCD$. Vectơ $\\vec{AC} - \\vec{AB}$ bằng\n\\choice\n{$\\vec{DA}$}\n{$\\vec{CB}$}\n{$\\vec{DB}$}\n{\\True $\\vec{AD}$}\n\\loigiai{\nTa có $\\vec{AC} - \\vec{AB} = \\vec{BC}$. Vì $ABCD$ là hình bình hành nên $\\vec{BC} = \\vec{AD}$. Do đó $\\vec{AC} - \\vec{AB} = \\vec{AD}$.\n}\n\\end{ex}",
+      "id": "0H5N2-1",
+      "chapter": "0H5",
+      "lesson": "0H5?2",
+      "level": "N",
+      "type": "ABCD",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_8c8e78f6ceaa",
+      "source": "de_cuoi_ki_1_toan_10_nam_2026_2027_truong_thpt_viet_nam_ba_lan_ha_noi_7635fa.tex",
+      "tex": "\\begin{ex}%[0H9N1-3]\nTrong mặt phẳng tọa độ $Oxy$, cho $\\vec{u} = 5\\vec{i} - \\vec{j}$. Tọa độ của vectơ $\\vec{u}$ là\n\\choice\n{\\True $(5;-1)$}\n{$(-1;5)$}\n{$(5;1)$}\n{$(5;0)$}\n\\loigiai{\nVì $\\vec{u} = 5\\vec{i} - \\vec{j}$ nên tọa độ của vectơ $\\vec{u}$ là $(5;-1)$.\n}\n\\end{ex}",
+      "id": "0H9N1-3",
+      "chapter": "0H9",
+      "lesson": "0H9?1",
+      "level": "N",
+      "type": "ABCD",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_b03804e27d23",
+      "source": "de_cuoi_ki_1_toan_10_nam_2026_2027_truong_thpt_viet_nam_ba_lan_ha_noi_7635fa.tex",
+      "tex": "\\begin{ex}%[0D6N3-5]\nMột cửa hàng giày thể thao thống kê cỡ giày của $20$ khách hàng nữ được chọn ngẫu nhiên, kết quả như sau:\n\\begin{center}\n\\begin{tabular}{|l|c|c|c|c|c|c|c|c|}\n\\hline\nCỡ giày & $35$ & $36$ & $37$ & $38$ & $39$ & $40$ & $41$ & $42$ \\\\\n\\hline\nSố lượng khách hàng & $3$ & $2$ & $3$ & $6$ & $2$ & $2$ & $1$ & $1$ \\\\\n\\hline\n\\end{tabular}\n\\end{center}\nMốt của mẫu số liệu trên là\n\\choice\n{\\True $38$}\n{$37$}\n{$3$}\n{$6$}\n\\loigiai{\nCỡ giày $38$ có số lượng khách hàng lớn nhất ($6$ khách hàng) nên mốt của mẫu số liệu là $38$.\n}\n\\end{ex}",
+      "id": "0D6N3-5",
+      "chapter": "0D6",
+      "lesson": "0D6?3",
+      "level": "N",
+      "type": "ABCD",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_d880510f3689",
+      "source": "de_cuoi_ki_1_toan_10_nam_2026_2027_truong_thpt_viet_nam_ba_lan_ha_noi_7635fa.tex",
+      "tex": "\\begin{ex}%[0H5H4-1]\nCho hình vuông $ABCD$. Gọi $\\alpha$ là góc giữa hai vectơ $\\vec{BC}$ và $\\vec{DB}$. Khẳng định nào sau đây đúng?\n\\choice\n{$\\alpha = 120^\\circ$}\n{$\\alpha = 45^\\circ$}\n{\\True $\\alpha = 135^\\circ$}\n{$\\alpha = 60^\\circ$}\n\\loigiai{\nVì $ABCD$ là hình vuông nên góc giữa $\\vec{BC}$ và $\\vec{BD}$ là $\\widehat{CBD} = 45^\\circ$.\\\\\nDo vectơ $\\vec{DB} = -\\vec{BD}$ nên góc giữa $\\vec{BC}$ và $\\vec{DB}$ là $\\alpha = 180^\\circ - 45^\\circ = 135^\\circ$.\n}\n\\end{ex}",
+      "id": "0H5H4-1",
+      "chapter": "0H5",
+      "lesson": "0H5?4",
+      "level": "H",
+      "type": "ABCD",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_e9ded3c9bf7d",
+      "source": "de_cuoi_ki_1_toan_10_nam_2026_2027_truong_thpt_viet_nam_ba_lan_ha_noi_7635fa.tex",
+      "tex": "\\begin{ex}%[0H5N1-3]\nCho hình chữ nhật $ABCD$. Khẳng định nào sau đây đúng?\n\\begin{center}\n\\begin{tikzpicture}[scale=0.8, font=\\footnotesize, line join=round, line cap=round, >=stealth]\n\\coordinate (A) at (0,0);\n\\coordinate (B) at (0,2.5);\n\\coordinate (C) at (4.5,2.5);\n\\coordinate (D) at (4.5,0);\n\\draw (A) -- (B) -- (C) -- (D) -- cycle;\n\\node[below left] at (A) {$A$};\n\\node[above left] at (B) {$B$};\n\\node[above right] at (C) {$C$};\n\\node[below right] at (D) {$D$};\n\\end{tikzpicture}\n\\end{center}\n\\choice\n{$\\vec{AC} = \\vec{BD}$}\n{Hai vectơ $\\vec{AB}$, $\\vec{AC}$ cùng hướng}\n{\\True $|\\vec{AC}| = |\\vec{BD}|$}\n{$\\vec{AB} = \\vec{CD}$}\n\\loigiai{\n- Hai vectơ $\\vec{AC}$, $\\vec{BD}$ không cùng phương nên $\\vec{AC} \\neq \\vec{BD}$.\\\\\n- Hai vectơ $\\vec{AB}$, $\\vec{AC}$ không cùng phương nên không thể cùng hướng.\\\\\n- Hai vectơ $\\vec{AB}$, $\\vec{CD}$ là hai vectơ đối nhau nên $\\vec{AB} = -\\vec{CD} \\neq \\vec{CD}$.\\\\\n- Hai đường chéo của hình chữ nhật có độ dài bằng nhau nên $AC = BD$, suy ra $|\\vec{AC}| = |\\vec{BD}|$.\n}\n\\end{ex}",
+      "id": "0H5N1-3",
+      "chapter": "0H5",
+      "lesson": "0H5?1",
+      "level": "N",
+      "type": "ABCD",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_f701941dabdd",
+      "source": "de_cuoi_ki_1_toan_10_nam_2026_2027_truong_thpt_viet_nam_ba_lan_ha_noi_7635fa.tex",
+      "tex": "\\begin{ex}%[0H9N1-3]\nTrong mặt phẳng tọa độ $Oxy$, cho tam giác $ABC$ có $A(3;5)$, $B(1;2)$, $C(5;2)$. Tọa độ trọng tâm $G$ của tam giác $ABC$ là\n\\choice\n{$G(9;9)$}\n{$G\\left(\\dfrac{9}{2};\\dfrac{9}{2}\\right)$}\n{$G(-3;-3)$}\n{\\True $G(3;3)$}\n\\loigiai{\nTọa độ trọng tâm $G$ của tam giác $ABC$ là\n\\[\nx_G = \\dfrac{x_A + x_B + x_C}{3} = \\dfrac{3+1+5}{3} = 3, \\quad y_G = \\dfrac{y_A + y_B + y_C}{3} = \\dfrac{5+2+2}{3} = 3.\n\\]\nVậy $G(3;3)$.\n}\n\\end{ex}",
+      "id": "0H9N1-3",
+      "chapter": "0H9",
+      "lesson": "0H9?1",
+      "level": "N",
+      "type": "ABCD",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_3f024485925d",
+      "source": "de_cuoi_ki_1_toan_10_nam_2026_2027_truong_thpt_viet_nam_ba_lan_ha_noi_7635fa.tex",
+      "tex": "\\begin{ex}%[0D6H4-2]\nSĩ số học sinh khối 10 ở một trường THPT được thống kê trong bảng sau:\n\\begin{center}\n\\begin{tabular}{|l|c|c|c|c|c|}\n\\hline\nSĩ số & $44$ & $47$ & $48$ & $49$ & $50$ \\\\\n\\hline\nSố lớp & $2$ & $1$ & $3$ & $3$ & $7$ \\\\\n\\hline\n\\end{tabular}\n\\end{center}\n\\choiceTF\n{\\True Khoảng biến thiên của mẫu số liệu là $6$}\n{Số trung vị của mẫu số liệu là $48{,}5$}\n{Sĩ số trung bình của các lớp là $48$}\n{Khoảng tứ phân vị của mẫu số liệu là $\\Delta_Q = 4$}\n\\loigiai{\n\\begin{itemchoice}\n\\itemch Đúng. Giá trị lớn nhất là $50$, giá trị nhỏ nhất là $44$. Khoảng biến thiên là $R = 50 - 44 = 6$.\n\\itemch Sai. Cỡ mẫu là $n = 2 + 1 + 3 + 3 + 7 = 16$. Dãy số liệu sắp xếp theo thứ tự không giảm gồm 16 giá trị: $44, 44, 47, 48, 48, 48, 49, 49, 49, 50, 50, 50, 50, 50, 50, 50$. Số trung vị là trung bình cộng của giá trị thứ $8$ và thứ $9$: $M_e = \\dfrac{49 + 49}{2} = 49$.\n\\itemch Sai. Sĩ số trung bình của các lớp là:\n\\[\n\\overline{x} = \\dfrac{44 \\cdot 2 + 47 \\cdot 1 + 48 \\cdot 3 + 49 \\cdot 3 + 50 \\cdot 7}{16} = \\dfrac{776}{16} = 48{,}5.\n\\]\n\\itemch Sai. Nửa dãy số liệu bên trái (8 số đầu) có tứ phân vị thứ nhất $Q_1 = \\dfrac{48 + 48}{2} = 48$. Nửa dãy số liệu bên phải (8 số cuối) có tứ phân vị thứ ba $Q_3 = \\dfrac{50 + 50}{2} = 50$. Do đó khoảng tứ phân vị là $\\Delta_Q = Q_3 - Q_1 = 50 - 48 = 2$.\n\\end{itemchoice}\n}\n\\end{ex}",
+      "id": "0D6H4-2",
+      "chapter": "0D6",
+      "lesson": "0D6?4",
+      "level": "H",
+      "type": "TF",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_016611154f32",
+      "source": "de_cuoi_ki_1_toan_10_nam_2026_2027_truong_thpt_viet_nam_ba_lan_ha_noi_7635fa.tex",
+      "tex": "\\begin{ex}%[0H5H2-2]\nCho tứ giác $ABCD$ có $M$, $N$ lần lượt là trung điểm của các cạnh $AB$, $CD$ và $I$ là trung điểm của $MN$.\n\\choiceTF\n{\\True $\\vec{MA} + \\vec{MB} = \\vec{0}$}\n{$\\vec{CM} - \\vec{CN} = \\vec{MN}$}\n{\\True $\\vec{IA} + \\vec{IB} + \\vec{IC} + \\vec{ID} = \\vec{0}$}\n{$\\vec{MN} = \\dfrac{1}{2}\\vec{BC} + \\dfrac{1}{3}\\vec{AD}$}\n\\loigiai{\n\\begin{itemchoice}\n\\itemch Đúng. Vì $M$ là trung điểm của $AB$ nên $\\vec{MA} + \\vec{MB} = \\vec{0}$.\n\\itemch Sai. Theo quy tắc trừ ta có $\\vec{CM} - \\vec{CN} = \\vec{NM} \\neq \\vec{MN}$.\n\\itemch Đúng. Vì $M, N$ lần lượt là trung điểm của $AB, CD$ nên $\\vec{IA} + \\vec{IB} = 2\\vec{IM}$ và $\\vec{IC} + \\vec{ID} = 2\\vec{IN}$. Vì $I$ là trung điểm của $MN$ nên $\\vec{IM} + \\vec{IN} = \\vec{0}$. Do đó $\\vec{IA} + \\vec{IB} + \\vec{IC} + \\vec{ID} = 2(\\vec{IM} + \\vec{IN}) = \\vec{0}$.\n\\itemch Sai. Ta có $\\vec{MN} = \\vec{MA} + \\vec{AD} + \\vec{DN}$ và $\\vec{MN} = \\vec{MB} + \\vec{BC} + \\vec{CN}$. Cộng từng vế ta được:\n\\[\n2\\vec{MN} = (\\vec{MA} + \\vec{MB}) + \\vec{AD} + \\vec{BC} + (\\vec{DN} + \\vec{CN}) = \\vec{AD} + \\vec{BC} \\Rightarrow \\vec{MN} = \\dfrac{1}{2}\\vec{BC} + \\dfrac{1}{2}\\vec{AD}.\n\\]\n}\n\\end{itemchoice}\n}\n\\end{ex}",
+      "id": "0H5H2-2",
+      "chapter": "0H5",
+      "lesson": "0H5?2",
+      "level": "H",
+      "type": "TF",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_37ccfda44f07",
+      "source": "de_cuoi_ki_1_toan_10_nam_2026_2027_truong_thpt_viet_nam_ba_lan_ha_noi_7635fa.tex",
+      "tex": "\\begin{ex}%[0H9H2-1]\nTrong mặt phẳng tọa độ $Oxy$, cho $\\vec{a} = (3;-4)$, $\\vec{b} = (12;5)$.\n\\choiceTF\n{\\True Tọa độ của $\\vec{b} - \\vec{a}$ là $(9;9)$}\n{$\\cos(\\vec{a},\\vec{b}) = \\dfrac{1}{4}$}\n{Vectơ $\\vec{c}$ thỏa mãn $\\vec{a} \\cdot \\vec{c} = 2$, $\\vec{b} \\cdot \\vec{c} = 29$ có tổng hoành độ và tung độ bằng $5$}\n{\\True Vectơ $\\vec{u} = (m;2)$ tạo với hai vectơ $\\vec{a}$ và $\\vec{b}$ các góc có số đo bằng nhau. Khi đó $m < 0$}\n\\loigiai{\n\\begin{itemchoice}\n\\itemch Đúng. $\\vec{b} - \\vec{a} = (12 - 3; 5 - (-4)) = (9;9)$.\n\\itemch Sai. Ta có $|\\vec{a}| = \\sqrt{3^2 + (-4)^2} = 5$, $|\\vec{b}| = \\sqrt{12^2 + 5^2} = 13$ và $\\vec{a} \\cdot \\vec{b} = 3 \\cdot 12 + (-4) \\cdot 5 = 16$. Suy ra $\\cos(\\vec{a},\\vec{b}) = \\dfrac{16}{5 \\cdot 13} = \\dfrac{16}{65} \\neq \\dfrac{1}{4}$.\n\\itemch Sai. Giả sử $\\vec{c} = (x;y)$, ta có hệ:\n\\[\n\\heva{3x - 4y &= 2 \\\\ 12x + 5y &= 29} \\Leftrightarrow \\heva{x &= 2 \\\\ y &= 1.}\n\\]\nTổng hoành độ và tung độ của $\\vec{c}$ là $2 + 1 = 3 \\neq 5$.\n\\itemch Đúng. Vectơ $\\vec{u}$ tạo với $\\vec{a}$ và $\\vec{b}$ các góc bằng nhau khi:\n\\[\n\\cos(\\vec{u},\\vec{a}) = \\cos(\\vec{u},\\vec{b}) \\Leftrightarrow \\dfrac{3m - 8}{5\\sqrt{m^2+4}} = \\dfrac{12m + 10}{13\\sqrt{m^2+4}} \\Leftrightarrow 13(3m - 8) = 5(12m + 10) \\Leftrightarrow 21m = -154 \\Leftrightarrow m = -\\dfrac{22}{3} < 0.\n\\]\n\\end{itemchoice}\n}\n\\end{ex}",
+      "id": "0H9H2-1",
+      "chapter": "0H9",
+      "lesson": "0H9?2",
+      "level": "H",
+      "type": "TF",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_8f42ee188382",
+      "source": "de_cuoi_ki_1_toan_10_nam_2026_2027_truong_thpt_viet_nam_ba_lan_ha_noi_7635fa.tex",
+      "tex": "\\begin{ex}%[0H9H2-4]\nTrong mặt phẳng tọa độ $Oxy$, cho tam giác $ABC$ có $A(1;2)$, $B(4;6)$, $C(7;0)$.\n\\choiceTF\n{\\True $AB = 5$}\n{Tam giác $ABC$ vuông tại $A$}\n{Diện tích tam giác $ABC$ bằng $30$}\n{\\True Tọa độ trực tâm của tam giác $ABC$ là $H(3;3)$}\n\\loigiai{\n\\begin{itemchoice}\n\\itemch Đúng. $\\vec{AB} = (3;4) \\Rightarrow AB = \\sqrt{3^2 + 4^2} = 5$.\n\\itemch Sai. $\\vec{AC} = (6;-2) \\Rightarrow \\vec{AB} \\cdot \\vec{AC} = 3 \\cdot 6 + 4 \\cdot (-2) = 10 \\neq 0$, do đó tam giác $ABC$ không vuông tại $A$.\n\\itemch Sai. Ta có $AC = \\sqrt{6^2 + (-2)^2} = \\sqrt{40} = 2\\sqrt{10}$.\\\\\n$\\cos A = \\dfrac{\\vec{AB} \\cdot \\vec{AC}}{AB \\cdot AC} = \\dfrac{10}{5 \\cdot 2\\sqrt{10}} = \\dfrac{1}{\\sqrt{10}} \\Rightarrow \\sin A = \\sqrt{1 - \\cos^2 A} = \\dfrac{3}{\\sqrt{10}}$.\\\\\nDiện tích tam giác $ABC$ là $S = \\dfrac{1}{2} AB \\cdot AC \\cdot \\sin A = \\dfrac{1}{2} \\cdot 5 \\cdot 2\\sqrt{10} \\cdot \\dfrac{3}{\\sqrt{10}} = 15 \\neq 30$.\n\\itemch Đúng. Gọi $H(x;y)$ là trực tâm tam giác $ABC$, ta có $\\vec{AH} = (x-1;y-2)$, $\\vec{BH} = (x-4;y-6)$, $\\vec{BC} = (3;-6)$.\\\\\nVì $\\vec{AH} \\cdot \\vec{BC} = 0$ và $\\vec{BH} \\cdot \\vec{AC} = 0$, ta có:\n\\[\n\\heva{3(x-1) - 6(y-2) = 0 \\\\ 6(x-4) - 2(y-6) = 0} \\Leftrightarrow \\heva{x - 2y = -3 \\\\ 3x - y = 6} \\Leftrightarrow \\heva{x = 3 \\\\ y = 3.}\n\\]\nVậy $H(3;3)$.\n\\end{itemchoice}\n}\n\\end{ex}",
+      "id": "0H9H2-4",
+      "chapter": "0H9",
+      "lesson": "0H9?2",
+      "level": "H",
+      "type": "TF",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_7bcc05c6435f",
+      "source": "de_cuoi_ki_1_toan_10_nam_2026_2027_truong_thpt_viet_nam_ba_lan_ha_noi_7635fa.tex",
+      "tex": "\\begin{ex}%[0H5V2-6]\nChất điểm $A$ chịu tác động của ba lực $\\vec{F}_1$, $\\vec{F}_2$, $\\vec{F}_3$ như hình vẽ và ở trạng thái cân bằng (tức là $\\vec{F}_1 + \\vec{F}_2 + \\vec{F}_3 = \\vec{0}$). Biết độ lớn của $\\vec{F}_2$ là $30\\text{ N}$. Độ lớn của lực $\\vec{F}_3$ bằng bao nhiêu niutơn (kết quả làm tròn đến hàng đơn vị)?\n\\begin{center}\n\\begin{tikzpicture}[scale=0.9, font=\\footnotesize, line join=round, line cap=round, >=stealth]\n\\coordinate (A) at (0,0);\n\\coordinate (F2) at (2.5,0);\n\\coordinate (F1) at (0,-1.5);\n\\coordinate (F3) at (-2.165,1.25);\n\\draw[->, thick] (A) -- (F2) node[above left] {$\\vec{F}_2$};\n\\draw[->, thick] (A) -- (F1) node[right] {$\\vec{F}_1$};\n\\draw[->, thick] (A) -- (F3) node[below left] {$\\vec{F}_3$};\n\\draw (0.3,0) arc (0:150:0.3) node[above right, xshift=2pt] {$150^\\circ$};\n\\draw (0,-0.3) -- (0.3,-0.3) -- (0.3,0);\n\\node[below left] at (A) {$A$};\n\\end{tikzpicture}\n\\end{center}\n\\shortans{35}\n\\loigiai{\nĐặt $\\vec{AB} = \\vec{F}_2$, $\\vec{AD} = \\vec{F}_1$, dựng hình chữ nhật $ABCD$ thì $\\vec{F}_1 + \\vec{F}_2 = \\vec{AC}$.\\\\\nVì $\\vec{F}_1 + \\vec{F}_2 + \\vec{F}_3 = \\vec{0}$ nên $\\vec{F}_3 = -\\vec{AC}$, suy ra $|\\vec{F}_3| = AC$.\\\\\nTheo giả thiết, góc tạo bởi $\\vec{F}_3$ và $\\vec{F}_2$ là $150^\\circ$, do đó $\\widehat{BAC} = 180^\\circ - 150^\\circ = 30^\\circ$.\\\\\nTam giác $ABC$ vuông tại $B$ có $AB = |\\vec{F}_2| = 30\\text{ N}$.\\\\\nSuy ra $AC = \\dfrac{AB}{\\cos 30^\\circ} = \\dfrac{30}{\\frac{\\sqrt{3}}{2}} = 20\\sqrt{3} \\approx 34{,}64\\text{ N} \\approx 35\\text{ N}$.\n}\n\\end{ex}",
+      "id": "0H5V2-6",
+      "chapter": "0H5",
+      "lesson": "0H5?2",
+      "level": "V",
+      "type": "TLN",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_0f40405c12e4",
+      "source": "de_cuoi_ki_1_toan_10_nam_2026_2027_truong_thpt_viet_nam_ba_lan_ha_noi_7635fa.tex",
+      "tex": "\\begin{ex}%[0H9V1-3]\nTrong mặt phẳng tọa độ $Oxy$ (với $1$ đơn vị đo trên trục tọa độ ứng với $10\\text{ km}$ trên thực tế), ba trạm tiếp sóng truyền hình được đặt tại ba vị trí $M(3;1)$, $N(2;4)$, $\\mathrm{P}(-5;-3)$. Một trạm phát sóng được xây dựng tại vị trí $I(a;b)$ sao cho khi tín hiệu được phát đi, cả ba trạm tại $M, N, P$ đều nhận được tín hiệu cùng một thời điểm (thiết bị nhận tín hiệu ở ba trạm giống hệt nhau). Giá trị của $a+b$ bằng bao nhiêu?\n\\shortans{-1}\n\\loigiai{\nBa trạm nhận tín hiệu cùng lúc đồng nghĩa với việc $I$ cách đều ba điểm $M, N, P$, tức là $IM = IN = IP \\Leftrightarrow IM^2 = IN^2 = IP^2$.\\\\\nTa có hệ phương trình:\n\\[\n\\heva{(a-3)^2 + (b-1)^2 &= (a-2)^2 + (b-4)^2 \\\\ (a-3)^2 + (b-1)^2 &= (a+5)^2 + (b+3)^2} \\Leftrightarrow \\heva{-2a + 6b &= 10 \\\\ -16a - 8b &= 24} \\Leftrightarrow \\heva{a &= -2 \\\\ b &= 1.}\n\\]\nVậy $a+b = -2 + 1 = -1$.\n}\n\\end{ex}",
+      "id": "0H9V1-3",
+      "chapter": "0H9",
+      "lesson": "0H9?1",
+      "level": "V",
+      "type": "TLN",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_105d10c6ca47",
+      "source": "de_cuoi_ki_1_toan_10_nam_2026_2027_truong_thpt_viet_nam_ba_lan_ha_noi_7635fa.tex",
+      "tex": "\\begin{ex}%[0H9C2-6]\nCho tam giác $ABC$ có $AB = 8$, $AC = 6$ và $\\widehat{BAC} = 60^\\circ$. Gọi $G$ là trọng tâm tam giác $ABC$. Lấy điểm $D$ thuộc cạnh $AC$ sao cho $GD$ vuông góc với $AC$. Đường thẳng $BD$ cắt đường thẳng $AG$ tại $E$. Xét điểm $M$ di động trên đường tròn tâm $E$ bán kính $R = 2$. Khi biểu thức $P = 3MA^2 + 2MB^2 + MC^2$ đạt giá trị nhỏ nhất thì độ dài đoạn thẳng $MA$ bằng bao nhiêu (kết quả làm tròn đến hàng phần trăm)?\n\\shortans{2,72}\n\\loigiai{\nChọn hệ trục tọa độ $Oxy$ sao cho $A \\equiv O(0;0)$, tia $AC$ trùng với tia $Ox$ và điểm $B$ có tung độ dương.\\\\\nKhi đó: $A(0;0)$, $C(6;0)$, $B(8\\cos 60^\\circ; 8\\sin 60^\\circ) = (4;4\\sqrt{3})$.\\\\\nTọa độ trọng tâm $G$ của tam giác $ABC$ là $G\\left(\\dfrac{10}{3};\\dfrac{4\\sqrt{3}}{3}\\right)$.\\\\\nVì $D$ thuộc $AC$ (trục $Ox$) và $GD \\perp AC$ nên $D\\left(\\dfrac{10}{3};0\\right)$.\\\\\nĐường thẳng $AG$ đi qua $A(0;0)$ và $G\\left(\\dfrac{10}{3};\\dfrac{4\\sqrt{3}}{3}\\right)$ có phương trình: $y = \\dfrac{2\\sqrt{3}}{5}x \\Leftrightarrow 2\\sqrt{3}x - 5y = 0$.\\\\\nĐường thẳng $BD$ đi qua $B(4;4\\sqrt{3})$ và $D\\left(\\dfrac{10}{3};0\\right)$ có vectơ chỉ phương $\\vec{DB} = \\left(\\dfrac{2}{3};4\\sqrt{3}\\right) \\parallel (1;6\\sqrt{3})$, phương trình là $6\\sqrt{3}x - y - 20\\sqrt{3} = 0$.\\\\\nGiao điểm $E = AG \\cap BD$ có tọa độ là nghiệm của hệ:\n\\[\n\\heva{2\\sqrt{3}x - 5y &= 0 \\\\ 6\\sqrt{3}x - y &= 20\\sqrt{3}} \\Leftrightarrow \\heva{x &= \\dfrac{25}{7} \\\\ y &= \\dfrac{10\\sqrt{3}}{7}} \\Rightarrow E\\left(\\dfrac{25}{7};\\dfrac{10\\sqrt{3}}{7}\\right).\n\\]\nGọi $K(x_K; y_K)$ là điểm thỏa mãn $3\\vec{KA} + 2\\vec{KB} + \\vec{KC} = \\vec{0}$, suy ra tọa độ của $K$:\n\\[\nx_K = \\dfrac{3x_A + 2x_B + x_C}{6} = \\dfrac{0 + 8 + 6}{6} = \\dfrac{7}{3}, \\quad y_K = \\dfrac{3y_A + 2y_B + y_C}{6} = \\dfrac{0 + 8\\sqrt{3} + 0}{6} = \\dfrac{4\\sqrt{3}}{3}.\n\\]\nKhi đó $P = 3MA^2 + 2MB^2 + MC^2 = 6MK^2 + 3KA^2 + 2KB^2 + KC^2$.\\\\\nDo đó $P$ đạt giá trị nhỏ nhất khi $MK$ nhỏ nhất.\\\\\nTa có $\\vec{EK} = \\left(\\dfrac{7}{3} - \\dfrac{25}{7}; \\dfrac{4\\sqrt{3}}{3} - \\dfrac{10\\sqrt{3}}{7}\\right) = \\left(-\\dfrac{26}{21};-\\dfrac{2\\sqrt{3}}{21}\\right)$, suy ra:\n\\[\nEK = \\sqrt{\\left(-\\dfrac{26}{21}\\right)^2 + \\left(-\\dfrac{2\\sqrt{3}}{21}\\right)^2} = \\dfrac{4\\sqrt{43}}{21} \\approx 1{,}25 < R = 2.\n\\]\nDo đó điểm $K$ nằm trong đường tròn $(E;R)$.\\\\\nĐoạn $MK$ nhỏ nhất khi $M$ là giao điểm của tia $EK$ với đường tròn $(E;R)$, khi đó:\n\\[\n\\vec{EM} = \\dfrac{R}{EK} \\vec{EK} = \\dfrac{2}{\\frac{4\\sqrt{43}}{21}} \\vec{EK} = \\dfrac{21}{2\\sqrt{43}} \\vec{EK} = \\left(-\\dfrac{13}{\\sqrt{43}}; -\\dfrac{\\sqrt{3}}{\\sqrt{43}}\\right).\n\\]\nSuy ra $\\vec{AM} = \\vec{AE} + \\vec{EM} = \\left(\\dfrac{25}{7} - \\dfrac{13}{\\sqrt{43}}; \\dfrac{10\\sqrt{3}}{7} - \\dfrac{\\sqrt{3}}{\\sqrt{43}}\\right)$.\\\\\nDo đó $MA = |\\vec{AM}| = \\sqrt{\\left(\\dfrac{25}{7} - \\dfrac{13}{\\sqrt{43}}\\right)^2 + \\left(\\dfrac{10\\sqrt{3}}{7} - \\dfrac{\\sqrt{3}}{\\sqrt{43}}\\right)^2} \\approx 2{,}72$.\n}\n\\end{ex}",
+      "id": "0H9C2-6",
+      "chapter": "0H9",
+      "lesson": "0H9?2",
+      "level": "C",
+      "type": "TLN",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_9170302e849b",
+      "source": "de_cuoi_ki_1_toan_10_nam_2026_2027_truong_thpt_viet_nam_ba_lan_ha_noi_7635fa.tex",
+      "tex": "\\begin{ex}%[0H5V2-6]\nMột máy bay đang bay với vận tốc $720\\text{ km/h}$ theo hướng từ Tây sang Đông thì gặp luồng gió thổi từ hướng Tây Bắc sang Đông Nam với vận tốc $45\\text{ km/h}$, máy bay bị thay đổi vận tốc sau khi gặp gió thổi. Vận tốc mới của máy bay có độ lớn là bao nhiêu $\\text{km/h}$ (kết quả làm tròn đến hàng đơn vị)?\n\\shortans{752}\n\\loigiai{\nGọi $\\vec{v}_1$ là vận tốc của máy bay đối với không khí, $\\vec{v}_2$ là vận tốc của luồng gió, $\\vec{v}$ là vận tốc mới của máy bay đối với mặt đất.\\\\\nTa có $\\vec{v} = \\vec{v}_1 + \\vec{v}_2$, với $|\\vec{v}_1| = 720\\text{ km/h}$, $|\\vec{v}_2| = 45\\text{ km/h}$.\\\\\nHướng Tây sang Đông và hướng Tây Bắc sang Đông Nam hợp với nhau một góc bằng $45^\\circ$, do đó $(\\vec{v}_1, \\vec{v}_2) = 45^\\circ$.\\\\\nĐộ lớn của vận tốc mới là:\n\\[\n|\\vec{v}| = \\sqrt{v_1^2 + v_2^2 + 2v_1v_2\\cos 45^\\circ} = \\sqrt{720^2 + 45^2 + 2 \\cdot 720 \\cdot 45 \\cdot \\dfrac{\\sqrt{2}}{2}} = \\sqrt{520\\,425 + 32\\,400\\sqrt{2}} \\approx 752\\text{ km/h}.\n\\]\n}\n\\end{ex}",
+      "id": "0H5V2-6",
+      "chapter": "0H5",
+      "lesson": "0H5?2",
+      "level": "V",
+      "type": "TLN",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_5a14d95625dc",
+      "source": "de_cuoi_ki_1_toan_10_nam_2026_2027_truong_thpt_viet_nam_ba_lan_ha_noi_7635fa.tex",
+      "tex": "\\begin{ex}%[0H9V3-5]\nTrong mặt phẳng tọa độ $Oxy$, một đài kiểm soát không lưu đặt tại gốc tọa độ $O$, đơn vị trên mỗi trục là kilômét. Một máy bay chuyển động theo đường thẳng $AB$, bay qua hai vị trí $A(-5;10)$, $B(11;2)$. Biết rằng khi máy bay đến vị trí $H$ thì máy bay gần đài kiểm soát không lưu nhất. Khoảng cách $AH$ bằng bao nhiêu kilômét (kết quả làm tròn đến hàng phần trăm)?\n\\shortans{8,94}\n\\loigiai{\nMáy bay ở vị trí gần gốc tọa độ $O$ nhất khi $H$ là hình chiếu vuông góc của $O$ lên đường thẳng $AB$.\\\\\nTa có $\\vec{AB} = (16;-8) \\parallel (2;-1)$.\\\\\nPhương trình đường thẳng $AB$ đi qua $B(11;2)$ và có vectơ pháp tuyến $\\vec{n} = (1;2)$ là:\n\\[\n1(x - 11) + 2(y - 2) = 0 \\Leftrightarrow x + 2y - 15 = 0.\n\\]\nĐường thẳng $OH$ đi qua $O(0;0)$ và vuông góc với $AB$ có phương trình: $2x - y = 0 \\Leftrightarrow y = 2x$.\\\\\nTọa độ điểm $H$ thỏa mãn hệ:\n\\[\n\\heva{x + 2y = 15 \\\\ y = 2x} \\Leftrightarrow \\heva{x = 3 \\\\ y = 6} \\Rightarrow H(3;6).\n\\]\nVectơ $\\vec{AH} = (3 - (-5); 6 - 10) = (8;-4)$.\\\\\nKhoảng cách $AH = \\sqrt{8^2 + (-4)^2} = \\sqrt{80} = 4\\sqrt{5} \\approx 8{,}94\\text{ km}$.\n}\n\\end{ex}",
+      "id": "0H9V3-5",
+      "chapter": "0H9",
+      "lesson": "0H9?3",
+      "level": "V",
+      "type": "TLN",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_11cca0914b34",
+      "source": "de_cuoi_ki_1_toan_10_nam_2026_2027_truong_thpt_viet_nam_ba_lan_ha_noi_7635fa.tex",
+      "tex": "\\begin{ex}%[0H5H3-5]\nCho tam giác $ABC$, $M$ thuộc cạnh $BC$ sao cho $MC = 2BM$ và $I$ là trung điểm của $AM$. Phân tích vectơ $\\vec{AI}$ theo hai vectơ $\\vec{AB}$ và $\\vec{AC}$, ta được $\\vec{AI} = m\\vec{AB} + n\\vec{AC}$ (với $m, n$ là các số thực). Giá trị của $9m + 12n$ bằng bao nhiêu?\n\\shortans{5}\n\\loigiai{\nVì $M$ thuộc cạnh $BC$ sao cho $MC = 2BM$ nên $\\vec{BM} = \\dfrac{1}{3}\\vec{BC}$.\\\\\nTa có:\n\\[\n\\vec{AM} = \\vec{AB} + \\vec{BM} = \\vec{AB} + \\dfrac{1}{3}(\\vec{AC} - \\vec{AB}) = \\dfrac{2}{3}\\vec{AB} + \\dfrac{1}{3}\\vec{AC}.\n\\]\nVì $I$ là trung điểm của $AM$ nên:\n\\[\n\\vec{AI} = \\dfrac{1}{2}\\vec{AM} = \\dfrac{1}{2}\\left(\\dfrac{2}{3}\\vec{AB} + \\dfrac{1}{3}\\vec{AC}\\right) = \\dfrac{1}{3}\\vec{AB} + \\dfrac{1}{6}\\vec{AC}.\n\\]\nSuy ra $m = \\dfrac{1}{3}$ và $n = \\dfrac{1}{6}$.\\\\\nDo đó $9m + 12n = 9 \\cdot \\dfrac{1}{3} + 12 \\cdot \\dfrac{1}{6} = 3 + 2 = 5$.\n}\n\\end{ex}",
+      "id": "0H5H3-5",
+      "chapter": "0H5",
+      "lesson": "0H5?3",
+      "level": "H",
+      "type": "TLN",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_9da99b871e1a",
+      "source": "de_cuoi_ky_1_toan_10_nam_2026_2027_truong_thpt_chau_van_liem_can_tho_6b9d08.tex",
+      "tex": "\\begin{ex}%[0H9N1-3]\nTrong mặt phẳng toạ độ $Oxy$, cho điểm $M$ như hình vẽ. Toạ độ của vectơ $\\vec{OM}$ là\n\\begin{center}\n\\begin{tikzpicture}[>=stealth, scale=0.7]\n  \\draw[->] (-3,0) -- (1.5,0) node[below] {$x$};\n  \\draw[->] (0,-0.8) -- (0,4) node[left] {$y$};\n  \\draw (0,0) node[below right] {$O$};\n  \\coordinate (M) at (-2,3);\n  \\draw[dashed] (-2,0) node[below] {$-2$} -- (M) -- (0,3) node[right] {$3$};\n  \\draw[->, thick] (0,0) -- (M) node[above left] {$M$};\n\\end{tikzpicture}\n\\end{center}\n\\choice\n{$(3;-2)$}\n{$(-2;-3)$}\n{\\True $(-2;3)$}\n{$(2;3)$}\n\\loigiai{\nTừ hình vẽ ta có toạ độ của điểm $M$ là $(-2;3)$, suy ra $\\vec{OM} = (-2;3)$.\n}\n\\end{ex}",
+      "id": "0H9N1-3",
+      "chapter": "0H9",
+      "lesson": "0H9?1",
+      "level": "N",
+      "type": "ABCD",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_159e48d46274",
+      "source": "de_cuoi_ky_1_toan_10_nam_2026_2027_truong_thpt_chau_van_liem_can_tho_6b9d08.tex",
+      "tex": "\\begin{ex}%[0H5N1-3]\nCho hình thoi $ABCD$ tâm $O$ (tham khảo hình vẽ). Khẳng định nào sau đây đúng?\n\\begin{center}\n\\begin{tikzpicture}[scale=0.8]\n  \\coordinate (A) at (-2.5,0);\n  \\coordinate (C) at (2.5,0);\n  \\coordinate (B) at (0,1.5);\n  \\coordinate (D) at (0,-1.5);\n  \\coordinate (O) at (0,0);\n  \\draw (A) -- (B) -- (C) -- (D) -- cycle;\n  \\draw (A) -- (C);\n  \\draw (B) -- (D);\n  \\node[left] at (A) {$A$};\n  \\node[above] at (B) {$B$};\n  \\node[right] at (C) {$C$};\n  \\node[below] at (D) {$D$};\n  \\node[below right] at (O) {$O$};\n\\end{tikzpicture}\n\\end{center}\n\\choice\n{\\True $\\vec{AB} = \\vec{DC}$}\n{$\\vec{OA} = \\vec{OC}$}\n{$\\vec{AB} = \\vec{BC}$}\n{$\\vec{AD} = \\vec{CB}$}\n\\loigiai{\nVì $ABCD$ là hình thoi nên $ABCD$ cũng là hình bình hành, suy ra $\\vec{AB} = \\vec{DC}$.\\\\\nHai vectơ $\\vec{OA}$ và $\\vec{OC}$ ngược hướng; hai vectơ $\\vec{AD}$ và $\\vec{CB}$ ngược hướng; hai vectơ $\\vec{AB}$ và $\\vec{BC}$ không cùng phương nên các phương án còn lại đều sai.\n}\n\\end{ex}",
+      "id": "0H5N1-3",
+      "chapter": "0H5",
+      "lesson": "0H5?1",
+      "level": "N",
+      "type": "ABCD",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_7a10bb9312ab",
+      "source": "de_cuoi_ky_1_toan_10_nam_2026_2027_truong_thpt_chau_van_liem_can_tho_6b9d08.tex",
+      "tex": "\\begin{ex}%[0D3N2-3]\nCho parabol $(P)$ là đồ thị của một hàm số bậc hai như hình vẽ.\n\\begin{center}\n\\begin{tikzpicture}[>=stealth, scale=0.7]\n  \\draw[->] (-1.2,0) -- (3.2,0) node[below] {$x$};\n  \\draw[->] (0,-3) -- (0,3) node[left] {$y$};\n  \\draw (0,0) node[below left] {$O$};\n  \\draw[dashed] (1,0) node[above] {$1$} -- (1,-2) -- (0,-2) node[left] {$-2$};\n  \\draw[thick,domain=-0.8:2.8,smooth,samples=100] plot (\\x, {(\\x - 1)^2 - 2});\n\\end{tikzpicture}\n\\end{center}\nToạ độ đỉnh của $(P)$ là\n\\choice\n{$(-2;1)$}\n{$(-1;-2)$}\n{\\True $(1;-2)$}\n{$(1;2)$}\n\\loigiai{\nTừ đồ thị ta thấy đỉnh của parabol $(P)$ có hoành độ bằng $1$ và tung độ bằng $-2$.\\\\\nVậy toạ độ đỉnh của $(P)$ là $(1;-2)$.\n}\n\\end{ex}",
+      "id": "0D3N2-3",
+      "chapter": "0D3",
+      "lesson": "0D3?2",
+      "level": "N",
+      "type": "ABCD",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_d8bebc220472",
+      "source": "de_cuoi_ky_1_toan_10_nam_2026_2027_truong_thpt_chau_van_liem_can_tho_6b9d08.tex",
+      "tex": "\\begin{ex}%[0H9N1-3]\nTrong mặt phẳng toạ độ $Oxy$, toạ độ của vectơ $\\vec{u} = \\vec{i} - 4\\vec{j}$ là\n\\choice\n{$(-4;1)$}\n{$(0;4)$}\n{$(-4;0)$}\n{\\True $(1;-4)$}\n\\loigiai{\nTa có $\\vec{u} = \\vec{i} - 4\\vec{j} = 1\\vec{i} + (-4)\\vec{j}$ nên $\\vec{u} = (1;-4)$.\n}\n\\end{ex}",
+      "id": "0H9N1-3",
+      "chapter": "0H9",
+      "lesson": "0H9?1",
+      "level": "N",
+      "type": "ABCD",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_a66f80e89d14",
+      "source": "de_cuoi_ky_1_toan_10_nam_2026_2027_truong_thpt_chau_van_liem_can_tho_6b9d08.tex",
+      "tex": "\\begin{ex}%[0D3N1-3]\nSố lượt khách $y$ (nghìn lượt) đến tham quan một khu du lịch sinh thái trong tháng thứ $x$ của năm 2026 được cho bởi hàm số $y = f(x)$ xác định bởi bảng sau:\n\\begin{center}\n\\begin{tabular}{|c|c|c|c|c|c|c|}\n\\hline\n$x$ & $1$ & $2$ & $3$ & $4$ & $5$ & $6$ \\\\\n\\hline\n$y$ & $48$ & $62$ & $40$ & $35$ & $31$ & $29$ \\\\\n\\hline\n\\end{tabular}\n\\end{center}\nTập giá trị của hàm số $y = f(x)$ là\n\\choice\n{$[1;6]$}\n{$[29;62]$}\n{\\True $\\{29;31;35;40;48;62\\}$}\n{$\\{1;2;3;4;5;6\\}$}\n\\loigiai{\nTập giá trị của hàm số là tập hợp tất cả các giá trị của $y$ tương ứng trong bảng: $\\{29;31;35;40;48;62\\}$.\n}\n\\end{ex}",
+      "id": "0D3N1-3",
+      "chapter": "0D3",
+      "lesson": "0D3?1",
+      "level": "N",
+      "type": "ABCD",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_298c5e80800e",
+      "source": "de_cuoi_ky_1_toan_10_nam_2026_2027_truong_thpt_chau_van_liem_can_tho_6b9d08.tex",
+      "tex": "\\begin{ex}%[0D6H3-3]\nThời gian (phút) hoàn thành một bài tập của $9$ học sinh được sắp xếp theo thứ tự không giảm như sau: $12;\\ 14;\\ 15;\\ 15;\\ 17;\\ 19;\\ 20;\\ 22;\\ 25$. Biết trung vị của mẫu số liệu trên là $17$ phút. Khẳng định nào sau đây đúng?\n\\choice\n{\\True Có ít nhất một nửa số học sinh hoàn thành bài tập trong thời gian không quá $17$ phút.}\n{$17$ phút là thời gian hoàn thành bài tập có nhiều học sinh nhất.}\n{Thời gian hoàn thành bài tập trung bình của $9$ học sinh là $17$ phút.}\n{Mọi học sinh đều hoàn thành bài tập trong thời gian không quá $17$ phút.}\n\\loigiai{\nMẫu số liệu có $5$ giá trị không vượt quá $17$ là $12;\\ 14;\\ 15;\\ 15;\\ 17$.\\\\\nVì $5 > \\dfrac{9}{2} = 4{,}5$ nên có ít nhất một nửa số học sinh hoàn thành bài tập trong thời gian không quá $17$ phút. Do đó phương án A đúng.\\\\\nThời gian có nhiều học sinh hoàn thành nhất là $15$ phút (xuất hiện $2$ lần), do đó B sai.\\\\\nSố trung bình là $\\bar{x} = \\dfrac{12+14+15+15+17+19+20+22+25}{9} = \\dfrac{159}{9} = \\dfrac{53}{3} \\approx 17{,}67 \\neq 17$, do đó C sai.\\\\\nCó $4$ học sinh hoàn thành bài tập trong thời gian nhiều hơn $17$ phút, do đó D sai.\n}\n\\end{ex}",
+      "id": "0D6H3-3",
+      "chapter": "0D6",
+      "lesson": "0D6?3",
+      "level": "H",
+      "type": "ABCD",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_468bf8290cd5",
+      "source": "de_cuoi_ky_1_toan_10_nam_2026_2027_truong_thpt_chau_van_liem_can_tho_6b9d08.tex",
+      "tex": "\\begin{ex}%[0H5N1-6]\nTrong các đại lượng sau, đại lượng nào được biểu thị bằng vectơ?\n\\choice\n{Khối lượng của một bao gạo.}\n{Quãng đường một ô tô đi được trong $2$ giờ.}\n{\\True Lực kéo của một người tác dụng lên chiếc xe.}\n{Nhiệt độ của nước trong bình.}\n\\loigiai{\nLực là đại lượng vật lý có cả phương, hướng và độ lớn nên được biểu thị bằng một vectơ. Các đại lượng khối lượng, quãng đường, nhiệt độ là các đại lượng vô hướng.\n}\n\\end{ex}",
+      "id": "0H5N1-6",
+      "chapter": "0H5",
+      "lesson": "0H5?1",
+      "level": "N",
+      "type": "ABCD",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_82743db8255c",
+      "source": "de_cuoi_ky_1_toan_10_nam_2026_2027_truong_thpt_chau_van_liem_can_tho_6b9d08.tex",
+      "tex": "\\begin{ex}%[0D3N1-1]\nTrong các tương ứng sau, tương ứng nào không xác định $y$ là hàm số của $x$?\n\\choice\n{Mỗi thời điểm $x$ (giờ) trong ngày 01/12/2026 ứng với nhiệt độ $y$ ($^\\circ$C) đo được tại một trạm khí tượng.}\n{Mỗi độ dài cạnh $x$ (cm) của một hình vuông ứng với diện tích $y$ ($\\text{cm}^2$) của hình vuông đó.}\n{Mỗi số tự nhiên $x$ ứng với số tự nhiên liền sau $y$ của nó.}\n{\\True Mỗi số thực dương $x$ ứng với các số thực $y$ thoả mãn $y^2 = x$.}\n\\loigiai{\nVới mỗi số thực dương $x$, có hai số thực $y$ thoả mãn $y^2 = x$ là $y = \\sqrt{x}$ và $y = -\\sqrt{x}$. Vì mỗi giá trị của $x$ tương ứng với nhiều hơn một giá trị của $y$ nên quy tắc này không xác định $y$ là hàm số của $x$.\n}\n\\end{ex}",
+      "id": "0D3N1-1",
+      "chapter": "0D3",
+      "lesson": "0D3?1",
+      "level": "N",
+      "type": "ABCD",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_003ee03c16be",
+      "source": "de_cuoi_ky_1_toan_10_nam_2026_2027_truong_thpt_chau_van_liem_can_tho_6b9d08.tex",
+      "tex": "\\begin{ex}%[0D6N1-1]\nKết quả đo chiều dài một sân bóng được ghi là $\\bar{a} = 105{,}3 \\pm 0{,}2$ (m). Khẳng định nào sau đây đúng?\n\\choice\n{Độ chính xác của phép đo là $0{,}1\\text{ m}$.}\n{\\True Sai số tuyệt đối của số gần đúng $105{,}3$ không vượt quá $0{,}2\\text{ m}$.}\n{Độ chính xác của phép đo là $105{,}3\\text{ m}$.}\n{Chiều dài đúng của sân bóng lớn hơn $105{,}5\\text{ m}$.}\n\\loigiai{\nTừ cách viết $\\bar{a} = 105{,}3 \\pm 0{,}2\\text{ m}$, ta có số gần đúng là $a = 105{,}3$ và độ chính xác là $d = 0{,}2\\text{ m}$. Khi đó sai số tuyệt đối $\\Delta_a = |\\bar{a} - a| \\le d = 0{,}2\\text{ m}$. Chiều dài đúng của sân bóng nằm trong đoạn $[105{,}1; 105{,}5]\\text{ m}$.\n}\n\\end{ex}",
+      "id": "0D6N1-1",
+      "chapter": "0D6",
+      "lesson": "0D6?1",
+      "level": "N",
+      "type": "ABCD",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_673ee0dfcc0b",
+      "source": "de_cuoi_ky_1_toan_10_nam_2026_2027_truong_thpt_chau_van_liem_can_tho_6b9d08.tex",
+      "tex": "\\begin{ex}%[0D3N2-1]\nParabol $y = ax^2 + bx + c$ ($a \\neq 0$) có trục đối xứng là đường thẳng\n\\choice\n{$x = \\dfrac{b}{2a}$}\n{\\True $x = -\\dfrac{b}{2a}$}\n{$y = -\\dfrac{b}{2a}$}\n{$x = -\\dfrac{\\Delta}{4a}$}\n\\loigiai{\nTrục đối xứng của parabol $y = ax^2 + bx + c$ ($a \\neq 0$) là đường thẳng $x = -\\dfrac{b}{2a}$.\n}\n\\end{ex}",
+      "id": "0D3N2-1",
+      "chapter": "0D3",
+      "lesson": "0D3?2",
+      "level": "N",
+      "type": "ABCD",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_ad85c3c68d9f",
+      "source": "de_cuoi_ky_1_toan_10_nam_2026_2027_truong_thpt_chau_van_liem_can_tho_6b9d08.tex",
+      "tex": "\\begin{ex}%[0D3N2-3]\nHình nào sau đây là đồ thị của một hàm số bậc hai có bề lõm quay xuống dưới và đỉnh nằm trên trục tung?\n\\choice\n{\\begin{tikzpicture}[>=stealth, scale=0.45, baseline=(current bounding box.center)]\n  \\draw[->] (-2,0) -- (2.5,0) node[below] {$x$};\n  \\draw[->] (0,-2) -- (0,2.5) node[left] {$y$};\n  \\draw (0,0) node[below right] {$O$};\n  \\draw[thick] (-1.8,-1.8) -- (1.8,1.8);\n\\end{tikzpicture}}\n{\\True \\begin{tikzpicture}[>=stealth, scale=0.45, baseline=(current bounding box.center)]\n  \\draw[->] (-2,0) -- (2,0) node[below] {$x$};\n  \\draw[->] (0,-1) -- (0,2.5) node[left] {$y$};\n  \\draw (0,0) node[below left] {$O$};\n  \\draw[thick,domain=-1.6:1.6,smooth] plot (\\x, {1.8 - \\x*\\x});\n\\end{tikzpicture}}\n{\\begin{tikzpicture}[>=stealth, scale=0.45, baseline=(current bounding box.center)]\n  \\draw[->] (-2.5,0) -- (1.5,0) node[below] {$x$};\n  \\draw[->] (0,-2) -- (0,1.5) node[left] {$y$};\n  \\draw (0,0) node[below left] {$O$};\n  \\draw[thick,domain=-2.1:0.1,smooth] plot (\\x, {-(\\x+1)*(\\x+1)});\n\\end{tikzpicture}}\n{\\begin{tikzpicture}[>=stealth, scale=0.45, baseline=(current bounding box.center)]\n  \\draw[->] (-2,0) -- (2,0) node[below] {$x$};\n  \\draw[->] (0,-2) -- (0,2) node[left] {$y$};\n  \\draw (0,0) node[above left] {$O$};\n  \\draw[thick,domain=-1.6:1.6,smooth] plot (\\x, {\\x*\\x - 1.2});\n\\end{tikzpicture}}\n\\loigiai{\nHình thứ nhất là một đường thẳng.\\\\\nHình thứ hai là một parabol có bề lõm quay xuống dưới và có đỉnh nằm trên trục tung $Oy$.\\\\\nHình thứ ba là một parabol có bề lõm quay xuống dưới nhưng đỉnh không nằm trên trục tung.\\\\\nHình thứ tư là một parabol có bề lõm quay lên trên.\n}\n\\end{ex}",
+      "id": "0D3N2-3",
+      "chapter": "0D3",
+      "lesson": "0D3?2",
+      "level": "N",
+      "type": "ABCD",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_51b9b8b4cf09",
+      "source": "de_cuoi_ky_1_toan_10_nam_2026_2027_truong_thpt_chau_van_liem_can_tho_6b9d08.tex",
+      "tex": "\\begin{ex}%[0D3N1-1]\nDiện tích $S$ của một hình tròn có bán kính $r$ được tính bởi công thức $S = \\pi r^2$. Khẳng định nào sau đây đúng?\n\\choice\n{\\True $S$ là hàm số của $r$}\n{Với mọi giá trị $r > 0$ có hai giá trị của $S$}\n{$\\pi$ là biến số, $S$ là hằng số}\n{$S$ không phụ thuộc vào $r$}\n\\loigiai{\nVới mỗi giá trị $r > 0$, công thức $S = \\pi r^2$ cho ta xác định được duy nhất một giá trị tương ứng của $S$, do đó $S$ là hàm số của bán kính $r$.\n}\n\\end{ex}",
+      "id": "0D3N1-1",
+      "chapter": "0D3",
+      "lesson": "0D3?1",
+      "level": "N",
+      "type": "ABCD",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_3385d4b43b38",
+      "source": "de_cuoi_ky_1_toan_10_nam_2026_2027_truong_thpt_chau_van_liem_can_tho_6b9d08.tex",
+      "tex": "\\begin{ex}%[0H5H2-4]\nCho hình chữ nhật $ABCD$ có $AB = 12$, $AD = 5$; $O$ là giao điểm của hai đường chéo (tham khảo hình vẽ).\n\\begin{center}\n\\begin{tikzpicture}[scale=0.6]\n  \\coordinate (A) at (0,0);\n  \\coordinate (B) at (6,0);\n  \\coordinate (C) at (6,2.5);\n  \\coordinate (D) at (0,2.5);\n  \\coordinate (O) at (3,1.25);\n  \\draw (A) -- (B) -- (C) -- (D) -- cycle;\n  \\draw (A) -- (C);\n  \\draw (B) -- (D);\n  \\node[below left] at (A) {$A$};\n  \\node[below right] at (B) {$B$};\n  \\node[above right] at (C) {$C$};\n  \\node[above left] at (D) {$D$};\n  \\node[below] at (O) {$O$};\n  \\node[below] at (3,0) {$12$};\n  \\node[left] at (0,1.25) {$5$};\n\\end{tikzpicture}\n\\end{center}\n\\choiceTF\n{\\True Hai vectơ $\\vec{DA}$ và $\\vec{CB}$ cùng hướng}\n{\\True Độ dài của vectơ $\\vec{AB}$ bằng $12$}\n{\\True $\\vec{AC} = -2\\vec{OA}$}\n{$|\\vec{AC} + \\vec{BD}| = 26$}\n\\loigiai{\n\\begin{itemchoice}\n\\itemch Đúng. Vì tứ giác $ABCD$ là hình chữ nhật nên $\\vec{DA} = \\vec{CB}$, suy ra hai vectơ $\\vec{DA}$ và $\\vec{CB}$ cùng hướng.\n\\itemch Đúng. Độ dài của vectơ $\\vec{AB}$ là $|\\vec{AB}| = AB = 12$.\n\\itemch Đúng. Điểm $O$ là trung điểm của đoạn thẳng $AC$ nên $\\vec{AC} = 2\\vec{AO} = -2\\vec{OA}$.\n\\itemch Sai. Theo quy tắc hình bình hành, ta có $\\vec{AC} = \\vec{AB} + \\vec{AD}$ và $\\vec{BD} = \\vec{AD} - \\vec{AB}$.\\\\\nCộng hai đẳng thức này lại, ta được $\\vec{AC} + \\vec{BD} = 2\\vec{AD}$.\\\\\nDo đó $|\\vec{AC} + \\vec{BD}| = |2\\vec{AD}| = 2AD = 2 \\cdot 5 = 10 \\neq 26$.\n\\end{itemchoice}\n}\n\\end{ex}",
+      "id": "0H5H2-4",
+      "chapter": "0H5",
+      "lesson": "0H5?2",
+      "level": "H",
+      "type": "TF",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_4b52849f1763",
+      "source": "de_cuoi_ky_1_toan_10_nam_2026_2027_truong_thpt_chau_van_liem_can_tho_6b9d08.tex",
+      "tex": "\\begin{ex}%[0D3H2-6]\nMặt cắt ngang của một nhà kính trồng rau có mái vòm dạng parabol. Chọn hệ trục toạ độ $Oxy$ như hình vẽ (đơn vị trên mỗi trục là mét), trục $Ox$ nằm trên mặt đất, $O$ và $E(8;0)$ là hai chân vòm. Mái vòm là phần đồ thị của hàm số $y = -0{,}25x^2 + 2x$ với $0 \\le x \\le 8$, có đỉnh $I(4;4)$.\n\\begin{center}\n\\begin{tikzpicture}[>=stealth, scale=0.6]\n  \\draw[->] (-0.8,0) -- (9,0) node[below] {$x$};\n  \\draw[->] (0,-0.8) -- (0,5) node[left] {$y$};\n  \\draw (0,0) node[below left] {$O$};\n  \\coordinate (I) at (4,4);\n  \\draw[dashed] (4,0) node[below] {$4$} -- (I) -- (0,4) node[left] {$4$};\n  \\draw[thick,domain=0:8,smooth,samples=100] plot (\\x, {-0.25*\\x*\\x + 2*\\x});\n  \\node[above] at (I) {$I$};\n  \\node[below] at (8,0) {$8$};\n  \\node[above right] at (8,0) {$E$};\n\\end{tikzpicture}\n\\end{center}\n\\choiceTF\n{\\True Đồ thị hàm số có trục đối xứng là đường thẳng $x = 4$}\n{Toạ độ giao điểm của parabol với trục tung là $(8;0)$}\n{Hàm số đồng biến trên khoảng $(0;8)$}\n{\\True Ở độ cao $3\\text{ m}$ so với mặt đất, bề rộng của mái vòm (khoảng cách giữa hai điểm trên mái vòm có cùng độ cao $3\\text{ m}$) là $4\\text{ m}$}\n\\loigiai{\n\\begin{itemchoice}\n\\itemch Đúng. Parabol có đỉnh $I(4;4)$ nên trục đối xứng của đồ thị là đường thẳng $x = 4$.\n\\itemch Sai. Với $x = 0$ ta có $y = 0$, do đó toạ độ giao điểm của parabol với trục tung là gốc toạ độ $O(0;0)$. Điểm $(8;0)$ là giao điểm của parabol với trục hoành.\n\\itemch Sai. Hàm số có hệ số $a = -0{,}25 < 0$ và hoành độ đỉnh là $x = 4$, do đó hàm số đồng biến trên khoảng $(0;4)$ và nghịch biến trên khoảng $(4;8)$.\n\\itemch Đúng. Độ cao $3\\text{ m}$ ứng với $y = 3$. Ta giải phương trình:\n$$-0{,}25x^2 + 2x = 3 \\iff x^2 - 8x + 12 = 0 \\iff \\hoac{& x = 2 \\\\ & x = 6.}$$\nCả hai giá trị đều thoả mãn $0 \\le x \\le 8$. Bề rộng của mái vòm ở độ cao này là $6 - 2 = 4\\text{ m}$.\n\\end{itemchoice}\n}\n\\end{ex}",
+      "id": "0D3H2-6",
+      "chapter": "0D3",
+      "lesson": "0D3?2",
+      "level": "H",
+      "type": "TF",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_8e378033f5e4",
+      "source": "de_cuoi_ky_1_toan_10_nam_2026_2027_truong_thpt_chau_van_liem_can_tho_6b9d08.tex",
+      "tex": "\\begin{ex}%[0D6H4-2]\nSố giờ tự học trong một tuần của $10$ học sinh nhóm $A$ được ghi lại như sau:\n$$6;\\ 7;\\ 7;\\ 8;\\ 8;\\ 8;\\ 9;\\ 9;\\ 10;\\ 18$$\nMẫu số liệu về số giờ tự học trong một tuần của các học sinh nhóm $B$ có khoảng tứ phân vị bằng $3$ giờ.\n\\choiceTF\n{\\True Mẫu số liệu nhóm $A$ có mốt bằng $8$; điều đó cho biết trong nhóm $A$, số học sinh tự học $8$ giờ trong một tuần nhiều hơn số học sinh tự học ở mỗi mức thời gian khác}\n{\\True Mẫu số liệu nhóm $A$ có khoảng biến thiên bằng $12$ giờ và khoảng tứ phân vị bằng $2$ giờ. Khi đó, khoảng tứ phân vị phản ánh mức độ phân tán của mẫu số liệu nhóm $A$ tốt hơn khoảng biến thiên}\n{Biết khoảng tứ phân vị của nhóm $A$ là $2$ giờ. Khi đó, số giờ tự học của nhóm $B$ đồng đều hơn nhóm $A$}\n{Độ lệch chuẩn của mẫu số liệu nhóm $A$ (làm tròn đến hàng phần mười) bằng $10{,}2$ giờ}\n\\loigiai{\n\\begin{itemchoice}\n\\itemch Đúng. Giá trị $8$ xuất hiện $3$ lần, nhiều hơn tần số của các giá trị khác, do đó mốt bằng $8$. Điều này nghĩa là số học sinh tự học $8$ giờ trong một tuần nhiều hơn số học sinh tự học ở mỗi mức thời gian khác.\n\\itemch Đúng. Khoảng biến thiên là $R = 18 - 6 = 12$ giờ.\\\\\nNửa dãy số liệu bên trái là $6;\\ 7;\\ 7;\\ 8;\\ 8$ nên $Q_1 = 7$.\\\\\nNửa dãy số liệu bên phải là $8;\\ 9;\\ 9;\\ 10;\\ 18$ nên $Q_3 = 9$.\\\\\nKhoảng tứ phân vị là $\\Delta_Q = Q_3 - Q_1 = 9 - 7 = 2$ giờ.\\\\\nVì $Q_3 + 1{,}5\\Delta_Q = 9 + 1{,}5 \\cdot 2 = 12 < 18$ nên giá trị $18$ là giá trị bất thường. Khoảng biến thiên bị ảnh hưởng lớn bởi giá trị ngoại lai này, trong khi khoảng tứ phân vị không bị ảnh hưởng, nên khoảng tứ phân vị phản ánh độ phân tán tốt hơn.\n\\itemch Sai. Khoảng tứ phân vị của nhóm $B$ bằng $3$ giờ, lớn hơn khoảng tứ phân vị của nhóm $A$ ($2$ giờ). Khoảng tứ phân vị càng nhỏ thì mức độ phân tán càng thấp, tức là số giờ tự học của nhóm $A$ đồng đều hơn nhóm $B$.\n\\itemch Sai. Số trung bình của nhóm $A$ là\n$$\\bar{x} = \\dfrac{6 + 2 \\cdot 7 + 3 \\cdot 8 + 2 \\cdot 9 + 10 + 18}{10} = 9.$$\nPhương sai của mẫu số liệu nhóm $A$ là\n$$s^2 = \\dfrac{(6-9)^2 + 2(7-9)^2 + 3(8-9)^2 + 2(9-9)^2 + (10-9)^2 + (18-9)^2}{10} = \\dfrac{9 + 8 + 3 + 0 + 1 + 81}{10} = 10{,}2.$$\nĐộ lệch chuẩn là $s = \\sqrt{10{,}2} \\approx 3{,}2$ giờ, chứ không phải $10{,}2$ giờ (đây là phương sai).\n\\end{itemchoice}\n}\n\\end{ex}",
+      "id": "0D6H4-2",
+      "chapter": "0D6",
+      "lesson": "0D6?4",
+      "level": "H",
+      "type": "TF",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_f49af7aadc6d",
+      "source": "de_cuoi_ky_1_toan_10_nam_2026_2027_truong_thpt_chau_van_liem_can_tho_6b9d08.tex",
+      "tex": "\\begin{ex}%[0H9H1-3]\nTrong mặt phẳng toạ độ $Oxy$, cho tam giác $ABC$ có $A(2;3)$, $B(0;-1)$, $C(8;3)$.\n\\choiceTF\n{Vectơ $\\vec{OC}$ có toạ độ là $(-8;-3)$}\n{$\\vec{OB} = -\\vec{i}$}\n{\\True Gọi $M$ là trung điểm của đoạn thẳng $BC$ và $G$ là trọng tâm của tam giác $ABC$. Khi đó, hoành độ của điểm $G$ là $x_G = \\dfrac{x_A + 2x_M}{3}$}\n{Diện tích của tam giác $ABC$ bằng $24$}\n\\loigiai{\n\\begin{itemchoice}\n\\itemch Sai. Toạ độ điểm $C(8;3)$ nên $\\vec{OC} = (8;3) \\neq (-8;-3)$.\n\\itemch Sai. Điểm $B(0;-1)$ nên $\\vec{OB} = 0\\vec{i} - 1\\vec{j} = -\\vec{j} \\neq -\\vec{i}$.\n\\itemch Đúng. Vì $M$ là trung điểm của $BC$ nên $x_B + x_C = 2x_M$.\\\\\nDo $G$ là trọng tâm tam giác $ABC$ nên $x_G = \\dfrac{x_A + x_B + x_C}{3} = \\dfrac{x_A + 2x_M}{3}$.\n\\itemch Sai. Ta có $\\vec{AC} = (6;0) \\Rightarrow AC = 6$.\\\\\nHai điểm $A(2;3)$ và $C(8;3)$ cùng có tung độ bằng $3$ nên đường thẳng $AC$ song song với trục $Ox$.\\\\\nChân đường cao $H$ kẻ từ $B(0;-1)$ xuống $AC$ có toạ độ là $H(0;3)$, suy ra độ dài đường cao là $BH = |3 - (-1)| = 4$.\\\\\nDiện tích tam giác $ABC$ là $S = \\dfrac{1}{2} AC \\cdot BH = \\dfrac{1}{2} \\cdot 6 \\cdot 4 = 12 \\neq 24$.\n\\end{itemchoice}\n}\n\\end{ex}",
+      "id": "0H9H1-3",
+      "chapter": "0H9",
+      "lesson": "0H9?1",
+      "level": "H",
+      "type": "TF",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_ea86e650aeba",
+      "source": "de_cuoi_ky_1_toan_10_nam_2026_2027_truong_thpt_chau_van_liem_can_tho_6b9d08.tex",
+      "tex": "\\begin{ex}%[0H5H3-5]\nCho hình thang $ABCD$ có hai đáy là $AB$ và $CD$, $CD = 2AB$. Gọi $M$ là trung điểm của cạnh $CD$ (tham khảo hình vẽ).\n\\begin{center}\n\\begin{tikzpicture}[scale=0.8]\n  \\coordinate (D) at (0,0);\n  \\coordinate (C) at (6,0);\n  \\coordinate (M) at (3,0);\n  \\coordinate (A) at (1.5,2);\n  \\coordinate (B) at (4.5,2);\n  \\draw (A) -- (B) -- (C) -- (D) -- cycle;\n  \\node[left] at (D) {$D$};\n  \\node[right] at (C) {$C$};\n  \\node[below] at (M) {$M$};\n  \\node[above left] at (A) {$A$};\n  \\node[above right] at (B) {$B$};\n  \\draw[fill=black] (M) circle (1.2pt);\n\\end{tikzpicture}\n\\end{center}\n\\begin{enumerate}[a)]\n  \\item Thiết lập đẳng thức biểu thị vectơ $\\vec{AM}$ theo hai vectơ $\\vec{AB}$ và $\\vec{AD}$ (có giải thích).\n  \\item Gọi $G$ là trọng tâm của tam giác $BCD$. Giải thích vì sao $G$ cũng là trọng tâm của tam giác $ACM$.\n\\end{enumerate}\n\\loigiai{\n\\begin{enumerate}[a)]\n  \\item Vì $M$ là trung điểm của cạnh $CD$ nên $DM = \\dfrac{1}{2} CD$.\\\\\n  Mặt khác, theo giả thiết $CD = 2AB$ nên $DM = AB$.\\\\\n  Do $ABCD$ là hình thang có hai đáy $AB$ và $CD$ nên hai vectơ $\\vec{DM}$ và $\\vec{AB}$ cùng hướng và có cùng độ dài, suy ra $\\vec{DM} = \\vec{AB}$.\\\\\n  Áp dụng quy tắc ba điểm, ta có:\n  $$\\vec{AM} = \\vec{AD} + \\vec{DM} = \\vec{AD} + \\vec{AB} = \\vec{AB} + \\vec{AD}.$$\n  \\item Vì $G$ là trọng tâm của tam giác $BCD$ nên:\n  $$\\vec{GB} + \\vec{GC} + \\vec{GD} = \\vec{0}.$$\n  Xét tổng các vectơ:\n  \\begin{align*}\n  \\vec{GA} + \\vec{GC} + \\vec{GM} &= (\\vec{GB} + \\vec{BA}) + \\vec{GC} + (\\vec{GD} + \\vec{DM}) \\\\\n  &= (\\vec{GB} + \\vec{GC} + \\vec{GD}) + (\\vec{BA} + \\vec{DM}).\n  \\end{align*}\n  Theo câu a, $\\vec{DM} = \\vec{AB}$, suy ra $\\vec{BA} + \\vec{DM} = \\vec{BA} + \\vec{AB} = \\vec{0}$.\\\\\n  Do đó:\n  $$\\vec{GA} + \\vec{GC} + \\vec{GM} = \\vec{0} + \\vec{0} = \\vec{0}.$$\n  Vậy $G$ cũng là trọng tâm của tam giác $ACM$.\n\\end{enumerate}\n}\n\\end{ex}",
+      "id": "0H5H3-5",
+      "chapter": "0H5",
+      "lesson": "0H5?3",
+      "level": "H",
+      "type": "OTHER",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_47ec88e2f0b2",
+      "source": "de_cuoi_ky_1_toan_10_nam_2026_2027_truong_thpt_chau_van_liem_can_tho_6b9d08.tex",
+      "tex": "\\begin{ex}%[0D7H2-1]\n\\hfill\n\\begin{enumerate}[a)]\n  \\item Giải bất phương trình: $3x^2 - 5x + 2 < 0$.\n  \\item Giải phương trình: $\\sqrt{x^2 + 3x - 2} = \\sqrt{x^2 + x + 4}$.\n\\end{enumerate}\n\\loigiai{\n\\begin{enumerate}[a)]\n  \\item Xét tam thức bậc hai $f(x) = 3x^2 - 5x + 2$.\\\\\n  Ta có $\\Delta = (-5)^2 - 4 \\cdot 3 \\cdot 2 = 25 - 24 = 1 > 0$.\\\\\n  Tam thức $f(x)$ có hai nghiệm phân biệt là $x_1 = \\dfrac{2}{3}$ và $x_2 = 1$.\\\\\n  Vì hệ số $a = 3 > 0$ nên $f(x) < 0$ khi và chỉ khi $\\dfrac{2}{3} < x < 1$.\\\\\n  Vậy tập nghiệm của bất phương trình là $S = \\left(\\dfrac{2}{3}; 1\\right)$.\n  \\item Bình phương hai vế của phương trình đã cho, ta được:\n  $$x^2 + 3x - 2 = x^2 + x + 4 \\iff 2x = 6 \\iff x = 3.$$\n  Thử lại vào phương trình ban đầu:\n  \\begin{itemize}\n    \\item Vế trái: $\\sqrt{3^2 + 3 \\cdot 3 - 2} = \\sqrt{16} = 4$.\n    \\item Vế phải: $\\sqrt{3^2 + 3 + 4} = \\sqrt{16} = 4$.\n  \\end{itemize}\n  Cả hai vế đều có nghĩa và bằng nhau nên giá trị $x = 3$ thoả mãn.\\\\\n  Vậy tập nghiệm của phương trình là $S = \\{3\\}$.\n\\end{enumerate}\n}\n\\end{ex}",
+      "id": "0D7H2-1",
+      "chapter": "0D7",
+      "lesson": "0D7?2",
+      "level": "H",
+      "type": "OTHER",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
+    {
+      "uid": "atm_cb1eb32853cf",
+      "source": "de_cuoi_ky_1_toan_10_nam_2026_2027_truong_thpt_chau_van_liem_can_tho_6b9d08.tex",
+      "tex": "\\begin{ex}%[0D3V1-7]\nMột công ty ở khu công nghiệp trả tiền công cho công nhân theo số giờ làm việc trong tuần; mỗi khoảng thời gian được tính theo đơn giá tương ứng như sau (số giờ làm việc có thể không là số nguyên):\n\\begin{center}\n\\begin{tabular}{|l|l|}\n\\hline\n\\multicolumn{1}{|c|}{\\textbf{Thời gian làm việc trong tuần}} & \\multicolumn{1}{c|}{\\textbf{Đơn giá tiền công}} \\\\\n\\hline\nTrong $40$ giờ đầu tiên & $30$ nghìn đồng/giờ \\\\\n\\hline\nSau $40$ giờ đầu tiên, đến hết giờ thứ $44$ & $45$ nghìn đồng/giờ \\\\\n\\hline\nSau $44$ giờ & $60$ nghìn đồng/giờ \\\\\n\\hline\n\\end{tabular}\n\\end{center}\nGọi $T$ (nghìn đồng) là tiền công một công nhân nhận được khi làm việc $x$ giờ trong tuần ($x > 0$). Viết công thức của $T$ theo $x$. Tiền công bình quân mỗi giờ làm việc trong tuần của công nhân được xác định bởi hàm số $M(x) = \\dfrac{T(x)}{x}$ (nghìn đồng/giờ). Tìm số giờ làm việc $x$ trong tuần để tiền công bình quân mỗi giờ của một công nhân đạt $39$ nghìn đồng/giờ.\n\\loigiai{\nTa lập công thức của hàm số $T(x)$ theo các trường hợp của $x$:\n\\begin{itemize}\n  \\item Nếu $0 < x \\le 40$ thì:\n  $$T(x) = 30x.$$\n  \\item Nếu $40 < x \\le 44$ thì:\n  $$T(x) = 30 \\cdot 40 + 45(x - 40) = 1\\,200 + 45x - 1\\,800 = 45x - 600.$$\n  \\item Nếu $x > 44$ thì:\n  $$T(x) = 30 \\cdot 40 + 45 \\cdot 4 + 60(x - 44) = 1\\,200 + 180 + 60x - 2\\,640 = 60x - 1\\,260.$$\n\\end{itemize}\nVậy công thức biểu thị số tiền công $T(x)$ là:\n$$T(x) = \\heva{\n  & 30x & \\text{khi } 0 < x \\le 40 \\\\\n  & 45x - 600 & \\text{khi } 40 < x \\le 44 \\\\\n  & 60x - 1\\,260 & \\text{khi } x > 44.\n}$$\nTiền công bình quân mỗi giờ đạt $39$ nghìn đồng/giờ khi $M(x) = \\dfrac{T(x)}{x} = 39 \\iff T(x) = 39x$.\n\\begin{itemize}\n  \\item \\textbf{Trường hợp 1:} $0 < x \\le 40$.\\\\\n  Ta có phương trình $30x = 39x \\iff 9x = 0 \\iff x = 0$ (loại vì không thuộc khoảng $(0; 40]$).\n  \\item \\textbf{Trường hợp 2:} $40 < x \\le 44$.\\\\\n  Ta có phương trình:\n  $$45x - 600 = 39x \\iff 6x = 600 \\iff x = 100 \\text{ (loại vì không thuộc } (40; 44]).$$\n  \\item \\textbf{Trường hợp 3:} $x > 44$.\\\\\n  Ta có phương trình:\n  $$60x - 1\\,260 = 39x \\iff 21x = 1\\,260 \\iff x = 60 \\text{ (thoả mãn vì } 60 > 44).$$\n\\end{itemize}\nVậy số giờ làm việc trong tuần để tiền công bình quân mỗi giờ đạt $39$ nghìn đồng/giờ là $60$ giờ.\n}\n\\end{ex}",
+      "id": "0D3V1-7",
+      "chapter": "0D3",
+      "lesson": "0D3?1",
+      "level": "V",
+      "type": "OTHER",
+      "aiStatus": "idle",
+      "aiSuggestedId": "",
+      "aiReason": ""
+    },
     {
       "uid": "atm_4e9eb993c07a",
       "source": "de_kscl_thi_tn_thpt_2027_mon_toan_lan_1_khoi_thi_dua_so_1_phu_tho_5c63df.tex",

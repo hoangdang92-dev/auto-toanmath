@@ -260,17 +260,73 @@
     "warnings_count": 0
   },
   "https://toanmath.com/2026/12/de-thi-thu-tn-thpt-2027-lan-1-mon-toan-truong-thpt-bai-chay-quang-ninh.html": {
-    "attempts": 2,
+    "attempts": 3,
+    "auto_fixes": 0,
     "date": "2027-01-02",
-    "last_error": "[key#1(...8Ayg)][gemini-flash-latest] HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head ",
+    "exam_type": "Thi thử TN THPT",
+    "grade": "Toán 12 / THPT",
     "link": "https://toanmath.com/2026/12/de-thi-thu-tn-thpt-2027-lan-1-mon-toan-truong-thpt-bai-chay-quang-ninh.html",
-    "model": "",
-    "pdf_url": "",
+    "matrix": {
+      "chapters": {
+        "0D0": 1,
+        "1D1": 1,
+        "1D2": 1,
+        "1H8": 4,
+        "2D1": 8,
+        "2D3": 2,
+        "2H2": 5
+      },
+      "id6_counts": {
+        "0D0V2-9": 1,
+        "1D1N5-3": 1,
+        "1D2N2-4": 1,
+        "1H8N6-1": 1,
+        "1H8N7-1": 1,
+        "1H8V4-3": 1,
+        "1H8V5-3": 1,
+        "2D1H2-1": 1,
+        "2D1H3-1": 1,
+        "2D1H3-6": 1,
+        "2D1H4-1": 1,
+        "2D1N5-3": 1,
+        "2D1V3-6": 2,
+        "2D1V5-4": 1,
+        "2D3H1-3": 1,
+        "2D3N1-2": 1,
+        "2H2H2-4": 1,
+        "2H2N1-2": 1,
+        "2H2N2-3": 2,
+        "2H2V2-4": 1
+      },
+      "levels": {
+        "?": 0,
+        "C": 0,
+        "H": 6,
+        "N": 9,
+        "V": 7
+      },
+      "question_types": {
+        "TN 4 PA": 12,
+        "Trả lời ngắn": 6,
+        "Đúng/Sai": 4
+      },
+      "total": 22
+    },
+    "model": "gemini-flash-latest",
+    "pdf_url": "https://toanmath.com/toanmath-pdf/de-thi-thu-tn-thpt-2027-lan-1-mon-toan-truong-thpt-bai-chay-quang-ninh.pdf",
+    "refined_figures": 0,
     "source": "toanmath",
-    "status": "failed",
-    "tex_path": "",
+    "status": "done",
+    "tags": [
+      "#co-bbt",
+      "#co-hinh",
+      "#toan-thuc-te"
+    ],
+    "tex_path": "downloads/2027-01-02/de_thi_thu_tn_thpt_2027_lan_1_mon_toan_truong_thpt_bai_chay_quang_ninh_629308.tex",
     "title": "Đề thi thử TN THPT 2027 lần 1 môn Toán trường THPT Bãi Cháy – Quảng Ninh",
-    "updated_at": "2027-01-02T03:38:15+07:00",
+    "todo_hinh": 0,
+    "total_ex": 22,
+    "updated_at": "2027-01-02T16:49:46+07:00",
     "warnings_count": 0
   },
   "https://toanmath.com/2026/12/de-thi-thu-tn-thpt-2027-mon-toan-lan-1-cum-chuyen-mon-so-1-bac-ninh.html": {
@@ -484,6 +540,135 @@
     "todo_hinh": 0,
     "total_ex": 21,
     "updated_at": "2027-01-01T22:54:46+07:00",
+    "warnings_count": 0
+  },
+  "https://toanmath.com/2027/01/de-cuoi-ki-1-toan-10-nam-2026-2027-truong-thpt-viet-nam-ba-lan-ha-noi.html": {
+    "attempts": 1,
+    "auto_fixes": 3,
+    "date": "2027-01-02",
+    "exam_type": "Cuối kì 1",
+    "grade": "Toán 10",
+    "link": "https://toanmath.com/2027/01/de-cuoi-ki-1-toan-10-nam-2026-2027-truong-thpt-viet-nam-ba-lan-ha-noi.html",
+    "matrix": {
+      "chapters": {
+        "0D6": 3,
+        "0H5": 10,
+        "0H9": 9
+      },
+      "id6_counts": {
+        "0D6H4-2": 1,
+        "0D6N1-3": 1,
+        "0D6N3-5": 1,
+        "0H5H2-2": 1,
+        "0H5H3-5": 1,
+        "0H5H4-1": 1,
+        "0H5N1-3": 1,
+        "0H5N2-1": 1,
+        "0H5N2-2": 1,
+        "0H5N2-4": 1,
+        "0H5N4-2": 1,
+        "0H5V2-6": 2,
+        "0H9C2-6": 1,
+        "0H9H1-5": 1,
+        "0H9H2-1": 1,
+        "0H9H2-4": 1,
+        "0H9N1-3": 2,
+        "0H9N2-1": 1,
+        "0H9V1-3": 1,
+        "0H9V3-5": 1
+      },
+      "levels": {
+        "?": 0,
+        "C": 1,
+        "H": 7,
+        "N": 10,
+        "V": 4
+      },
+      "question_types": {
+        "TN 4 PA": 12,
+        "Trả lời ngắn": 6,
+        "Đúng/Sai": 4
+      },
+      "total": 22
+    },
+    "model": "gemini-flash-latest",
+    "pdf_url": "https://toanmath.com/toanmath-pdf/de-cuoi-ki-1-toan-10-nam-2026-2027-truong-thpt-viet-nam-ba-lan-ha-noi.pdf",
+    "refined_figures": 0,
+    "source": "toanmath",
+    "status": "done",
+    "tags": [
+      "#co-hinh",
+      "#toan-thuc-te"
+    ],
+    "tex_path": "downloads/2027-01-02/de_cuoi_ki_1_toan_10_nam_2026_2027_truong_thpt_viet_nam_ba_lan_ha_noi_7635fa.tex",
+    "title": "Đề cuối kì 1 Toán 10 năm 2026 – 2027 trường THPT Việt Nam – Ba Lan – Hà Nội",
+    "todo_hinh": 0,
+    "total_ex": 22,
+    "updated_at": "2027-01-02T16:49:46+07:00",
+    "warnings_count": 1
+  },
+  "https://toanmath.com/2027/01/de-cuoi-ky-1-toan-10-nam-2026-2027-truong-thpt-chau-van-liem-can-tho.html": {
+    "attempts": 1,
+    "auto_fixes": 0,
+    "date": "2027-01-02",
+    "exam_type": "Cuối kì 1",
+    "grade": "Toán 10",
+    "link": "https://toanmath.com/2027/01/de-cuoi-ky-1-toan-10-nam-2026-2027-truong-thpt-chau-van-liem-can-tho.html",
+    "matrix": {
+      "chapters": {
+        "0D3": 8,
+        "0D6": 3,
+        "0D7": 1,
+        "0H5": 4,
+        "0H9": 3
+      },
+      "id6_counts": {
+        "0D3H2-6": 1,
+        "0D3N1-1": 2,
+        "0D3N1-3": 1,
+        "0D3N2-1": 1,
+        "0D3N2-3": 2,
+        "0D3V1-7": 1,
+        "0D6H3-3": 1,
+        "0D6H4-2": 1,
+        "0D6N1-1": 1,
+        "0D7H2-1": 1,
+        "0H5H2-4": 1,
+        "0H5H3-5": 1,
+        "0H5N1-3": 1,
+        "0H5N1-6": 1,
+        "0H9H1-3": 1,
+        "0H9N1-3": 2
+      },
+      "levels": {
+        "?": 0,
+        "C": 0,
+        "H": 7,
+        "N": 11,
+        "V": 1
+      },
+      "question_types": {
+        "TN 4 PA": 12,
+        "Tự luận": 3,
+        "Đúng/Sai": 4
+      },
+      "total": 19
+    },
+    "model": "gemini-flash-latest",
+    "pdf_url": "https://toanmath.com/toanmath-pdf/de-cuoi-ky-1-toan-10-nam-2026-2027-truong-thpt-chau-van-liem-can-tho.pdf",
+    "refined_figures": 0,
+    "source": "toanmath",
+    "status": "done",
+    "tags": [
+      "#co-hinh",
+      "#toan-thuc-te",
+      "#tu-luan"
+    ],
+    "tex_path": "downloads/2027-01-02/de_cuoi_ky_1_toan_10_nam_2026_2027_truong_thpt_chau_van_liem_can_tho_6b9d08.tex",
+    "title": "Đề cuối kỳ 1 Toán 10 năm 2026 – 2027 trường THPT Châu Văn Liêm – Cần Thơ",
+    "todo_hinh": 0,
+    "total_ex": 19,
+    "updated_at": "2027-01-02T16:49:46+07:00",
     "warnings_count": 0
   },
   "https://toanmath.com/2027/01/de-cuoi-ky-1-toan-11-nam-2026-2027-truong-thpt-chuyen-quang-trung-dong-nai.html": {
